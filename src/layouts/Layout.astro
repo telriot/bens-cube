@@ -1,0 +1,62 @@
+---
+import '../styles/global.css';
+import CardDetail from '../components/CardDetail.tsx';
+
+interface Props {
+  titleJa: string;
+  titleEn: string;
+}
+const { titleJa, titleEn } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const nav = [
+  { href: `${base}/cards/`, ja: 'カードリスト', en: 'Card list' },
+  { href: `${base}/primer/`, ja: '入門', en: 'Primer' },
+  { href: `${base}/combos/`, ja: 'コンボ', en: 'Combos' },
+];
+---
+
+<!doctype html>
+<html lang="ja" data-lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titleJa} | Nagano Cube</title>
+    <script is:inline>
+      (function () {
+        var lang = 'ja';
+        try {
+          lang = localStorage.getItem('lang') === 'en' ? 'en' : 'ja';
+        } catch (e) {}
+        document.documentElement.dataset.lang = lang;
+        document.documentElement.lang = lang;
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href={`${base}/`}>Nagano Cube</a>
+      <nav>
+        {nav.map((item) => (
+          <a href={item.href}><span class="l-ja">{item.ja}</span><span class="l-en">{item.en}</span></a>
+        ))}
+      </nav>
+      <button id="lang-toggle" type="button"><span class="l-ja">English</span><span class="l-en">日本語</span></button>
+    </header>
+    <main>
+      <h1><span class="l-ja">{titleJa}</span><span class="l-en">{titleEn}</span></h1>
+      <slot />
+    </main>
+    <CardDetail client:load />
+    <script is:inline>
+      document.getElementById('lang-toggle').addEventListener('click', function () {
+        var lang = document.documentElement.dataset.lang === 'ja' ? 'en' : 'ja';
+        document.documentElement.dataset.lang = lang;
+        document.documentElement.lang = lang;
+        try {
+          localStorage.setItem('lang', lang);
+        } catch (e) {}
+        document.dispatchEvent(new CustomEvent('langchange'));
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+:root {
+  --bg: #f7f5f0;
+  --fg: #1d1b18;
+  --muted: #6b665d;
+  --card: #ffffff;
+  --line: #ddd8cc;
+  --accent: #8a3b12;
+  --chip: #ece7dc;
+  --chip-on: #1d1b18;
+  --chip-on-fg: #f7f5f0;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16150f;
+    --fg: #ece8df;
+    --muted: #a39d91;
+    --card: #22201a;
+    --line: #3a372e;
+    --accent: #e09a62;
+    --chip: #2c2a23;
+    --chip-on: #ece8df;
+    --chip-on-fg: #16150f;
+  }
+}
+html[data-lang='ja'] .l-en,
+html[data-lang='en'] .l-ja {
+  display: none !important;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif; line-height: 1.6; }
+a { color: var(--accent); }
+.site-header { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 16px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.brand { font-weight: 700; color: var(--fg); text-decoration: none; }
+.site-header nav { display: flex; gap: 12px; flex: 1; }
+.site-header nav a { color: var(--fg); text-decoration: none; }
+#lang-toggle { border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 999px; padding: 4px 12px; font: inherit; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+h1 { font-size: 1.5rem; margin: 8px 0 16px; }
+h2 { margin-top: 32px; }
+img.ms { width: 1.1em; height: 1.1em; vertical-align: -0.15em; margin-right: 1px; }
+.card-ref { border: none; background: none; padding: 0; font: inherit; color: var(--accent); text-decoration: underline dotted; cursor: pointer; }
+.thumbs { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.card-thumb { border: none; padding: 0; background: none; cursor: pointer; }
+.card-thumb img { width: 88px; border-radius: 5px; display: block; }
+.filters { display: grid; gap: 8px; margin-bottom: 16px; }
+.filters input { width: 100%; padding: 10px 12px; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--fg); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); background: var(--chip); color: var(--fg); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 0.9rem; }
+.chip[aria-pressed='true'] { background: var(--chip-on); color: var(--chip-on-fg); }
+.count { color: var(--muted); margin: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; }
+.grid button { border: none; padding: 0; background: none; cursor: pointer; display: block; width: 100%; }
+.grid img { width: 100%; aspect-ratio: 488 / 680; border-radius: 5px; display: block; background: var(--chip); }
+.overlay { position: fixed; inset: 0; z-index: 20; background: rgb(0 0 0 / 0.6); display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; padding: 16px; }
+.detail { position: relative; background: var(--card); border-radius: 12px; padding: 16px; max-width: 720px; width: 100%; }
+.close { position: absolute; top: 4px; right: 8px; border: none; background: none; color: var(--fg); font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.detail-images { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 24px; }
+.detail-images figure { margin: 0; }
+.detail-images img { width: 100%; border-radius: 8px; display: block; }
+.detail-images figcaption { font-size: 0.8rem; color: var(--muted); text-align: center; }
+.en-name, .type { color: var(--muted); margin: 0; }
+.text { white-space: pre-line; }
+.badge { display: inline-block; font-size: 0.8rem; border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
+.pair { margin-right: 8px; }
+.sections { list-style: none; padding: 0; display: grid; gap: 12px; }
+.sections a { display: block; padding: 12px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--fg); text-decoration: none; }
+.sections p { margin: 4px 0 0; color: var(--muted); }
+.combo { border-top: 1px solid var(--line); padding: 16px 0; }
+.combo p { margin: 4px 0; }
