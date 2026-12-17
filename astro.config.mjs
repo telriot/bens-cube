@@ -3,6 +3,6 @@ import react from '@astrojs/react';
 
 export default defineConfig({
   site: 'https://telriot.github.io',
-  base: '/nagano-cube',
+  base: '/bens-cube',
   integrations: [react()],
 });
