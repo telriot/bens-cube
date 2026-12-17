@@ -19,6 +19,7 @@ jobs:
       - name: Test, build and upload
         uses: withastro/action@v6
         with:
+          node-version: 24
           build-cmd: npm test && npm run build
 
   deploy:

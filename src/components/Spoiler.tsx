@@ -19,6 +19,7 @@ export default function Spoiler() {
   const [manaValues, setManaValues] = useState(new Set<number>());
   const [types, setTypes] = useState(new Set<string>());
 
+  const searchLabel = ja ? 'カード名で検索（英語・日本語）' : 'Search by name (English or Japanese)';
   const visible = cards.filter(
     (card) =>
       matches(card, query) &&
@@ -41,7 +42,8 @@ export default function Spoiler() {
           type="search"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
-          placeholder={ja ? 'カード名で検索（英語・日本語）' : 'Search by name (English or Japanese)'}
+          placeholder={searchLabel}
+          aria-label={searchLabel}
         />
         <div className="chips">
           {COLOR_GROUPS.map((group) => (

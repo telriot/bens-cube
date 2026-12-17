@@ -16,7 +16,7 @@ const nav = [
 ---
 
 <!doctype html>
-<html lang="ja" data-lang="ja">
+<html lang="ja" data-lang="ja" data-title-ja={`${titleJa} | Nagano Cube`} data-title-en={`${titleEn} | Nagano Cube`}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -29,6 +29,7 @@ const nav = [
         } catch (e) {}
         document.documentElement.dataset.lang = lang;
         document.documentElement.lang = lang;
+        if (lang === 'en') document.title = document.documentElement.dataset.titleEn;
       })();
     </script>
   </head>
@@ -52,6 +53,7 @@ const nav = [
         var lang = document.documentElement.dataset.lang === 'ja' ? 'en' : 'ja';
         document.documentElement.dataset.lang = lang;
         document.documentElement.lang = lang;
+        document.title = document.documentElement.dataset[lang === 'en' ? 'titleEn' : 'titleJa'];
         try {
           localStorage.setItem('lang', lang);
         } catch (e) {}

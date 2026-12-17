@@ -52,9 +52,10 @@ img.ms { width: 1.1em; height: 1.1em; vertical-align: -0.15em; margin-right: 1px
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; }
 .grid button { border: none; padding: 0; background: none; cursor: pointer; display: block; width: 100%; }
 .grid img { width: 100%; aspect-ratio: 488 / 680; border-radius: 5px; display: block; background: var(--chip); }
-.overlay { position: fixed; inset: 0; z-index: 20; background: rgb(0 0 0 / 0.6); display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; padding: 16px; }
+.overlay { position: fixed; inset: 0; z-index: 20; background: rgb(0 0 0 / 0.6); display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; overscroll-behavior: contain; padding: 16px; }
 .detail { position: relative; background: var(--card); border-radius: 12px; padding: 16px; max-width: 720px; width: 100%; }
-.close { position: absolute; top: 4px; right: 8px; border: none; background: none; color: var(--fg); font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.close { position: absolute; top: 0; right: 0; width: 44px; height: 44px; padding: 0; border: none; background: none; color: var(--fg); font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.detail h2 { margin-top: 8px; }
 .detail-images { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 24px; }
 .detail-images figure { margin: 0; }
 .detail-images img { width: 100%; border-radius: 8px; display: block; }
