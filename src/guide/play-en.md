@@ -39,6 +39,18 @@ Everything is face up, so you can read what your opponent is collecting.
 
 Piles that get passed keep growing. The game is deciding whether to take a pile your opponent looked at and put back. Save the other 90 cards for next time.
 
+### Housman draft
+
+*171 cards · 45 each · ~60 min*
+
+1. Shuffle the cube and, without looking, make 3 face-down piles: 45 cards for each player and 81 shared.
+2. Each round: lay out 9 cards from the shared pile face up in a 3×3 grid. Each player draws a hand of 5 from their own pile.
+3. Take turns swapping: take 1 card from the grid into your hand, then put 1 card from your hand onto the grid, face up. You must swap every turn.
+4. After 3 swaps each, both hands of 5 go into your pools. The 9 cards left on the table are set aside, unused.
+5. Repeat for 9 rounds, switching who swaps first each round.
+
+You see everything your opponent gives up, and the last swap of each round goes to the second player. Set aside the 9 cards left over from the cube.
+
 ### Burn draft
 
 *180 cards · 48 each · ~45 min*

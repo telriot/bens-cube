@@ -349,8 +349,9 @@ h3 { line-height: 1.4; }
   .fan { height: 190px; }
   .fan button { width: 124px; margin: 0 -16px; }
   .hero h1 { font-size: 2.6rem; }
-  .sections { grid-template-columns: repeat(2, 1fr); }
-  .sections a { flex-direction: column; align-items: flex-start; padding: 18px; }
+  .sections { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 1fr; }
+  .sections li { display: flex; }
+  .sections a { flex-direction: column; align-items: flex-start; padding: 18px; flex: 1; }
   .chevron { display: none; }
 }
 /* Primer from 1100px: pair list as a sticky side column */

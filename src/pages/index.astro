@@ -5,7 +5,7 @@ import { ICONS } from '../lib/icons';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 // One card per colour for the fan at the top; any that left the cube are skipped.
-const fan = ['The Wandering Emperor', 'Jace, the Mind Sculptor', 'Bitterblossom', 'Fable of the Mirror-Breaker', 'Titania, Protector of Argoth']
+const fan = ['Swords to Plowshares', 'Mana Leak', 'Dark Confidant', 'Lightning Bolt', 'Birds of Paradise']
   .map((name) => findCard(name))
   .filter((card) => card !== undefined);
 const sections = [
