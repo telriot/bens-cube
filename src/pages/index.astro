@@ -1,13 +1,23 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { cardSmall, cards, findCard } from '../lib/cards';
+import { cards, findCard } from '../lib/cards';
 import { ICONS } from '../lib/icons';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-// One card per colour for the fan at the top; any that left the cube are skipped.
-const fan = ['Swords to Plowshares', 'Mana Leak', 'Dark Confidant', 'Lightning Bolt', 'Birds of Paradise']
-  .map((name) => findCard(name))
-  .filter((card) => card !== undefined);
+// One card per colour for the fan at the top, in its first printing (original art, English);
+// any that left the cube are skipped.
+const scryfall = (path: string) => `https://cards.scryfall.io/small/front/${path}.jpg`;
+const fan = [
+  ['Swords to Plowshares', scryfall('3/8/386ea9eb-abc1-4862-aa2d-8fb808d79490')], // Alpha
+  ['Mana Leak', scryfall('a/b/abcaf16d-aa02-43e2-aa38-bb1835d47a05')], // Stronghold
+  ['Dark Confidant', scryfall('9/4/94f7a441-bf2d-46fb-a7b6-9bd6137f86d9')], // Ravnica
+  ['Lightning Bolt', scryfall('d/5/d573ef03-4730-45aa-93dd-e45ac1dbaf4a')], // Alpha
+  ['Birds of Paradise', scryfall('5/5/55fe6449-1f23-43dc-adee-d144cd505b5c')], // Alpha
+]
+  .flatMap(([name, image]) => {
+    const card = findCard(name);
+    return card ? [{ card, image }] : [];
+  });
 const sections = [
   {
     href: `${base}/cards/`, ja: 'カードリスト', en: 'Card list', icon: ICONS.cards,
@@ -35,8 +45,8 @@ const sections = [
 <Layout titleJa="Ben's Cube" titleEn="Ben's Cube" bare>
   <section class="hero">
     <div class="fan" aria-hidden="true">
-      {fan.map((card) => (
-        <button type="button" tabindex="-1" data-card={card.index}><img src={cardSmall(card, 'ja')} alt="" /></button>
+      {fan.map(({ card, image }) => (
+        <button type="button" tabindex="-1" data-card={card.index}><img src={image} alt="" /></button>
       ))}
     </div>
     <h1>Ben's Cube</h1>
