@@ -72,7 +72,7 @@ img.ms { width: 1.05em; height: 1.05em; vertical-align: -0.15em; margin-right: 1
 
 .tab-bar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(5, 1fr);
   height: var(--tabs-h); padding-bottom: env(safe-area-inset-bottom);
   background: color-mix(in srgb, var(--bg) 95%, transparent);
   backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px);
@@ -247,6 +247,7 @@ h3 { line-height: 1.4; }
 .fan button:nth-child(3) { transform: translateY(0); z-index: 1; }
 .fan button:nth-child(4) { transform: rotate(8deg) translateY(3px); }
 .fan button:nth-child(5) { transform: rotate(16deg) translateY(14px); }
+@media (max-width: 379px) { .fan button { width: 72px; margin: 0 -12px; } }
 .fan img { width: 100%; aspect-ratio: 488 / 680; border-radius: 4.5% / 3.3%; display: block; box-shadow: 0 6px 18px rgb(0 0 0 / 0.25); background: var(--chip); }
 .hero h1 { font-size: 2rem; margin: 16px 0 6px; letter-spacing: 0.01em; }
 .lead { color: var(--muted); margin: 0 auto 18px; max-width: 34em; }
@@ -264,7 +265,7 @@ h3 { line-height: 1.4; }
 .footer-link { text-align: center; font-size: 0.9rem; }
 
 /* Primer */
-.pair-nav {
+.pair-nav, .jump-nav {
   position: sticky; top: var(--header-h); z-index: 5;
   display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
   margin: 0 -16px 8px; padding: 8px 16px;
@@ -272,8 +273,8 @@ h3 { line-height: 1.4; }
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
   mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
 }
-.pair-nav::-webkit-scrollbar { display: none; }
-.pair-nav a {
+.pair-nav::-webkit-scrollbar, .jump-nav::-webkit-scrollbar { display: none; }
+.pair-nav a, .jump-nav a {
   flex: none; display: inline-flex; align-items: center; gap: 4px; height: 36px; padding: 0 12px 0 8px;
   border: 1px solid var(--line); border-radius: 999px; background: var(--card);
   color: var(--fg); text-decoration: none; font-size: 0.85rem; font-weight: 600; white-space: nowrap;
@@ -281,7 +282,7 @@ h3 { line-height: 1.4; }
 .pair-icons { display: inline-flex; gap: 1px; }
 .pair-icons img.ms { width: 18px; height: 18px; margin: 0; vertical-align: 0; }
 .primer-body > div > h2:first-child { margin-top: 8px; }
-.pair-section {
+.pair-section, .mode {
   margin: 14px 0; padding: 4px 16px 8px;
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
 }
@@ -290,6 +291,21 @@ h3 { line-height: 1.4; }
 .pair-section ul { padding-left: 1.1em; margin: 8px 0; }
 .pair-section li { margin: 6px 0; }
 .pair-section li::marker { color: var(--muted); }
+
+.jump-nav a { padding: 0 14px; }
+
+/* How to play */
+.guide-group h2 { margin: 24px 0 4px; }
+.guide-group > div > p { margin: 8px 0; }
+.mode h3 { margin: 12px 0 6px; font-size: 1.1rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.meta-chip { padding: 2px 10px; border-radius: 999px; background: var(--chip); color: var(--muted); font-size: 0.78rem; font-weight: 600; white-space: nowrap; }
+.meta-chip.hot { background: var(--accent-soft); color: var(--accent); }
+.mode ol, .mode ul { padding-left: 1.4em; margin: 8px 0; }
+.mode li { margin: 4px 0; }
+.mode li::marker { color: var(--muted); font-weight: 600; }
+.mode table { border-collapse: collapse; margin: 8px 0; font-size: 0.92rem; }
+.mode th, .mode td { padding: 4px 14px 4px 0; border-bottom: 1px solid var(--line); text-align: left; }
 
 /* Combos */
 .combos { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; counter-reset: combo; }
@@ -333,7 +349,7 @@ h3 { line-height: 1.4; }
   .fan { height: 190px; }
   .fan button { width: 124px; margin: 0 -16px; }
   .hero h1 { font-size: 2.6rem; }
-  .sections { grid-template-columns: repeat(3, 1fr); }
+  .sections { grid-template-columns: repeat(2, 1fr); }
   .sections a { flex-direction: column; align-items: flex-start; padding: 18px; }
   .chevron { display: none; }
 }

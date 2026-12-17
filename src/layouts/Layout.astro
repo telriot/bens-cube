@@ -19,23 +19,27 @@ const nav = [
   { href: `${base}/cards/`, ja: 'カード', en: 'Cards', icon: ICONS.cards },
   { href: `${base}/primer/`, ja: '入門', en: 'Primer', icon: ICONS.primer },
   { href: `${base}/combos/`, ja: 'コンボ', en: 'Combos', icon: ICONS.combos },
+  { href: `${base}/play/`, ja: '遊び方', en: 'Play', icon: ICONS.play },
 ];
-const description = '長野のキューブ「Nagano Cube」の日本語ガイド。全カードの日本語画像、入門、コンボ。';
+const SITE = "Ben's Cube";
+// The home page is titled with the site name alone.
+const fullTitle = (title: string) => (title === SITE ? SITE : `${title} | ${SITE}`);
+const description = "「Ben's Cube」の日本語ガイド。全カードの日本語画像、入門、コンボ、遊び方。";
 ---
 
 <!doctype html>
-<html lang="ja" data-lang="ja" data-title-ja={`${titleJa} | Nagano Cube`} data-title-en={`${titleEn} | Nagano Cube`}>
+<html lang="ja" data-lang="ja" data-title-ja={fullTitle(titleJa)} data-title-en={fullTitle(titleEn)}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#16150f" media="(prefers-color-scheme: dark)" />
-    <meta property="og:title" content="Nagano Cube" />
+    <meta property="og:title" content={SITE} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
-    <title>{titleJa} | Nagano Cube</title>
+    <title>{fullTitle(titleJa)}</title>
     <script is:inline>
       (function () {
         var lang = 'ja';
@@ -52,7 +56,7 @@ const description = '長野のキューブ「Nagano Cube」の日本語ガイド
     <header class="site-header">
       <a class="brand" href={`${base}/`}>
         <img src={`${base}/favicon.svg`} alt="" width="24" height="24" />
-        Nagano Cube
+        Ben's Cube
       </a>
       <nav class="top-nav" aria-label="Main">
         {nav.slice(1).map((item) => (

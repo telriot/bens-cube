@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { parseGuide } from '../lib/guide';
+import ja from '../guide/play-ja.md?raw';
+import en from '../guide/play-en.md?raw';
+
+const versions = [
+  { lang: 'ja' as const, ...parseGuide(ja, 'ja', 'play-ja.md') },
+  { lang: 'en' as const, ...parseGuide(en, 'en', 'play-en.md') },
+];
+// One section per group holding both languages, so #two works whichever language is shown.
+const ids = versions[0].groups.map((group) => group.id);
+if (ids.join() !== versions[1].groups.map((group) => group.id).join()) {
+  throw new Error('play-ja.md and play-en.md have different groups');
+}
+const groups = ids.map((id, i) => ({ id, texts: versions.map((version) => ({ lang: version.lang, ...version.groups[i] })) }));
+---
+
+<Layout titleJa="遊び方" titleEn="How to play">
+  {versions.map((version) => <div class={`l-${version.lang} guide-lead`} set:html={version.intro} />)}
+  <nav class="jump-nav" aria-label="目次 / Contents">
+    {groups.map((group) => (
+      <a href={`#${group.id}`}>
+        {group.texts.map((text) => <span class={`l-${text.lang}`}>{text.title}</span>)}
+      </a>
+    ))}
+  </nav>
+  {groups.map((group) => (
+    <section class="guide-group" id={group.id}>
+      {group.texts.map((text) => (
+        <div class={`l-${text.lang}`}>
+          <h2>{text.title}</h2>
+          <Fragment set:html={text.intro} />
+          {text.modes.map((mode) => (
+            <article class="mode">
+              <h3>{mode.title}</h3>
+              {mode.meta.length > 0 && (
+                <p class="meta">
+                  {mode.meta.map((item) => <span class:list={['meta-chip', { hot: item.startsWith('★') }]}>{item}</span>)}
+                </p>
+              )}
+              <div set:html={mode.html} />
+            </article>
+          ))}
+        </div>
+      ))}
+    </section>
+  ))}
+</Layout>
