@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { parseCombos, splitPrimer, thumbButton } from '../lib/primer';
+import ja from '../primer/primer-ja.md?raw';
+import en from '../primer/primer-en.md?raw';
+
+const versions = [
+  { lang: 'ja' as const, ...parseCombos(splitPrimer(ja).combos, 'ja', 'primer-ja.md') },
+  { lang: 'en' as const, ...parseCombos(splitPrimer(en).combos, 'en', 'primer-en.md') },
+];
+---
+
+<Layout titleJa="コンボとシナジー" titleEn="Combos and synergies">
+  {versions.map((version) => (
+    <div class={`l-${version.lang}`}>
+      {version.rows.map((row) => (
+        <section class="combo">
+          <div class="thumbs" set:html={row.cards.map((card) => thumbButton(card, version.lang)).join('')} />
+          <p><strong set:html={row.cardsHtml} /></p>
+          <p set:html={row.textHtml} />
+        </section>
+      ))}
+      <div set:html={version.notesHtml} />
+    </div>
+  ))}
+</Layout>

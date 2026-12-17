@@ -1,0 +1,41 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { cards } from '../lib/cards';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const sections = [
+  {
+    href: `${base}/cards/`, ja: 'カードリスト', en: 'Card list',
+    aboutJa: '全カードを日本語の画像で。名前で検索、色・マナ総量・タイプで絞り込み。',
+    aboutEn: 'Every card with Japanese images. Search by name; filter by colour, mana value and type.',
+  },
+  {
+    href: `${base}/primer/`, ja: '入門', en: 'Primer',
+    aboutJa: '2色の組み合わせごとのアーキタイプと主なカード。',
+    aboutEn: 'Archetypes and key cards for each colour pair.',
+  },
+  {
+    href: `${base}/combos/`, ja: 'コンボ', en: 'Combos',
+    aboutJa: 'このキューブのコンボとシナジー。',
+    aboutEn: 'Combos and synergies in this cube.',
+  },
+];
+---
+
+<Layout titleJa="Nagano con le carte dentro l'ano" titleEn="Nagano con le carte dentro l'ano">
+  <p>
+    <span class="l-ja">{cards.length}枚のキューブです。カードは英語版ですが、このページで日本語の名前・テキスト・画像を確認できます。</span>
+    <span class="l-en">A {cards.length}-card cube. The cards are in English; this page shows their Japanese names, text and images.</span>
+  </p>
+  <ul class="sections">
+    {sections.map((section) => (
+      <li>
+        <a href={section.href}>
+          <strong><span class="l-ja">{section.ja}</span><span class="l-en">{section.en}</span></strong>
+          <p><span class="l-ja">{section.aboutJa}</span><span class="l-en">{section.aboutEn}</span></p>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p><a href="https://cubecobra.com/cube/list/c16231b7-0d8a-4ba2-9095-d5df69197f77">CubeCobra</a></p>
+</Layout>

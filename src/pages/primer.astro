@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { renderMarkdown, splitPrimer } from '../lib/primer';
+import ja from '../primer/primer-ja.md?raw';
+import en from '../primer/primer-en.md?raw';
+
+const jaHtml = renderMarkdown(splitPrimer(ja).main, 'ja', 'primer-ja.md');
+const enHtml = renderMarkdown(splitPrimer(en).main, 'en', 'primer-en.md');
+---
+
+<Layout titleJa="入門" titleEn="Primer">
+  <article class="l-ja" set:html={jaHtml} />
+  <article class="l-en" set:html={enHtml} />
+</Layout>
