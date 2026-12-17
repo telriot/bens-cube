@@ -1,0 +1,4237 @@
+[
+ {
+  "index": 0,
+  "nameEn": "Thraben Inspector",
+  "aliases": [],
+  "nameJa": "スレイベンの検査官",
+  "colorGroup": "White",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Human Soldier",
+  "typeJa": "クリーチャー — 人間・兵士",
+  "textEn": "When this creature enters, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+  "textJa": "スレイベンの検査官が戦場に出たとき、調査を行う。（手掛かり・トークン１つを生成する。それは、「{2},このアーティファクトを生け贄に捧げる：カード１枚を引く。」を持つアーティファクトである。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/d/fdc9d150-9877-4b84-b724-109eecc25b11.jpg?1782818166"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/d/fdc9d150-9877-4b84-b724-109eecc25b11.jpg?1782818166",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/2/b/2be39749-ad6f-4160-99eb-c677eee7f1b2.jpg?1783930206"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/2/b/2be39749-ad6f-4160-99eb-c677eee7f1b2.jpg?1783930206",
+  "pairs": []
+ },
+ {
+  "index": 1,
+  "nameEn": "Adanto Vanguard",
+  "aliases": [],
+  "nameJa": "アダントの先兵",
+  "colorGroup": "White",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Vampire Soldier",
+  "typeJa": "クリーチャー — 吸血鬼・兵士",
+  "textEn": "As long as this creature is attacking, it gets +2/+0.\nPay 4 life: This creature gains indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy it.)",
+  "textJa": "アダントの先兵が攻撃しているかぎり、これは＋２/＋０の修整を受ける。\n４点のライフを支払う：ターン終了時まで、アダントの先兵は破壊不能を得る。（ダメージや「破壊」と書かれた効果では、これは破壊されない。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/c/c/cc97b8c3-533e-4606-a49c-9a0c5a9f0f40.jpg?1782938508"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/c/c/cc97b8c3-533e-4606-a49c-9a0c5a9f0f40.jpg?1782938508",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/2/1/21c950d7-b4f6-4902-8c9a-98f2933f9fa5.jpg?1783935808"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/2/1/21c950d7-b4f6-4902-8c9a-98f2933f9fa5.jpg?1783935808",
+  "pairs": [
+   "WB",
+   "RW"
+  ]
+ },
+ {
+  "index": 2,
+  "nameEn": "Luminarch Aspirant",
+  "aliases": [],
+  "nameJa": "光輝王の野心家",
+  "colorGroup": "White",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Human Cleric",
+  "typeJa": "クリーチャー — 人間・クレリック",
+  "textEn": "At the beginning of combat on your turn, put a +1/+1 counter on target creature you control.",
+  "textJa": "あなたのターンの戦闘の開始時に、あなたがコントロールしているクリーチャー１体を対象とする。それの上に＋１/＋１カウンター１個を置く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/2/3264ba19-7158-478b-8626-f21adfeacb46.jpg?1782858689"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/2/3264ba19-7158-478b-8626-f21adfeacb46.jpg?1782858689",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/e/fe964e7e-e2c5-4263-889d-0a531eb51442.jpg?1783929413"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/e/fe964e7e-e2c5-4263-889d-0a531eb51442.jpg?1783929413",
+  "pairs": [
+   "GW",
+   "WB"
+  ]
+ },
+ {
+  "index": 3,
+  "nameEn": "Blade Splicer",
+  "aliases": [],
+  "nameJa": "刃の接合者",
+  "colorGroup": "White",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Phyrexian Human Artificer",
+  "typeJa": "クリーチャー — ファイレクシアン・人間・工匠",
+  "textEn": "When this creature enters, create a 3/3 colorless Phyrexian Golem artifact creature token.\nGolems you control have first strike.",
+  "textJa": "刃の接合者が戦場に出たとき、無色の３/３のファイレクシアン・ゴーレム・アーティファクト・クリーチャー・トークン１体を生成する。\nあなたがコントロールしているすべてのゴーレムは先制攻撃を持つ。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/3/a3b350d6-f713-49a5-975a-bd47df996c7a.jpg?1782788021"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/3/a3b350d6-f713-49a5-975a-bd47df996c7a.jpg?1782788021",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/8/b8e56a28-713b-4a13-a601-1128cf117539.jpg?1783941327"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/8/b8e56a28-713b-4a13-a601-1128cf117539.jpg?1783941327",
+  "pairs": [
+   "WB"
+  ]
+ },
+ {
+  "index": 4,
+  "nameEn": "Restoration Angel",
+  "aliases": [],
+  "nameJa": "修復の天使",
+  "colorGroup": "White",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Creature — Angel",
+  "typeJa": "クリーチャー — 天使",
+  "textEn": "Flash\nFlying\nWhen this creature enters, you may exile target non-Angel creature you control, then return that card to the battlefield under your control.",
+  "textJa": "瞬速\n飛行\n修復の天使が戦場に出たとき、あなたがコントロールしていて天使でないクリーチャー１体を対象とする。「それを追放し、その後、そのカードをあなたのコントロール下で戦場に戻す。」を選んでもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/2/72fd661e-321b-4385-91f3-8ecea39a60d7.jpg?1782787972"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/2/72fd661e-321b-4385-91f3-8ecea39a60d7.jpg?1782787972",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/c/2/c2ad8639-e586-47f4-baca-2a1af5aa281b.jpg?1783940729"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/c/2/c2ad8639-e586-47f4-baca-2a1af5aa281b.jpg?1783940729",
+  "pairs": [
+   "WU"
+  ]
+ },
+ {
+  "index": 5,
+  "nameEn": "Steel Seraph",
+  "aliases": [],
+  "nameJa": "鋼の熾天使",
+  "colorGroup": "White",
+  "mv": 6,
+  "type": "Creature",
+  "typeEn": "Artifact Creature — Angel",
+  "typeJa": "アーティファクト・クリーチャー — 天使",
+  "textEn": "Prototype {1}{W}{W} — 3/3 (You may cast this spell with different mana cost, color, and size. It keeps its abilities and types.)\nFlying\nAt the beginning of combat on your turn, target creature you control gains your choice of flying, vigilance, or lifelink until end of turn.",
+  "textJa": "飛行\nあなたのターンの戦闘の開始時に、あなたがコントロールしているクリーチャー１体を対象とする。ターン終了時まで、それは飛行や警戒や絆魂のうちあなたが選んだ１つを得る。\n//PRT-Prototype_Mech//\n{1}{W}{W}\n試作（あなたはこの呪文を、異なるマナ・コスト、色、サイズで唱えてもよい。これは能力とタイプを保持する。）\n３/３",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/2/e2ebdc79-cb72-4312-b2b8-67532dd0c86e.jpg?1795145573"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/2/e2ebdc79-cb72-4312-b2b8-67532dd0c86e.jpg?1795145573",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/a/6a4a0d3d-58a7-42e3-923b-cc14b85716f6.jpg?1783919987"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/a/6a4a0d3d-58a7-42e3-923b-cc14b85716f6.jpg?1783919987",
+  "pairs": [
+   "GW"
+  ]
+ },
+ {
+  "index": 6,
+  "nameEn": "The Wandering Emperor",
+  "aliases": [],
+  "nameJa": "放浪皇",
+  "colorGroup": "White",
+  "mv": 4,
+  "type": "Planeswalker",
+  "typeEn": "Legendary Planeswalker",
+  "typeJa": "伝説のプレインズウォーカー",
+  "textEn": "Flash\nAs long as The Wandering Emperor entered this turn, you may activate her loyalty abilities any time you could cast an instant.\n+1: Put a +1/+1 counter on up to one target creature. It gains first strike until end of turn.\n−1: Create a 2/2 white Samurai creature token with vigilance.\n−2: Exile target tapped creature. You gain 2 life.",
+  "textJa": "瞬速\n放浪皇がこのターンに戦場に出たのであるかぎり、これの忠誠度能力を、あなたがインスタントを唱えられるときならいつでも起動してもよい。\n+1：クリーチャー最大１体を対象とする。それの上に＋１/＋１カウンター１個を置く。ターン終了時まで、それは先制攻撃を得る。\n−1：警戒を持つ白の２/２の侍・クリーチャー・トークン１体を生成する。\n−2：タップ状態のクリーチャー１体を対象とする。それを追放する。あなたは２点のライフを得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/e/6e0602c9-ee32-4aa1-a6e7-3b92e3d90152.jpg?1783921005"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/e/6e0602c9-ee32-4aa1-a6e7-3b92e3d90152.jpg?1783921005",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/0/106f9629-b3aa-4703-82fb-c1e771bbce72.jpg?1783923693"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/0/106f9629-b3aa-4703-82fb-c1e771bbce72.jpg?1783923693",
+  "pairs": [
+   "WU",
+   "RW"
+  ]
+ },
+ {
+  "index": 7,
+  "nameEn": "Ephemerate",
+  "aliases": [],
+  "nameJa": "儚い存在",
+  "colorGroup": "White",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": "インスタント",
+  "textEn": "Exile target creature you control, then return it to the battlefield under its owner's control.\nRebound (If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)",
+  "textJa": "あなたがコントロールしているクリーチャー１体を対象とする。それを追放する。その後、それをオーナーのコントロール下で戦場に戻す。\n反復（この呪文があなたの手札から唱えていたなら、これの解決に際し、これを追放する。次のあなたのアップキープの開始時に、あなたは追放領域からこのカードをマナ・コストを支払うことなく唱えてもよい。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/5/05578e28-2258-492d-9637-4f1ab7091247.jpg?1783921583"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/5/05578e28-2258-492d-9637-4f1ab7091247.jpg?1783921583",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/2/d/2da5f3f8-5eef-498f-ba2c-2f3fbc3745aa.jpg?1783933164"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/2/d/2da5f3f8-5eef-498f-ba2c-2f3fbc3745aa.jpg?1783933164",
+  "pairs": [
+   "WU"
+  ]
+ },
+ {
+  "index": 8,
+  "nameEn": "Path to Exile",
+  "aliases": [],
+  "nameJa": "流刑への道",
+  "colorGroup": "White",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+  "textJa": "クリーチャー１体を対象とする。それを追放する。それのコントローラーは「自分のライブラリーから基本土地・カード１枚を探し、タップ状態で戦場に出す。その後、ライブラリーを切り直す。」を選んでもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/e/3e31da86-5bce-4264-9a34-689bb0303fae.jpg?1794274298"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/e/3e31da86-5bce-4264-9a34-689bb0303fae.jpg?1794274298",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/2/0/20298a61-2739-4254-b102-51a2a74b5ddc.jpg?1783931608"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/2/0/20298a61-2739-4254-b102-51a2a74b5ddc.jpg?1783931608",
+  "pairs": []
+ },
+ {
+  "index": 9,
+  "nameEn": "Swords to Plowshares",
+  "aliases": [],
+  "nameJa": "剣を鍬に",
+  "colorGroup": "White",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Exile target creature. Its controller gains life equal to its power.",
+  "textJa": "クリーチャー１体を対象とする。それを追放する。それのコントローラーは、それのパワーに等しい点数のライフを得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/0/2099e4b3-1499-42af-a9b8-ec2077076a20.jpg?1794274386"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/0/2099e4b3-1499-42af-a9b8-ec2077076a20.jpg?1794274386",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/7/375fd2cb-443b-4be4-ad60-6d1a8e74f510.jpg?1783947519"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/7/375fd2cb-443b-4be4-ad60-6d1a8e74f510.jpg?1783947519",
+  "pairs": []
+ },
+ {
+  "index": 10,
+  "nameEn": "Erode",
+  "aliases": [],
+  "nameJa": "浸食作用",
+  "colorGroup": "White",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Destroy target creature or planeswalker. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+  "textJa": "クリーチャーやプレインズウォーカーである１体を対象とする。それを破壊する。それのコントローラーは「自分のライブラリーから基本土地・カード１枚を探し、タップ状態で戦場に出す。その後、ライブラリーを切り直す。」を選んでもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/e/4e219276-541b-4ef0-9fff-08f4d6370803.jpg?1788982778"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/e/4e219276-541b-4ef0-9fff-08f4d6370803.jpg?1788982778",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/7/67af20f7-666f-48fb-863b-15bc5b17ab09.jpg?1783903600"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/7/67af20f7-666f-48fb-863b-15bc5b17ab09.jpg?1783903600",
+  "pairs": []
+ },
+ {
+  "index": 11,
+  "nameEn": "Jace, Vryn's Prodigy",
+  "aliases": [
+   "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+  ],
+  "nameJa": "ヴリンの神童、ジェイス",
+  "colorGroup": "Blue",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Wizard",
+  "typeJa": "伝説のクリーチャー — 人間・ウィザード // プレインズウォーカー ― - ジェイス",
+  "textEn": "{T}: Draw a card, then discard a card. If there are five or more cards in your graveyard, exile Jace, then return him to the battlefield transformed under his owner's control.\n+1: Up to one target creature gets -2/-0 until your next turn.\n−3: You may cast target instant or sorcery card from your graveyard this turn. If that spell would be put into your graveyard, exile it instead.\n−9: You get an emblem with \"Whenever you cast a spell, target opponent mills five cards.\"",
+  "textJa": "{T}：カードを１枚引き、その後カードを１枚捨てる。あなたの墓地にカードが５枚以上あるなら、ヴリンの神童、ジェイスを追放し、その後、これを変身させた状態でオーナーのコントロール下で戦場に戻す。\n\n+1：クリーチャーを最大１体まで対象とする。あなたの次のターンまで、それは－２/－０の修整を受ける。−3：あなたの墓地にある、インスタント・カード１枚かソーサリー・カード１枚を対象とする。このターン、あなたはそれを唱えてもよい。このターンにそのカードが墓地に置かれるなら、代わりにそれを追放する。−9：あなたは「あなたが呪文を１つ唱えるたび、対戦相手１人を対象とする。そのプレイヤーは自分のライブラリーの一番上から５枚のカードを自分の墓地に置く。」を持つ紋章を得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/d/fd0efa2b-235c-4e44-8353-39fe560dc4e8.jpg?1782961211",
+   "https://cards.scryfall.io/normal/back/f/d/fd0efa2b-235c-4e44-8353-39fe560dc4e8.jpg?1782961211"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/d/fd0efa2b-235c-4e44-8353-39fe560dc4e8.jpg?1782961211",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/2/02d6d693-f1f3-4317-bcc0-c21fa8490d38.jpg?1783938353",
+   "https://cards.scryfall.io/normal/back/0/2/02d6d693-f1f3-4317-bcc0-c21fa8490d38.jpg?1783938353"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/2/02d6d693-f1f3-4317-bcc0-c21fa8490d38.jpg?1783938353",
+  "pairs": []
+ },
+ {
+  "index": 12,
+  "nameEn": "Phantasmal Image",
+  "aliases": [],
+  "nameJa": "幻影の像",
+  "colorGroup": "Blue",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Illusion",
+  "typeJa": null,
+  "textEn": "You may have this creature enter as a copy of any creature on the battlefield, except it's an Illusion in addition to its other types and it has \"When this creature becomes the target of a spell or ability, sacrifice it.\"",
+  "textJa": "幻影の像を、他のタイプに加えてイリュージョンであり「このクリーチャーが呪文や能力の対象になったとき、これを生け贄に捧げる。」を持つことを除き、戦場にあるクリーチャー１体のコピーとして戦場に出してもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/3/a3589a98-8312-49b7-9efa-03825e13a90f.jpg?1792433063"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/3/a3589a98-8312-49b7-9efa-03825e13a90f.jpg?1792433063",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/8/98e7bf8f-dba7-4005-8cee-634c9153931d.jpg?1792506383"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/8/98e7bf8f-dba7-4005-8cee-634c9153931d.jpg?1792506383",
+  "pairs": [
+   "GU"
+  ]
+ },
+ {
+  "index": 13,
+  "nameEn": "Snapcaster Mage",
+  "aliases": [],
+  "nameJa": "瞬唱の魔道士",
+  "colorGroup": "Blue",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Human Wizard",
+  "typeJa": "クリーチャー — 人間・ウィザード",
+  "textEn": "Flash\nWhen this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback cost. Then exile it.)",
+  "textJa": "瞬速\n瞬唱の魔道士が戦場に出たとき、あなたの墓地にありインスタントかソーサリーであるカード１枚を対象とする。ターン終了時まで、それはフラッシュバックを得る。そのフラッシュバック・コストは、それのマナ・コストに等しい。（あなたはあなたの墓地から、そのカードをそれのフラッシュバック・コストで唱えてもよい。その後、それを追放する。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/5/35f786b6-7bdf-401e-8953-3fd4e7dc5340.jpg?1782795321"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/5/35f786b6-7bdf-401e-8953-3fd4e7dc5340.jpg?1782795321",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/e/7e41765e-43fe-461d-baeb-ee30d13d2d93.jpg?1783933834"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/e/7e41765e-43fe-461d-baeb-ee30d13d2d93.jpg?1783933834",
+  "pairs": [
+   "UB",
+   "UR"
+  ]
+ },
+ {
+  "index": 14,
+  "nameEn": "Vendilion Clique",
+  "aliases": [],
+  "nameJa": "ヴェンディリオン三人衆",
+  "colorGroup": "Blue",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Faerie Wizard",
+  "typeJa": "伝説のクリーチャー — フェアリー・ウィザード",
+  "textEn": "Flash\nFlying\nWhen Vendilion Clique enters, look at target player's hand. You may choose a nonland card from it. If you do, that player reveals the chosen card, puts it on the bottom of their library, then draws a card.",
+  "textJa": "瞬速\n飛行\nヴェンディリオン三人衆が戦場に出たとき、プレイヤー１人を対象とする。そのプレイヤーの手札を見る。あなたはその中から土地でないカード１枚を選んでもよい。そうしたなら、そのプレイヤーはその選ばれたカードを公開し、自分のライブラリーの一番下に置き、その後、カード１枚を引く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/5/c/5cc8c6f9-37c6-478d-a48a-1b601ec2f877.jpg?1782835720"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/5/c/5cc8c6f9-37c6-478d-a48a-1b601ec2f877.jpg?1782835720",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/5/f53d8540-fb6d-4d4c-b467-ebfbfa53c880.jpg?1783942794"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/5/f53d8540-fb6d-4d4c-b467-ebfbfa53c880.jpg?1783942794",
+  "pairs": [
+   "WU",
+   "UB",
+   "GU"
+  ]
+ },
+ {
+  "index": 15,
+  "nameEn": "Phyrexian Metamorph",
+  "aliases": [],
+  "nameJa": "ファイレクシアの変（へん）形（けい）者（しゃ）",
+  "colorGroup": "Blue",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Artifact Creature — Phyrexian Shapeshifter",
+  "typeJa": "アーティファクト・クリーチャー — ファイレクシアン・多相の戦士",
+  "textEn": "({U/P} can be paid with either {U} or 2 life.)\nYou may have this creature enter as a copy of any artifact or creature on the battlefield, except it's an artifact in addition to its other types.",
+  "textJa": "（{U/P}は{U}でも２点のライフでも支払うことができる。）\nあなたはファイレクシアの変形者を、これが他のタイプに加えてアーティファクトであることを除き、戦場にありアーティファクトやクリーチャーである１つのコピーとして戦場に出してもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/5/f5a8e5dd-c81e-45e3-89c6-3a6535b0d787.jpg?1782837468"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/5/f5a8e5dd-c81e-45e3-89c6-3a6535b0d787.jpg?1782837468",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/2/d2e27911-87cb-49a0-a34f-6afe4bddd592.jpg?1783941318"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/2/d2e27911-87cb-49a0-a34f-6afe4bddd592.jpg?1783941318",
+  "pairs": [
+   "GU"
+  ]
+ },
+ {
+  "index": 16,
+  "nameEn": "Mulldrifter",
+  "aliases": [],
+  "nameJa": "熟考漂い",
+  "colorGroup": "Blue",
+  "mv": 5,
+  "type": "Creature",
+  "typeEn": "Creature — Elemental",
+  "typeJa": null,
+  "textEn": "Flying\nWhen this creature enters, draw two cards.\nEvoke {2}{U} (You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)",
+  "textJa": "飛行\nこのクリーチャーが戦場に出たとき、カード２枚を引く。\n想起{2}{U}（この呪文を想起コストで唱えてもよい。そうしたなら、これが戦場に出たとき、これを生け贄に捧げる。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/f/ef951619-bd85-4d49-8881-db26658aa038.jpg?1794279920"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/f/ef951619-bd85-4d49-8881-db26658aa038.jpg?1794279920",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/4/8/48cbc1ad-23ad-4666-b178-060ee602fc6d.jpg?1783942503"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/4/8/48cbc1ad-23ad-4666-b178-060ee602fc6d.jpg?1783942503",
+  "pairs": [
+   "WU",
+   "UB",
+   "GU"
+  ]
+ },
+ {
+  "index": 17,
+  "nameEn": "Tishana's Tidebinder",
+  "aliases": [],
+  "nameJa": "ティシャーナの潮縛り",
+  "colorGroup": "Blue",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Merfolk Wizard",
+  "typeJa": "クリーチャー — マーフォーク・ウィザード",
+  "textEn": "Flash\nWhen this creature enters, counter up to one target activated or triggered ability. If an ability of an artifact, creature, or planeswalker is countered this way, that permanent loses all abilities for as long as this creature remains on the battlefield. (Mana abilities can't be targeted.)",
+  "textJa": "瞬速\nティシャーナの潮縛りが戦場に出たとき、起動型や誘発型である能力最大１つを対象とする。それを打ち消す。これによりアーティファクトやクリーチャーやプレインズウォーカーの能力が打ち消されたなら、ティシャーナの潮縛りが戦場にあり続けるかぎり、そのパーマネントはすべての能力を失う。（マナ能力は対象にできない。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/e/8e51e887-aaa5-47f4-b9b6-7156340e8401.jpg?1783907939"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/e/8e51e887-aaa5-47f4-b9b6-7156340e8401.jpg?1783907939",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/0/604e2bfc-655d-4d3e-98aa-374780ca4016.jpg?1783913695"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/0/604e2bfc-655d-4d3e-98aa-374780ca4016.jpg?1783913695",
+  "pairs": [
+   "WU"
+  ]
+ },
+ {
+  "index": 18,
+  "nameEn": "Jace, the Mind Sculptor",
+  "aliases": [],
+  "nameJa": "精神を刻む者、ジェイス",
+  "colorGroup": "Blue",
+  "mv": 4,
+  "type": "Planeswalker",
+  "typeEn": "Legendary Planeswalker — Jace",
+  "typeJa": "伝説のプレインズウォーカー — ジェイス",
+  "textEn": "+2: Look at the top card of target player's library. You may put that card on the bottom of that player's library.\n0: Draw three cards, then put two cards from your hand on top of your library in any order.\n−1: Return target creature to its owner's hand.\n−12: Exile all cards from target player's library, then that player shuffles their hand into their library.",
+  "textJa": "+2：プレイヤー１人を対象とする。そのプレイヤーのライブラリーの一番上にあるカード１枚を見る。そのカードをそのプレイヤーのライブラリーの一番下に置いてもよい。\n0：カード３枚を引く。その後、あなたの手札にあるカード２枚をあなたのライブラリーの一番上に望む順番で置く。\n-1：クリーチャー１体を対象とする。それをオーナーの手札に戻す。\n-12：プレイヤー１人を対象とする。そのプレイヤーのライブラリーにあるすべてのカードを追放する。その後、そのプレイヤーは、自分の手札を自分のライブラリーに加えて切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/e/1e1d197a-3fa9-40c6-b22b-68700206e332.jpg?1782788191"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/e/1e1d197a-3fa9-40c6-b22b-68700206e332.jpg?1782788191",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/e/0e606072-a3aa-4300-ba90-ec92a721fa76.jpg?1792506267"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/e/0e606072-a3aa-4300-ba90-ec92a721fa76.jpg?1792506267",
+  "pairs": [
+   "WU",
+   "UB",
+   "UR"
+  ]
+ },
+ {
+  "index": 19,
+  "nameEn": "Counterspell",
+  "aliases": [],
+  "nameJa": "対抗呪文",
+  "colorGroup": "Blue",
+  "mv": 2,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Counter target spell.",
+  "textJa": "呪文１つを対象とする。それを打ち消す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/9/3976f51a-923d-480c-9971-c0fa4157ae5a.jpg?1782766520"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/9/3976f51a-923d-480c-9971-c0fa4157ae5a.jpg?1782766520",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/9/394d65a0-0792-43d5-ab09-354cf8984428.jpg?1783944222"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/9/394d65a0-0792-43d5-ab09-354cf8984428.jpg?1783944222",
+  "pairs": []
+ },
+ {
+  "index": 20,
+  "nameEn": "Mana Leak",
+  "aliases": [],
+  "nameJa": "マナ漏出",
+  "colorGroup": "Blue",
+  "mv": 2,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": "インスタント",
+  "textEn": "Counter target spell unless its controller pays {3}.",
+  "textJa": "呪文１つを対象とする。それのコントローラーが{3}を支払わないかぎり、それを打ち消す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/e/6ecbb92a-9eec-4a97-a300-92757a834886.jpg?1782847912"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/e/6ecbb92a-9eec-4a97-a300-92757a834886.jpg?1782847912",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/e/dea41eb7-5828-4735-bca1-0dbb0fda04e3.jpg?1783944221"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/e/dea41eb7-5828-4735-bca1-0dbb0fda04e3.jpg?1783944221",
+  "pairs": []
+ },
+ {
+  "index": 21,
+  "nameEn": "Miscalculation",
+  "aliases": [],
+  "nameJa": "誤算",
+  "colorGroup": "Blue",
+  "mv": 2,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Counter target spell unless its controller pays {2}.\nCycling {2} ({2}, Discard this card: Draw a card.)",
+  "textJa": null,
+  "imagesJa": [],
+  "smallJa": null,
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/4/b/4b4956a2-9a39-4152-9c98-70e4b2acfa26.jpg?1783946245"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/4/b/4b4956a2-9a39-4152-9c98-70e4b2acfa26.jpg?1783946245",
+  "pairs": []
+ },
+ {
+  "index": 22,
+  "nameEn": "Ponder",
+  "aliases": [],
+  "nameJa": "思案",
+  "colorGroup": "Blue",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": null,
+  "textEn": "Look at the top three cards of your library, then put them back in any order. You may shuffle.\nDraw a card.",
+  "textJa": "あなたのライブラリーの一番上にあるカード３枚を見て、その後、望む順番で戻す。ライブラリーを切り直してもよい。\nカード１枚を引く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/8/7878b7af-eb73-41bd-acce-2ae9fd98ebef.jpg?1794274624"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/8/7878b7af-eb73-41bd-acce-2ae9fd98ebef.jpg?1794274624",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/5/15813b4a-9eee-4724-97f3-c1b845cba330.jpg?1783942812"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/5/15813b4a-9eee-4724-97f3-c1b845cba330.jpg?1783942812",
+  "pairs": []
+ },
+ {
+  "index": 23,
+  "nameEn": "Preordain",
+  "aliases": [],
+  "nameJa": "定業",
+  "colorGroup": "Blue",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": null,
+  "textEn": "Scry 2, then draw a card. (To scry 2, look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)",
+  "textJa": "占術２を行う。その後、カード１枚を引く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/7/f744bb9c-a047-4938-81cf-f70ef3c50e52.jpg?1782760164"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/7/f744bb9c-a047-4938-81cf-f70ef3c50e52.jpg?1782760164",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/3/d382c608-b3db-4112-b0c3-0e12199c4898.jpg?1783927080"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/3/d382c608-b3db-4112-b0c3-0e12199c4898.jpg?1783927080",
+  "pairs": []
+ },
+ {
+  "index": 24,
+  "nameEn": "Knight of the Ebon Legion",
+  "aliases": [],
+  "nameJa": "漆黒軍の騎士",
+  "colorGroup": "Black",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Vampire Knight",
+  "typeJa": "クリーチャー — 吸血鬼・騎士",
+  "textEn": "{2}{B}: This creature gets +3/+3 and gains deathtouch until end of turn.\nAt the beginning of your end step, if a player lost 4 or more life this turn, put a +1/+1 counter on this creature. (Damage causes loss of life.)",
+  "textJa": "{2}{B}：ターン終了時まで、漆黒軍の騎士は＋３/＋３の修整を受け接死を得る。\nあなたの終了ステップの開始時に、プレイヤーがこのターンにライフを４点以上失っていた場合、漆黒軍の騎士の上に＋１/＋１カウンターを１個置く。（ダメージによりライフは失われる。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/5/45c37ca4-6573-4b60-8f21-5321c574d51a.jpg?1782917600"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/5/45c37ca4-6573-4b60-8f21-5321c574d51a.jpg?1782917600",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/2/9/29425426-7bf2-4872-aa35-c12c22801edd.jpg?1783932992"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/2/9/29425426-7bf2-4872-aa35-c12c22801edd.jpg?1783932992",
+  "pairs": [
+   "BR",
+   "WB"
+  ]
+ },
+ {
+  "index": 25,
+  "nameEn": "Emperor of Bones",
+  "aliases": [],
+  "nameJa": "骨の皇帝",
+  "colorGroup": "Black",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Skeleton Noble",
+  "typeJa": "クリーチャー — スケルトン・貴族",
+  "textEn": "At the beginning of combat on your turn, exile up to one target card from a graveyard.\n{1}{B}: Adapt 2.\nWhenever one or more +1/+1 counters are put on this creature, put a creature card exiled with this creature onto the battlefield under your control with a finality counter on it. It gains haste. Sacrifice it at the beginning of the next end step.",
+  "textJa": "あなたのターンの戦闘の開始時に、墓地にあるカード最大１枚を対象とする。それを追放する。\n{1}{B}：順応２を行う。\n骨の皇帝の上に１個以上の＋１/＋１カウンターが置かれるたび、骨の皇帝によって追放されているクリーチャー・カード１枚をあなたのコントロール下で最終カウンター１個が置かれた状態で戦場に出す。それは速攻を得る。次の終了ステップの開始時に、それを生け贄に捧げる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/b/7b785efa-e1b6-4876-9394-d9a49d23cce0.jpg?1782793752"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/b/7b785efa-e1b6-4876-9394-d9a49d23cce0.jpg?1782793752",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/d/edfbba55-38b1-4994-ba6f-de09af4098dc.jpg?1783911157"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/d/edfbba55-38b1-4994-ba6f-de09af4098dc.jpg?1783911157",
+  "pairs": [
+   "UB",
+   "BG"
+  ]
+ },
+ {
+  "index": 26,
+  "nameEn": "Ravenous Chupacabra",
+  "aliases": [],
+  "nameJa": "貪欲なチュパカブラ",
+  "colorGroup": "Black",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Creature — Beast Horror",
+  "typeJa": "クリーチャー — ビースト・ホラー",
+  "textEn": "When this creature enters, destroy target creature an opponent controls.",
+  "textJa": "貪欲なチュパカブラが戦場に出たとき、対戦相手がコントロールしているクリーチャー１体を対象とする。それを破壊する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/a/3a2e69a6-853d-423e-967c-17830a9343f4.jpg?1782803789"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/a/3a2e69a6-853d-423e-967c-17830a9343f4.jpg?1782803789",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/e/9e2af348-e768-44ca-b847-d541a0b0e6e0.jpg?1783924586"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/e/9e2af348-e768-44ca-b847-d541a0b0e6e0.jpg?1783924586",
+  "pairs": [
+   "BR"
+  ]
+ },
+ {
+  "index": 27,
+  "nameEn": "Shriekmaw",
+  "aliases": [],
+  "nameJa": "叫び大口",
+  "colorGroup": "Black",
+  "mv": 5,
+  "type": "Creature",
+  "typeEn": "Creature — Elemental",
+  "typeJa": null,
+  "textEn": "Fear (This creature can't be blocked except by artifact creatures and/or black creatures.)\nWhen this creature enters, destroy target nonartifact, nonblack creature.\nEvoke {1}{B} (You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)",
+  "textJa": "畏怖（このクリーチャーは、アーティファクトでも黒でもないクリーチャーにはブロックされない。）\nこのクリーチャーが戦場に出たとき、アーティファクトでも黒でもないクリーチャー１体を対象とする。それを破壊する。\n想起{1}{B}（この呪文を想起コストで唱えてもよい。そうしたなら、これが戦場に出たとき、これを生け贄に捧げる。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/4/8459aee6-a4bd-4252-8b10-ce0820539eda.jpg?1794280446"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/4/8459aee6-a4bd-4252-8b10-ce0820539eda.jpg?1794280446",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/c/6c61bd2c-1c73-42f6-aa8b-449aee7e5ddd.jpg?1783942837"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/c/6c61bd2c-1c73-42f6-aa8b-449aee7e5ddd.jpg?1783942837",
+  "pairs": [
+   "UB",
+   "BR",
+   "BG"
+  ]
+ },
+ {
+  "index": 28,
+  "nameEn": "Metamorphosis Fanatic",
+  "aliases": [],
+  "nameJa": "変化の狂信者",
+  "colorGroup": "Black",
+  "mv": 6,
+  "type": "Creature",
+  "typeEn": "Creature — Human Cleric",
+  "typeJa": "クリーチャー — 人間・クレリック",
+  "textEn": "Lifelink\nWhen this creature enters, return up to one target creature card from your graveyard to the battlefield with a lifelink counter on it.\nMiracle {1}{B} (You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)",
+  "textJa": "絆魂\n変化の狂信者が戦場に出たとき、あなたの墓地にあるクリーチャー・カード最大１枚を対象とする。それを絆魂カウンター１個が置かれた状態で戦場に戻す。\n奇跡{1}{B} （あなたがこのターンに最初に引いたカードとしてこのカードを引き、すぐに公開したとき、奇跡コストを支払うことでこれを唱えてもよい。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/8/18fb0903-3e23-4d3b-b5ff-b7370c112813.jpg?1782787156"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/8/18fb0903-3e23-4d3b-b5ff-b7370c112813.jpg?1782787156",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/4/8/48acd7ae-d61a-451a-b03a-0c93b548b908.jpg?1783909648"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/4/8/48acd7ae-d61a-451a-b03a-0c93b548b908.jpg?1783909648",
+  "pairs": [
+   "UB",
+   "BG"
+  ]
+ },
+ {
+  "index": 29,
+  "nameEn": "Thoughtseize",
+  "aliases": [],
+  "nameJa": "思考囲い",
+  "colorGroup": "Black",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": "ソーサリー",
+  "textEn": "Target player reveals their hand. You choose a nonland card from it. That player discards that card. You lose 2 life.",
+  "textJa": "プレイヤー１人を対象とする。そのプレイヤーは自分の手札を公開する。あなたはその中から土地でないカード１枚を選ぶ。そのプレイヤーはそのカードを捨てる。あなたは２点のライフを失う。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/9/a9261805-7903-4126-936a-d818d94aed64.jpg?1789550665"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/9/a9261805-7903-4126-936a-d818d94aed64.jpg?1789550665",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/d/3df8c148-e87d-4043-9d8b-ec72bf8b6d5d.jpg?1783942883"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/d/3df8c148-e87d-4043-9d8b-ec72bf8b6d5d.jpg?1783942883",
+  "pairs": [
+   "UB",
+   "WB"
+  ]
+ },
+ {
+  "index": 30,
+  "nameEn": "Zidane Tribal",
+  "aliases": [
+   "Ragavan, Nimble Pilferer"
+  ],
+  "nameJa": "敏捷なこそ泥、ラガバン",
+  "colorGroup": "Red",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Monkey Pirate",
+  "typeJa": null,
+  "textEn": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
+  "textJa": "ジタン・トライバルがプレイヤー１人に戦闘ダメージを与えるたび、宝物・トークン１つを生成し、そのプレイヤーのライブラリーの一番上にあるカード１枚を追放する。ターン終了時まで、あなたはそのカードを唱えてもよい。\n疾駆{1}{R}",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/8/9821a04c-77d6-4cc4-8683-ac9760c81ccb.jpg?1782770380"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/8/9821a04c-77d6-4cc4-8683-ac9760c81ccb.jpg?1782770380",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/a/7/a71d1ec3-2d7a-4749-8936-8bf7a8b83d84.jpg?1783906379"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/a/7/a71d1ec3-2d7a-4749-8936-8bf7a8b83d84.jpg?1783906379",
+  "pairs": [
+   "RW"
+  ]
+ },
+ {
+  "index": 31,
+  "nameEn": "Samut, Hazoret's Champion",
+  "aliases": [],
+  "nameJa": "ハゾレトの勇者、サムト",
+  "colorGroup": "Red",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Warrior Cleric",
+  "typeJa": null,
+  "textEn": "Creatures you control have haste.",
+  "textJa": "あなたがコントロールしているすべてのクリーチャーは速攻を持つ。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/b/2b151da0-a050-4284-87e8-4a627ae2e8bb.jpg?1790688050"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/b/2b151da0-a050-4284-87e8-4a627ae2e8bb.jpg?1790688050",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/9/f909fe3b-c349-4a19-90ad-aa51f8e73b66.jpg?1790135674"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/9/f909fe3b-c349-4a19-90ad-aa51f8e73b66.jpg?1790135674",
+  "pairs": []
+ },
+ {
+  "index": 32,
+  "nameEn": "Fury",
+  "aliases": [],
+  "nameJa": "激情",
+  "colorGroup": "Red",
+  "mv": 5,
+  "type": "Creature",
+  "typeEn": "Creature — Elemental Incarnation",
+  "typeJa": null,
+  "textEn": "Double strike\nWhen this creature enters, it deals 4 damage divided as you choose among any number of target creatures and/or planeswalkers.\nEvoke—Exile a red card from your hand.",
+  "textJa": "二段攻撃\nこのクリーチャーが戦場に出たとき、望む数の、クリーチャーやプレインズウォーカーを対象とし、４点分を割り振る。これはそれらにその割り振ったダメージを与える。\n想起―あなたの手札にある赤のカード１枚を追放する。（この呪文を想起コストで唱えてもよい。そうしたなら、これが戦場に出たとき、これを生け贄に捧げる。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/4/f4a0bf98-ccfd-4583-8e57-9cea9e4b63ec.jpg?1794279582"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/4/f4a0bf98-ccfd-4583-8e57-9cea9e4b63ec.jpg?1794279582",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/7/071daca8-ccc6-4707-843e-adac40dd1588.jpg?1783926770"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/7/071daca8-ccc6-4707-843e-adac40dd1588.jpg?1783926770",
+  "pairs": [
+   "BR"
+  ]
+ },
+ {
+  "index": 33,
+  "nameEn": "Overlord of the Boilerbilges",
+  "aliases": [],
+  "nameJa": "ボイラービルジの大主",
+  "colorGroup": "Red",
+  "mv": 6,
+  "type": "Creature",
+  "typeEn": "Enchantment Creature — Avatar Horror",
+  "typeJa": "クリーチャー・エンチャント — アバター・ホラー",
+  "textEn": "Impending 4—{2}{R}{R} (If you cast this spell for its impending cost, it enters with four time counters and isn't a creature until the last is removed. At the beginning of your end step, remove a time counter from it.)\nWhenever this permanent enters or attacks, it deals 4 damage to any target.",
+  "textJa": "兆候４ — {2}{R}{R}（これの兆候コストでこの呪文を唱えたなら、これは時間カウンター４個が置かれた状態で戦場に出て、最後の時間カウンターが取り除かれるまで、これはクリーチャーではない。あなたの終了ステップの開始時に、これの上から時間カウンター１個を取り除く。\nボイラービルジの大主が戦場に出るか攻撃するたび、１つを対象とする。これはそれに４点のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/e/8ebc59ce-2f84-48f3-9051-5866bef6177f.jpg?1782784981"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/e/8ebc59ce-2f84-48f3-9051-5866bef6177f.jpg?1782784981",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/5/d58d3545-043a-457a-8324-facc3c2363ec.jpg?1783909466"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/5/d58d3545-043a-457a-8324-facc3c2363ec.jpg?1783909466",
+  "pairs": []
+ },
+ {
+  "index": 34,
+  "nameEn": "Chandra, Torch of Defiance",
+  "aliases": [],
+  "nameJa": "反逆の先導者、チャンドラ",
+  "colorGroup": "Red",
+  "mv": 4,
+  "type": "Planeswalker",
+  "typeEn": "Legendary Planeswalker — Chandra",
+  "typeJa": null,
+  "textEn": "+1: Exile the top card of your library. You may cast that card. If you don't, Chandra deals 2 damage to each opponent.\n+1: Add {R}{R}.\n−3: Chandra deals 4 damage to target creature.\n−7: You get an emblem with \"Whenever you cast a spell, this emblem deals 5 damage to any target.\"",
+  "textJa": "+1：あなたのライブラリーの一番上にあるカード１枚を追放する。そのカードを唱えてもよい。そうしないなら、これは各対戦相手にそれぞれ２点のダメージを与える。\n+1：{R}{R}を加える。\n-3：クリーチャー１体を対象とする。これはそれに４点のダメージを与える。\n-7：「あなたが呪文１つを唱えるたび、１つを対象とする。この紋章はそれに５点のダメージを与える。」の紋章を得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/5/a/5a49a6c8-5c7a-4e74-b286-aa32b5dcb4df.jpg?1790687854"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/5/a/5a49a6c8-5c7a-4e74-b286-aa32b5dcb4df.jpg?1790687854",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/f/ff8086cd-b868-4f4e-823e-2635ad7ebc07.jpg?1783937196"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/f/ff8086cd-b868-4f4e-823e-2635ad7ebc07.jpg?1783937196",
+  "pairs": [
+   "UR"
+  ]
+ },
+ {
+  "index": 35,
+  "nameEn": "Lightning Bolt",
+  "aliases": [],
+  "nameJa": "稲妻",
+  "colorGroup": "Red",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Lightning Bolt deals 3 damage to any target.",
+  "textJa": "１つを対象とする。稲妻はそれに３点のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/9/89ea9a01-a4e9-43c5-bdd7-3a0e4dcec0f3.jpg?1785282945"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/9/89ea9a01-a4e9-43c5-bdd7-3a0e4dcec0f3.jpg?1785282945",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/1/310de1ef-f1b6-4b61-9d6c-6b70382a7f95.jpg?1783947637"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/1/310de1ef-f1b6-4b61-9d6c-6b70382a7f95.jpg?1783947637",
+  "pairs": [
+   "RW"
+  ]
+ },
+ {
+  "index": 36,
+  "nameEn": "Flame Slash",
+  "aliases": [],
+  "nameJa": "炎の斬りつけ",
+  "colorGroup": "Red",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": "ソーサリー",
+  "textEn": "Flame Slash deals 4 damage to target creature.",
+  "textJa": "クリーチャー１体を対象とする。炎の斬りつけはそれに４点のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/3/23d5c95f-3c5d-450b-a638-cd6d0a22c5f8.jpg?1782949614"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/3/23d5c95f-3c5d-450b-a638-cd6d0a22c5f8.jpg?1782949614",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/2/124c6c0f-d16b-4ec0-aa78-a9595f8888d4.jpg?1783940065"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/2/124c6c0f-d16b-4ec0-aa78-a9595f8888d4.jpg?1783940065",
+  "pairs": []
+ },
+ {
+  "index": 37,
+  "nameEn": "Scavenging Ooze",
+  "aliases": [],
+  "nameJa": "漁る軟泥",
+  "colorGroup": "Green",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Ooze",
+  "typeJa": "クリーチャー — ウーズ",
+  "textEn": "{G}: Exile target card from a graveyard. If it was a creature card, put a +1/+1 counter on this creature and you gain 1 life.",
+  "textJa": "{G}：墓地にあるカード１枚を対象とする。それを追放する。それがクリーチャー・カードなら、このクリーチャーの上に＋１/＋１カウンター１個を置き、１点のライフを得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/b/3/b3c6d38d-a76a-4441-941d-f0aafb4c4167.jpg?1791689535"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/b/3/b3c6d38d-a76a-4441-941d-f0aafb4c4167.jpg?1791689535",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/5/b/5b2198b7-ba8f-4097-89c9-d6644feb70bd.jpg?1787738918"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/5/b/5b2198b7-ba8f-4097-89c9-d6644feb70bd.jpg?1787738918",
+  "pairs": [
+   "BG"
+  ]
+ },
+ {
+  "index": 38,
+  "nameEn": "Eternal Witness",
+  "aliases": [],
+  "nameJa": "永遠の証人",
+  "colorGroup": "Green",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Human Shaman",
+  "typeJa": "クリーチャー — 人間・シャーマン",
+  "textEn": "When this creature enters, you may return target card from your graveyard to your hand.",
+  "textJa": "永遠の証人が戦場に出たとき、あなたの墓地にあるカード１枚を対象とする。それをあなたの手札に戻してもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/1/e151d007-34ee-4762-ac1c-2f402262abac.jpg?1782794748"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/1/e151d007-34ee-4762-ac1c-2f402262abac.jpg?1782794748",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/5/0574d09f-5667-4ecf-bbbb-a1a0ed24068d.jpg?1787726910"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/5/0574d09f-5667-4ecf-bbbb-a1a0ed24068d.jpg?1787726910",
+  "pairs": [
+   "BG",
+   "GU"
+  ]
+ },
+ {
+  "index": 39,
+  "nameEn": "Agonasaur Rex",
+  "aliases": [],
+  "nameJa": "アゴナサウルス・レックス",
+  "colorGroup": "Green",
+  "mv": 5,
+  "type": "Creature",
+  "typeEn": "Creature — Dinosaur",
+  "typeJa": "クリーチャー — 恐竜",
+  "textEn": "Trample\nCycling {2}{G} ({2}{G}, Discard this card: Draw a card.)\nWhen you cycle this card, put two +1/+1 counters on up to one target creature or Vehicle. It gains trample and indestructible until end of turn.",
+  "textJa": "トランプル\nサイクリング{2}{G}（{2}{G}, このカードを捨てる：カード１枚を引く。）\nこのカードをサイクリングしたとき、クリーチャーや機体である最大１体を対象とする。それの上に＋１/＋１カウンター２個を置く。ターン終了時まで、それはトランプルと破壊不能を得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/c/d/cdde25ea-dcf1-4d24-a910-3c8c9124ca92.jpg?1782777922"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/c/d/cdde25ea-dcf1-4d24-a910-3c8c9124ca92.jpg?1782777922",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/2/328d60a4-af43-4a2e-98b5-1098478eeb02.jpg?1783907814"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/2/328d60a4-af43-4a2e-98b5-1098478eeb02.jpg?1783907814",
+  "pairs": [
+   "RG",
+   "BG"
+  ]
+ },
+ {
+  "index": 40,
+  "nameEn": "Tireless Tracker",
+  "aliases": [],
+  "nameJa": "不屈の追跡者",
+  "colorGroup": "Green",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Human Scout",
+  "typeJa": null,
+  "textEn": "Landfall — Whenever a land you control enters, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nWhenever you sacrifice a Clue, put a +1/+1 counter on this creature.",
+  "textJa": "上陸 ― あなたがコントロールしている土地１つが戦場に出るたび、調査を行う。\nあなたが手掛かり１つを生け贄に捧げるたび、このクリーチャーの上に＋１/＋１カウンター１個を置く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/e/0eb060be-9be7-4c3c-bf49-f8caa4b07685.jpg?1794272111"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/e/0eb060be-9be7-4c3c-bf49-f8caa4b07685.jpg?1794272111",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/d/7d12eb1d-1027-436a-86a3-455128cc0641.jpg?1783920210"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/d/7d12eb1d-1027-436a-86a3-455128cc0641.jpg?1783920210",
+  "pairs": [
+   "BG",
+   "GU"
+  ]
+ },
+ {
+  "index": 41,
+  "nameEn": "Courser of Kruphix",
+  "aliases": [],
+  "nameJa": "クルフィックスの狩猟者",
+  "colorGroup": "Green",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Enchantment Creature — Centaur",
+  "typeJa": "クリーチャー・エンチャント — ケンタウルス",
+  "textEn": "Play with the top card of your library revealed.\nYou may play lands from the top of your library.\nLandfall — Whenever a land you control enters, you gain 1 life.",
+  "textJa": "あなたのライブラリーの一番上にあるカード１枚を公開した状態でプレイする。\nあなたはあなたのライブラリーの一番上にある土地をプレイしてもよい。\n&lt;I&gt;上陸 ― 土地１つがあなたのコントロール下で戦場に出るたび、あなたは１点のライフを得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/7/e7d58816-6c92-4ab6-b5f5-012b8e934d37.jpg?1782815069"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/7/e7d58816-6c92-4ab6-b5f5-012b8e934d37.jpg?1782815069",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/a/da5a807f-58e8-4d92-a61c-47bb9b28977f.jpg?1783939536"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/a/da5a807f-58e8-4d92-a61c-47bb9b28977f.jpg?1783939536",
+  "pairs": [
+   "BG"
+  ]
+ },
+ {
+  "index": 42,
+  "nameEn": "Titania, Protector of Argoth",
+  "aliases": [],
+  "nameJa": "アルゴスの庇（ひ）護（ご）者（しゃ）、ティタニア",
+  "colorGroup": "Green",
+  "mv": 5,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Elemental",
+  "typeJa": "伝説のクリーチャー — エレメンタル",
+  "textEn": "When Titania enters, return target land card from your graveyard to the battlefield.\nWhenever a land you control is put into a graveyard from the battlefield, create a 5/3 green Elemental creature token.",
+  "textJa": "アルゴスの庇護者、ティタニアが戦場に出たとき、あなたの墓地にある土地・カード１枚を対象とする。それを戦場に戻す。\nあなたがコントロールしている土地１つが戦場から墓地に置かれるたび、緑の５/３のエレメンタル・クリーチャー・トークン１体を生成する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/e/def575d9-504f-45ac-8e31-4324629bd161.jpg?1782768362"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/e/def575d9-504f-45ac-8e31-4324629bd161.jpg?1782768362",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/1/711f4094-9a78-42f7-8f75-f57af921dd2f.jpg?1783902792"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/1/711f4094-9a78-42f7-8f75-f57af921dd2f.jpg?1783902792",
+  "pairs": [
+   "RG",
+   "GW",
+   "GU"
+  ]
+ },
+ {
+  "index": 43,
+  "nameEn": "Court of Garenbrig",
+  "aliases": [],
+  "nameJa": "ギャレンブリグの宮廷",
+  "colorGroup": "Green",
+  "mv": 3,
+  "type": "Enchantment",
+  "typeEn": "Enchantment",
+  "typeJa": "エンチャント",
+  "textEn": "When this enchantment enters, you become the monarch.\nAt the beginning of your upkeep, distribute two +1/+1 counters among up to two target creatures. Then if you're the monarch, double the number of +1/+1 counters on each creature you control.",
+  "textJa": "ギャレンブリグの宮廷が戦場に出たとき、あなたが統治者になる。\nあなたのアップキープの開始時に、クリーチャー最大２体を対象として２個分を割り振る。それらの上にその割り振った個数の＋１/＋１カウンターを置く。その後、あなたが統治者なら、あなたがコントロールしている各クリーチャーの上にある＋１/＋１カウンターの個数をそれぞれ２倍にする。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/b/4b9b1437-bb05-4038-b96f-f94e805fd9af.jpg?1782812783"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/b/4b9b1437-bb05-4038-b96f-f94e805fd9af.jpg?1782812783",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/b/9b13b7cb-7778-40a2-afb1-035f0531cded.jpg?1783914979"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/b/9b13b7cb-7778-40a2-afb1-035f0531cded.jpg?1783914979",
+  "pairs": [
+   "GW"
+  ]
+ },
+ {
+  "index": 44,
+  "nameEn": "Supreme Verdict",
+  "aliases": [],
+  "nameJa": "至高の評決",
+  "colorGroup": "Multicolored",
+  "mv": 4,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": null,
+  "textEn": "This spell can't be countered.\nDestroy all creatures.",
+  "textJa": "この呪文は打ち消されない。\nすべてのクリーチャーを破壊する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/b/db4cb006-3b7e-4cc7-b2f8-5f8cf0a0c907.jpg?1794272584"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/b/db4cb006-3b7e-4cc7-b2f8-5f8cf0a0c907.jpg?1794272584",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/5/35e3b17c-1af9-4a6d-9cbe-e9d23ea52c53.jpg?1783940382"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/5/35e3b17c-1af9-4a6d-9cbe-e9d23ea52c53.jpg?1783940382",
+  "pairs": [
+   "WU"
+  ]
+ },
+ {
+  "index": 45,
+  "nameEn": "Psychic Frog",
+  "aliases": [],
+  "nameJa": "超能力蛙",
+  "colorGroup": "Multicolored",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Frog",
+  "typeJa": "クリーチャー — カエル",
+  "textEn": "Whenever this creature deals combat damage to a player or planeswalker, draw a card.\nDiscard a card: Put a +1/+1 counter on this creature.\nExile three cards from your graveyard: This creature gains flying until end of turn.",
+  "textJa": "超能力蛙がプレイヤーやプレインズウォーカーである１つに戦闘ダメージを与えるたび、カード１枚を引く。\nカード１枚を捨てる：超能力蛙の上に＋１/＋１カウンター１個を置く。\nあなたの墓地にあるカード３枚を追放する：ターン終了時まで、超能力蛙は飛行を得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/5/1573d78a-faa1-4caa-9dc2-d179bfed17b9.jpg?1782793094"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/5/1573d78a-faa1-4caa-9dc2-d179bfed17b9.jpg?1782793094",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/8/68924203-c3d9-41ce-8ca8-c6dd491eb3ca.jpg?1783911246"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/8/68924203-c3d9-41ce-8ca8-c6dd491eb3ca.jpg?1783911246",
+  "pairs": [
+   "UB"
+  ]
+ },
+ {
+  "index": 46,
+  "nameEn": "Dreadbore",
+  "aliases": [],
+  "nameJa": "戦慄掘り",
+  "colorGroup": "Multicolored",
+  "mv": 2,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": "ソーサリー",
+  "textEn": "Destroy target creature or planeswalker.",
+  "textJa": "クリーチャーやプレインズウォーカーのうち１つを対象とする。それを破壊する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/8/f8eb23dc-8c5c-486c-836b-b35018a533bf.jpg?1782805623"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/8/f8eb23dc-8c5c-486c-836b-b35018a533bf.jpg?1782805623",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/a/8/a83945c6-4dc6-4d9a-9bc2-2d4a264e5422.jpg?1783940341"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/a/8/a83945c6-4dc6-4d9a-9bc2-2d4a264e5422.jpg?1783940341",
+  "pairs": [
+   "BR"
+  ]
+ },
+ {
+  "index": 47,
+  "nameEn": "Kolaghan's Command",
+  "aliases": [],
+  "nameJa": "コラガンの命令",
+  "colorGroup": "Multicolored",
+  "mv": 3,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": "インスタント",
+  "textEn": "Choose two —\n• Return target creature card from your graveyard to your hand.\n• Target player discards a card.\n• Destroy target artifact.\n• Kolaghan's Command deals 2 damage to any target.",
+  "textJa": "以下から２つを選ぶ。\n・あなたの墓地にあるクリーチャー・カード１枚を対象とする。それをあなたの手札に戻す。\n・プレイヤー１人を対象とする。そのプレイヤーはカード１枚を捨てる。\n・アーティファクト１つを対象とする。それを破壊する。\n・１つを対象とする。コラガンの命令はそれに２点のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/f/7f93b437-fdf1-4d69-949d-8b35d3a1471b.jpg?1782794646"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/f/7f93b437-fdf1-4d69-949d-8b35d3a1471b.jpg?1782794646",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/c/7c884e1e-fecb-4330-b3de-5fc2a60f7173.jpg?1783938571"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/c/7c884e1e-fecb-4330-b3de-5fc2a60f7173.jpg?1783938571",
+  "pairs": [
+   "BR"
+  ]
+ },
+ {
+  "index": 48,
+  "nameEn": "Minsc & Boo, Timeless Heroes",
+  "aliases": [],
+  "nameJa": "時を超えた英雄、ミンスクとブー",
+  "colorGroup": "Multicolored",
+  "mv": 4,
+  "type": "Planeswalker",
+  "typeEn": "Legendary Planeswalker — Minsc",
+  "typeJa": "伝説のプレインズウォーカー — ミンスク",
+  "textEn": "When Minsc & Boo enters and at the beginning of your upkeep, you may create Boo, a legendary 1/1 red Hamster creature token with trample and haste.\n+1: Put three +1/+1 counters on up to one target creature with trample or haste.\n−2: Sacrifice a creature. When you do, Minsc & Boo deals X damage to any target, where X is that creature's power. If the sacrificed creature was a Hamster, draw X cards.\nMinsc & Boo, Timeless Heroes can be your commander.",
+  "textJa": "時を超えた英雄、ミンスクとブーが戦場に出たときとあなたのアップキープの開始時に、「ブー」という名前でトランプルと速攻を持つ赤の１/１の伝説のハムスター・クリーチャー・トークン１体を生成してもよい。\n＋１：トランプルや速攻を持つクリーチャー最大１体を対象とする。それの上に＋１/＋１カウンター３個を置く。\n−2：クリーチャー１体を生け贄に捧げる。そうしたとき、クリーチャーやプレインズウォーカーやプレイヤーのうち１つを対象とする。時を超えた英雄、ミンスクとブーはそれにＸ点のダメージを与える。Ｘは、その生け贄に捧げたクリーチャーのパワーに等しい。生け贄に捧げたクリーチャーがハムスターであったなら、カードＸ枚を引く。\n時を超えた英雄、ミンスクとブーは統率者として使用できる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/6/e66ffc80-00e0-4024-b498-980777a8ae43.jpg?1782851771"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/6/e66ffc80-00e0-4024-b498-980777a8ae43.jpg?1782851771",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/2/928036c9-11b8-493e-b9f2-8fbd3487cd19.jpg?1796038415"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/2/928036c9-11b8-493e-b9f2-8fbd3487cd19.jpg?1796038415",
+  "pairs": [
+   "RG"
+  ]
+ },
+ {
+  "index": 49,
+  "nameEn": "Okoye, Mighty and Adored",
+  "aliases": [],
+  "nameJa": "敬愛されし強き戦士、オコエ",
+  "colorGroup": "Multicolored",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Warrior Hero",
+  "typeJa": null,
+  "textEn": "When Okoye enters, you become the monarch.\nAt the beginning of combat on your turn, put a +1/+1 counter on target creature. Whenever that creature attacks the monarch this turn, it gains double strike and trample until end of turn.",
+  "textJa": "これが戦場に出たとき、あなたが統治者になる。\nあなたのターンの戦闘の開始時に、クリーチャー１体を対象とする。それの上に＋１/＋１カウンター１個を置く。このターン、そのクリーチャーが統治者を攻撃するたび、ターン終了時まで、それは二段攻撃とトランプルを得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/7/d76d5639-984b-4ad1-a493-00c525a2ac5d.jpg?1785261100"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/7/d76d5639-984b-4ad1-a493-00c525a2ac5d.jpg?1785261100",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/5/7/57606be3-6603-4265-9b2a-be1d21e08aae.jpg?1783903141"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/5/7/57606be3-6603-4265-9b2a-be1d21e08aae.jpg?1783903141",
+  "pairs": [
+   "GW"
+  ]
+ },
+ {
+  "index": 50,
+  "nameEn": "Lingering Souls",
+  "aliases": [],
+  "nameJa": "未練ある魂",
+  "colorGroup": "Multicolored",
+  "mv": 3,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": null,
+  "textEn": "Create two 1/1 white Spirit creature tokens with flying.\nFlashback {1}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+  "textJa": "飛行を持つ白の１/１のスピリット・クリーチャー・トークン２体を生成する。\nフラッシュバック {1}{B} （あなたの墓地にあるこのカードをフラッシュバック・コストで唱えてもよい。その後、これを追放する。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/c/acc0513e-0c8e-448b-9da2-04c0b014294d.jpg?1790692977"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/c/acc0513e-0c8e-448b-9da2-04c0b014294d.jpg?1790692977",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/d/1d371239-b231-455f-a724-5025284ee023.jpg?1783940868"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/d/1d371239-b231-455f-a724-5025284ee023.jpg?1783940868",
+  "pairs": [
+   "WB"
+  ]
+ },
+ {
+  "index": 51,
+  "nameEn": "Uro, Titan of Nature's Wrath",
+  "aliases": [],
+  "nameJa": "自然の怒りのタイタン、ウーロ",
+  "colorGroup": "Multicolored",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Elder Giant",
+  "typeJa": "伝説のクリーチャー — エルダー・巨人",
+  "textEn": "When Uro enters, sacrifice it unless it escaped.\nWhenever Uro enters or attacks, you gain 3 life and draw a card, then you may put a land card from your hand onto the battlefield.\nEscape—{G}{G}{U}{U}, Exile five other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)",
+  "textJa": "自然の怒りのタイタン、ウーロが戦場に出たとき、これが脱出していないなら、これを生け贄に捧げる。\n自然の怒りのタイタン、ウーロが戦場に出るか攻撃するたび、３点のライフを得、カード１枚を引く。その後、あなたの手札にある土地・カード１枚を戦場に出してもよい。\n脱出―{G}{G}{U}{U}, あなたの墓地にありこれでないカード５枚を追放する。（あなたの墓地にあるこのカードを脱出コストで唱えてもよい。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/d/0de80b32-f296-40ce-a778-c103a5f03abc.jpg?1782794624"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/d/0de80b32-f296-40ce-a778-c103a5f03abc.jpg?1782794624",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/0/e0b06619-d672-4542-a025-2ec3a62b761d.jpg?1783911354"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/0/e0b06619-d672-4542-a025-2ec3a62b761d.jpg?1783911354",
+  "pairs": [
+   "GU"
+  ]
+ },
+ {
+  "index": 52,
+  "nameEn": "Figure of Destiny",
+  "aliases": [],
+  "nameJa": "運命の大立者",
+  "colorGroup": "Multicolored",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Kithkin",
+  "typeJa": "クリーチャー — キスキン",
+  "textEn": "{R/W}: This creature becomes a Kithkin Spirit with base power and toughness 2/2.\n{R/W}{R/W}{R/W}: If this creature is a Spirit, it becomes a Kithkin Spirit Warrior with base power and toughness 4/4.\n{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}: If this creature is a Warrior, it becomes a Kithkin Spirit Warrior Avatar with base power and toughness 8/8, flying, and first strike.",
+  "textJa": "{R/W}：運命の大立者は基本のパワーとタフネスが２/２のキスキン・スピリットになる。\n{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}：運命の大立者が戦士であるなら、これは飛行と先制攻撃を持ち基本のパワーとタフネスが８/８のキスキン・スピリット・戦士・アバターになる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/f/1f043c9e-bc58-49fc-9a54-383280989bbb.jpg?1782847407"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/f/1f043c9e-bc58-49fc-9a54-383280989bbb.jpg?1782847407",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/d/0da69523-cece-425a-b08a-fb27fac29374.jpg?1783942664"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/d/0da69523-cece-425a-b08a-fb27fac29374.jpg?1783942664",
+  "pairs": [
+   "RW"
+  ]
+ },
+ {
+  "index": 53,
+  "nameEn": "Smuggler's Copter",
+  "aliases": [],
+  "nameJa": "密輸人の回転翼機",
+  "colorGroup": "Colorless",
+  "mv": 2,
+  "type": "Artifact",
+  "typeEn": "Artifact — Vehicle",
+  "typeJa": null,
+  "textEn": "Flying\nWhenever this Vehicle attacks or blocks, you may draw a card. If you do, discard a card.\nCrew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)",
+  "textJa": "飛行\n快速飛空艇シュトラールが攻撃かブロックするたび、あなたはカード１枚を引いてもよい。そうしたなら、カード１枚を捨てる。\n搭乗１",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/f/7f154a21-d61d-4275-b0ae-a2dea494b2e0.jpg?1782770362"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/f/7f154a21-d61d-4275-b0ae-a2dea494b2e0.jpg?1782770362",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/8/7832abb5-5107-4603-904e-491b221bd3e3.jpg?1783937147"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/8/7832abb5-5107-4603-904e-491b221bd3e3.jpg?1783937147",
+  "pairs": []
+ },
+ {
+  "index": 54,
+  "nameEn": "Walking Ballista",
+  "aliases": [],
+  "nameJa": "歩行バリスタ",
+  "colorGroup": "Colorless",
+  "mv": 0,
+  "type": "Creature",
+  "typeEn": "Artifact Creature — Construct",
+  "typeJa": null,
+  "textEn": "This creature enters with X +1/+1 counters on it.\n{4}: Put a +1/+1 counter on this creature.\nRemove a +1/+1 counter from this creature: It deals 1 damage to any target.",
+  "textJa": "このクリーチャーは＋１/＋１カウンターＸ個が置かれた状態で戦場に出る。\n{4}：このクリーチャーの上に＋１/＋１カウンター１個を置く。\nこのクリーチャーの上から＋１/＋１カウンター１個を取り除く：１つを対象とする。これはそれに１点のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/d/0da350af-3a47-4711-9188-087954c4b8e9.jpg?1782769109"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/d/0da350af-3a47-4711-9188-087954c4b8e9.jpg?1782769109",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/2/329a8738-3e17-403a-857a-0ba529ce8cd1.jpg?1783936718"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/2/329a8738-3e17-403a-857a-0ba529ce8cd1.jpg?1783936718",
+  "pairs": []
+ },
+ {
+  "index": 55,
+  "nameEn": "Blood Crypt",
+  "aliases": [],
+  "nameJa": "血の墓所",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Swamp Mountain",
+  "typeJa": null,
+  "textEn": "({T}: Add {B} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{B}か{R}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/b/5/b581017a-5b15-4174-bbad-54b667d4fb75.jpg?1794262216"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/b/5/b581017a-5b15-4174-bbad-54b667d4fb75.jpg?1794262216",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/2/f281e16f-0fe1-4095-bd63-0a4479f75c11.jpg?1783943377"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/2/f281e16f-0fe1-4095-bd63-0a4479f75c11.jpg?1783943377",
+  "pairs": []
+ },
+ {
+  "index": 56,
+  "nameEn": "Breeding Pool",
+  "aliases": [],
+  "nameJa": "繁殖池",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Forest Island",
+  "typeJa": null,
+  "textEn": "({T}: Add {G} or {U}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{G}か{U}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/2/42676da6-2d60-4aef-95bd-378524cd6780.jpg?1794262247"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/2/42676da6-2d60-4aef-95bd-378524cd6780.jpg?1794262247",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/9/b98b2a35-ec2b-47fe-903d-dd292e469a3c.jpg?1783943378"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/9/b98b2a35-ec2b-47fe-903d-dd292e469a3c.jpg?1783943378",
+  "pairs": []
+ },
+ {
+  "index": 57,
+  "nameEn": "Godless Shrine",
+  "aliases": [],
+  "nameJa": "神無き祭殿",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Plains Swamp",
+  "typeJa": null,
+  "textEn": "({T}: Add {W} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{W}か{B}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/8/287c4159-fa0e-4883-9c7d-ad36dd78bb1a.jpg?1794262423"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/8/287c4159-fa0e-4883-9c7d-ad36dd78bb1a.jpg?1794262423",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/e/be010c2f-06db-47e3-80bd-df3f2a21ca34.jpg?1783943456"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/e/be010c2f-06db-47e3-80bd-df3f2a21ca34.jpg?1783943456",
+  "pairs": []
+ },
+ {
+  "index": 58,
+  "nameEn": "Hallowed Fountain",
+  "aliases": [],
+  "nameJa": "神聖なる泉",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Plains Island",
+  "typeJa": null,
+  "textEn": "({T}: Add {W} or {U}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{W}か{U}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/9/894c68d9-4176-4321-b04b-8300e5e9c0ad.jpg?1794262450"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/9/894c68d9-4176-4321-b04b-8300e5e9c0ad.jpg?1794262450",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/c/2/c28aea19-2a39-4934-afda-909e234fa3ba.jpg?1783943377"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/c/2/c28aea19-2a39-4934-afda-909e234fa3ba.jpg?1783943377",
+  "pairs": []
+ },
+ {
+  "index": 59,
+  "nameEn": "Overgrown Tomb",
+  "aliases": [],
+  "nameJa": "草むした墓",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Swamp Forest",
+  "typeJa": null,
+  "textEn": "({T}: Add {B} or {G}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{B}か{G}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/7/075796e2-ca1e-4438-8953-1b047285a9f9.jpg?1794262532"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/7/075796e2-ca1e-4438-8953-1b047285a9f9.jpg?1794262532",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/c/fce07335-cc78-4683-b2f0-9c98a06ea1d8.jpg?1783943591"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/c/fce07335-cc78-4683-b2f0-9c98a06ea1d8.jpg?1783943591",
+  "pairs": []
+ },
+ {
+  "index": 60,
+  "nameEn": "Sacred Foundry",
+  "aliases": [],
+  "nameJa": "聖なる鋳造所",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Mountain Plains",
+  "typeJa": null,
+  "textEn": "({T}: Add {R} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{R}か{W}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/b/aba11798-18e1-4596-acf2-4635049fad61.jpg?1794262689"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/b/aba11798-18e1-4596-acf2-4635049fad61.jpg?1794262689",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/6/168ef687-5797-4b45-b75b-393d8117cebd.jpg?1783943590"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/6/168ef687-5797-4b45-b75b-393d8117cebd.jpg?1783943590",
+  "pairs": []
+ },
+ {
+  "index": 61,
+  "nameEn": "Steam Vents",
+  "aliases": [],
+  "nameJa": "蒸気孔",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Island Mountain",
+  "typeJa": null,
+  "textEn": "({T}: Add {U} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{U}か{R}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/c/9/c938458e-3274-4b4b-aa59-69892521d659.jpg?1794262767"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/c/9/c938458e-3274-4b4b-aa59-69892521d659.jpg?1794262767",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/5/054f2276-2dd5-43da-bb26-c57c560861fe.jpg?1783943453"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/5/054f2276-2dd5-43da-bb26-c57c560861fe.jpg?1783943453",
+  "pairs": []
+ },
+ {
+  "index": 62,
+  "nameEn": "Stomping Ground",
+  "aliases": [],
+  "nameJa": "踏み鳴らされる地",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Mountain Forest",
+  "typeJa": null,
+  "textEn": "({T}: Add {R} or {G}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{R}か{G}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/9/d90ae407-e854-495e-a332-390482a9f4a5.jpg?1794262793"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/9/d90ae407-e854-495e-a332-390482a9f4a5.jpg?1794262793",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/a/2/a2773d8f-f906-475d-aaff-b7ca3b01f188.jpg?1783943453"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/a/2/a2773d8f-f906-475d-aaff-b7ca3b01f188.jpg?1783943453",
+  "pairs": []
+ },
+ {
+  "index": 63,
+  "nameEn": "Temple Garden",
+  "aliases": [],
+  "nameJa": "寺院の庭",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Forest Plains",
+  "typeJa": null,
+  "textEn": "({T}: Add {G} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{G}か{W}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/9/4974529e-b7cc-40df-a40a-86510637b4a8.jpg?1794262864"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/9/4974529e-b7cc-40df-a40a-86510637b4a8.jpg?1794262864",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/9/794a2b79-8c55-4423-8843-7e6e96f84071.jpg?1783943589"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/9/794a2b79-8c55-4423-8843-7e6e96f84071.jpg?1783943589",
+  "pairs": []
+ },
+ {
+  "index": 64,
+  "nameEn": "Watery Grave",
+  "aliases": [],
+  "nameJa": "湿った墓",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land — Island Swamp",
+  "typeJa": null,
+  "textEn": "({T}: Add {U} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "textJa": "（{T}：{U}か{B}を加える。）\nこの土地が戦場に出るに際し、２点のライフを支払ってもよい。そうしないなら、これはタップ状態で戦場に出る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/0/30cb2e2a-772a-4247-8471-bab8e5714c38.jpg?1794263002"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/0/30cb2e2a-772a-4247-8471-bab8e5714c38.jpg?1794263002",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/3/139b90cd-8272-457a-be32-1298145345be.jpg?1783943589"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/3/139b90cd-8272-457a-be32-1298145345be.jpg?1783943589",
+  "pairs": []
+ },
+ {
+  "index": 65,
+  "nameEn": "Brazen Borrower",
+  "aliases": [
+   "Brazen Borrower // Petty Theft"
+  ],
+  "nameJa": "厚かましい借り手",
+  "colorGroup": "Blue",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Faerie Rogue",
+  "typeJa": null,
+  "textEn": "Flash\nFlying\nThis creature can block only creatures with flying.\nReturn target nonland permanent an opponent controls to its owner's hand.",
+  "textJa": "瞬速\n飛行\nこのクリーチャーでは飛行を持つクリーチャーしかブロックできない。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/1/01ed960a-491b-48cb-a73d-d7ac83c593f0.jpg?1782759341"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/1/01ed960a-491b-48cb-a73d-d7ac83c593f0.jpg?1782759341",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/c/2/c2089ec9-0665-448f-bfe9-d181de127814.jpg?1783932663"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/c/2/c2089ec9-0665-448f-bfe9-d181de127814.jpg?1783932663",
+  "pairs": [
+   "WU",
+   "GU"
+  ]
+ },
+ {
+  "index": 66,
+  "nameEn": "Murderous Rider",
+  "aliases": [
+   "Murderous Rider // Swift End"
+  ],
+  "nameJa": "残忍な騎士",
+  "colorGroup": "Black",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Zombie Knight",
+  "typeJa": null,
+  "textEn": "Lifelink\nWhen this creature dies, put it on the bottom of its owner's library.\nDestroy target creature or planeswalker. You lose 2 life. (Then exile this card. You may cast the creature later from exile.)",
+  "textJa": "絆魂\nこのクリーチャーが死亡したとき、これをオーナーのライブラリーの一番下に置く。\n//ADV//\n迅（じん）速（そく）な終（お）わり\n{1}{B}{B}\nインスタント ― 出来事\nクリーチャーやプレインズウォーカーである１体を対象とする。それを破壊する。あなたは２点のライフを失う。（その後、このカードを追放する。後で追放領域からこのクリーチャーを唱えてもよい。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/9/e94edc1c-405e-41d8-a410-7fcbd63db17a.jpg?1782769476"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/9/e94edc1c-405e-41d8-a410-7fcbd63db17a.jpg?1782769476",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/7/e73d8a84-2c0d-423c-89c7-71de0af9e1ac.jpg?1783932635"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/7/e73d8a84-2c0d-423c-89c7-71de0af9e1ac.jpg?1783932635",
+  "pairs": [
+   "BR"
+  ]
+ },
+ {
+  "index": 67,
+  "nameEn": "Bonecrusher Giant",
+  "aliases": [
+   "Bonecrusher Giant // Stomp"
+  ],
+  "nameJa": "砕骨の巨人",
+  "colorGroup": "Red",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Giant",
+  "typeJa": "クリーチャー — 巨人 // インスタント ― 出来事",
+  "textEn": "Whenever this creature becomes the target of a spell, this creature deals 2 damage to that spell's controller.\nDamage can't be prevented this turn. Stomp deals 2 damage to any target.",
+  "textJa": "砕骨の巨人が呪文の対象になるたび、砕骨の巨人はその呪文のコントローラーに２点のダメージを与える。\n\nこのターン、ダメージは軽減できない。クリーチャーやプレインズウォーカーやプレイヤーのうち１つを対象とする。踏みつけはそれに２点のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/b/a/baaa1f43-cf43-455d-bfdd-7541dac1193b.jpg?1782849121"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/b/a/baaa1f43-cf43-455d-bfdd-7541dac1193b.jpg?1782849121",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/9/09fd2d9c-1793-4beb-a3fb-7a869f660cd4.jpg?1783932628"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/9/09fd2d9c-1793-4beb-a3fb-7a869f660cd4.jpg?1783932628",
+  "pairs": [
+   "BR",
+   "RW"
+  ]
+ },
+ {
+  "index": 68,
+  "nameEn": "Sentinel of the Nameless City",
+  "aliases": [],
+  "nameJa": "名もなき都市の歩哨",
+  "colorGroup": "Green",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Merfolk Warrior Scout",
+  "typeJa": "クリーチャー — マーフォーク・戦士・スカウト",
+  "textEn": "Vigilance\nWhenever this creature enters or attacks, create a Map token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Target creature you control explores. Activate only as a sorcery.\")",
+  "textJa": "警戒\n名もなき都市の歩哨が戦場に出るか攻撃するたび、地図・トークン１つを生成する。（それは「{1}, {T}, このアーティファクトを生け贄に捧げる：あなたがコントロールしているクリーチャー１体を対象とする。それは探検を行う。起動はソーサリーとしてのみ行う。」を持つアーティファクトである。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/c/9c9be5e4-a49f-4769-8606-3d7457c558df.jpg?1782807867"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/c/9c9be5e4-a49f-4769-8606-3d7457c558df.jpg?1782807867",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/e/eeeffc0b-dc92-458e-ad58-86ff6077a508.jpg?1783913739"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/e/eeeffc0b-dc92-458e-ad58-86ff6077a508.jpg?1783913739",
+  "pairs": []
+ },
+ {
+  "index": 69,
+  "nameEn": "Skyclave Apparition",
+  "aliases": [],
+  "nameJa": "スカイクレイブの亡霊",
+  "colorGroup": "White",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Kor Spirit",
+  "typeJa": null,
+  "textEn": "When this creature enters, exile up to one target nonland, nontoken permanent you don't control with mana value 4 or less.\nWhen this creature leaves the battlefield, the exiled card's owner creates an X/X blue Illusion creature token, where X is the mana value of the exiled card.",
+  "textJa": "このクリーチャーが戦場に出たとき、あなたがコントロールしておらずマナ総量が４以下であり土地でもトークンでもないパーマネント最大１つを対象とする。それを追放する。\nこのクリーチャーが戦場を離れたとき、その追放されているカードのオーナーは青のＸ/Ｘのイリュージョン・クリーチャー・トークン１体を生成する。Ｘは、その追放されているカードのマナ総量に等しい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/d/0dcb6079-8972-4897-bbe4-7f55faf3f878.jpg?1782759401"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/d/0dcb6079-8972-4897-bbe4-7f55faf3f878.jpg?1782759401",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/8/b83cfbaa-7890-4f6f-878b-4edb45677371.jpg?1783929406"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/8/b83cfbaa-7890-4f6f-878b-4edb45677371.jpg?1783929406",
+  "pairs": [
+   "WU"
+  ]
+ },
+ {
+  "index": 70,
+  "nameEn": "Nissa, Ascended Animist",
+  "aliases": [],
+  "nameJa": "向上した精霊信者、ニッサ",
+  "colorGroup": "Green",
+  "mv": 7,
+  "type": "Planeswalker",
+  "typeEn": "Legendary Planeswalker — Nissa",
+  "typeJa": "伝説のプレインズウォーカー — ニッサ",
+  "textEn": "Compleated ({G/P} can be paid with {G} or 2 life. For each {G/P} paid with life, this planeswalker enters with two fewer loyalty counters.)\n+1: Create an X/X green Phyrexian Horror creature token, where X is Nissa's loyalty.\n−1: Destroy target artifact or enchantment.\n−7: Until end of turn, creatures you control get +1/+1 for each Forest you control and gain trample.",
+  "textJa": "完成化（{G/P}は{G}でも２点のライフでも支払うことができる。ライフで支払われた{G/P}につき、このプレインズウォーカーの上にある忠誠カウンターが２個少ない状態で戦場に出る。）\n+1：緑のＸ/Ｘのファイレクシアン・ホラー・クリーチャー・トークン１体を生成する。Ｘは向上した精霊信者、ニッサの忠誠度に等しい。\n-1：アーティファクトやエンチャントのうち１つを対象とする。それを破壊する。\n−7：ターン終了時まで、あなたがコントロールしているすべてのクリーチャーは、あなたがコントロールしている森１つにつき＋１/＋１の修整を受けトランプルを得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/5/65f496f6-dc73-4040-9511-907878b9ef04.jpg?1782829307"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/5/65f496f6-dc73-4040-9511-907878b9ef04.jpg?1782829307",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/5/7/570136da-4178-48db-a725-16cd240c9e8a.jpg?1783917898"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/5/7/570136da-4178-48db-a725-16cd240c9e8a.jpg?1783917898",
+  "pairs": []
+ },
+ {
+  "index": 71,
+  "nameEn": "Burst Lightning",
+  "aliases": [],
+  "nameJa": "噴出の稲妻",
+  "colorGroup": "Red",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Kicker {4} (You may pay an additional {4} as you cast this spell.)\nBurst Lightning deals 2 damage to any target. If this spell was kicked, it deals 4 damage instead.",
+  "textJa": "キッカー{4}（この呪文を唱えるに際し、追加で{4}を支払ってもよい。）\n１つを対象とする。噴出の稲妻はそれに２点のダメージを与える。この呪文がキッカーされていたなら、代わりに、これは４点のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/4/2486c09d-b1e9-4e30-a979-3a10ae9444a3.jpg?1782760085"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/4/2486c09d-b1e9-4e30-a979-3a10ae9444a3.jpg?1782760085",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/b/db539e3e-cefe-4f2c-bc8e-df049426895f.jpg?1783942073"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/b/db539e3e-cefe-4f2c-bc8e-df049426895f.jpg?1783942073",
+  "pairs": [
+   "RW"
+  ]
+ },
+ {
+  "index": 72,
+  "nameEn": "Bloodchief's Thirst",
+  "aliases": [],
+  "nameJa": "血の長の渇き",
+  "colorGroup": "Black",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": "ソーサリー",
+  "textEn": "Kicker {2}{B} (You may pay an additional {2}{B} as you cast this spell.)\nDestroy target creature or planeswalker with mana value 2 or less. If this spell was kicked, instead destroy target creature or planeswalker.",
+  "textJa": "キッカー{2}{B}（あなたはこの呪文を唱えるに際し、追加で{2}{B}を支払ってもよい。）\n点数で見たマナ・コストが２以下の、クリーチャー１体かプレインズウォーカー１体を対象とする。それを破壊する。この呪文がキッカーされていたなら、代わりに、クリーチャー１体かプレインズウォーカー１体を対象とする。それを破壊する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/e/1e5438ef-6d92-4055-9f19-421d97c930b3.jpg?1782900784"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/e/1e5438ef-6d92-4055-9f19-421d97c930b3.jpg?1782900784",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/5/059e8447-6b1c-4651-a734-a8fea2cbf7b2.jpg?1783929380"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/5/059e8447-6b1c-4651-a734-a8fea2cbf7b2.jpg?1783929380",
+  "pairs": []
+ },
+ {
+  "index": 73,
+  "nameEn": "Phlage, Titan of Fire's Fury",
+  "aliases": [],
+  "nameJa": "火の怒りのタイタン、フレージ",
+  "colorGroup": "Multicolored",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Elder Giant",
+  "typeJa": "伝説のクリーチャー — エルダー・巨人",
+  "textEn": "When Phlage enters, sacrifice it unless it escaped.\nWhenever Phlage enters or attacks, it deals 3 damage to any target and you gain 3 life.\nEscape—{R}{R}{W}{W}, Exile five other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)",
+  "textJa": "これが戦場に出たとき、これが脱出していないなら、これを生け贄に捧げる。\nこれが戦場に出るか攻撃するたび、１つを対象とする。これはそれに３点のダメージを与え、あなたは３点のライフを得る。\n脱出―{R}{R}{W}{W}, あなたの墓地にありこれでないカード５枚を追放する。（あなたの墓地にあるこのカードを脱出コストで唱えてもよい。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/4/74061546-f1f6-4bf9-ab4d-861fb8508c2c.jpg?1782793106"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/4/74061546-f1f6-4bf9-ab4d-861fb8508c2c.jpg?1782793106",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/0/d08742bb-d980-4912-a2fd-b8edac1fe554.jpg?1783911182"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/0/d08742bb-d980-4912-a2fd-b8edac1fe554.jpg?1783911182",
+  "pairs": [
+   "RW"
+  ]
+ },
+ {
+  "index": 74,
+  "nameEn": "Tarmogoyf",
+  "aliases": [],
+  "nameJa": "タルモゴイフ",
+  "colorGroup": "Green",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Lhurgoyf",
+  "typeJa": null,
+  "textEn": "Tarmogoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.",
+  "textJa": "タルモゴイフのパワーはすべての墓地にあるカードの中のカード・タイプの種類数に等しく、タフネスはその値に１を足したものに等しい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/b/2b3da617-5f05-4ff3-8928-af6f31ba123a.jpg?1790684276"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/b/2b3da617-5f05-4ff3-8928-af6f31ba123a.jpg?1790684276",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/5/e/5ea82414-3f16-4c8c-8668-1f1ee7566c7b.jpg?1783939970"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/5/e/5ea82414-3f16-4c8c-8668-1f1ee7566c7b.jpg?1783939970",
+  "pairs": [
+   "BG"
+  ]
+ },
+ {
+  "index": 75,
+  "nameEn": "Fatal Push",
+  "aliases": [],
+  "nameJa": "致命的な一押し",
+  "colorGroup": "Black",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Destroy target creature if it has mana value 2 or less.\nRevolt — Destroy that creature if it has mana value 4 or less instead if a permanent left the battlefield under your control this turn.",
+  "textJa": "クリーチャー１ 体を対象とする。そのクリーチャーのマナ総量が２以下なら、それを破壊する。\n紛争 ― このターンにあなたがコントロールしていたパーマネントが戦場を離れていたなら、代わりに、そのクリーチャーのマナ総量が４以下なら、それを破壊する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/9/99479390-4090-4a8c-a3f0-c5418aea8f22.jpg?1782770408"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/9/99479390-4090-4a8c-a3f0-c5418aea8f22.jpg?1782770408",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/8/6/86d1119d-7585-4699-8649-e3743c02d7a9.jpg?1783936797"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/8/6/86d1119d-7585-4699-8649-e3743c02d7a9.jpg?1783936797",
+  "pairs": []
+ },
+ {
+  "index": 76,
+  "nameEn": "Dark Confidant",
+  "aliases": [],
+  "nameJa": "闇の腹心",
+  "colorGroup": "Black",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Human Wizard",
+  "typeJa": null,
+  "textEn": "At the beginning of your upkeep, reveal the top card of your library and put that card into your hand. You lose life equal to its mana value.",
+  "textJa": "あなたのアップキープの開始時に、あなたのライブラリーの一番上にあるカード１枚を公開し、あなたの手札に加える。それのマナ総量に等しい点数のライフを失う。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/0/a0da83d3-33c9-4dfc-b94c-c2f7773110bc.jpg?1782772238"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/0/a0da83d3-33c9-4dfc-b94c-c2f7773110bc.jpg?1782772238",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/4/94f7a441-bf2d-46fb-a7b6-9bd6137f86d9.jpg?1783943673"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/4/94f7a441-bf2d-46fb-a7b6-9bd6137f86d9.jpg?1783943673",
+  "pairs": []
+ },
+ {
+  "index": 77,
+  "nameEn": "Kari Zev, Skyship Raider",
+  "aliases": [],
+  "nameJa": "航空船を強襲する者、カーリ・ゼヴ",
+  "colorGroup": "Red",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Pirate",
+  "typeJa": "伝説のクリーチャー — 人間・海賊",
+  "textEn": "First strike, menace\nWhenever Kari Zev attacks, create Ragavan, a legendary 2/1 red Monkey creature token. Ragavan enters tapped and attacking. Exile that token at end of combat.",
+  "textJa": "先制攻撃、威迫\n航空船を強襲する者、カーリ・ゼヴが攻撃するたび、「ラガバン」という名前の赤の２/１の伝説の猿・クリーチャー・トークン１体を生成する。ラガバンはタップ状態かつ攻撃している状態で戦場に出る。戦闘終了時に、そのトークンを追放する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/5/e524c0a9-d75c-42ec-8064-1ef3299d05b1.jpg?1782809962"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/5/e524c0a9-d75c-42ec-8064-1ef3299d05b1.jpg?1782809962",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/2/72495879-39ce-449d-ad2f-ef32ea46f3aa.jpg?1783936752"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/2/72495879-39ce-449d-ad2f-ef32ea46f3aa.jpg?1783936752",
+  "pairs": [
+   "BR",
+   "RW"
+  ]
+ },
+ {
+  "index": 78,
+  "nameEn": "Flame of Anor",
+  "aliases": [],
+  "nameJa": "アノールの焔",
+  "colorGroup": "Multicolored",
+  "mv": 3,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Choose one. If you control a Wizard as you cast this spell, you may choose two instead.\n• Target player draws two cards.\n• Destroy target artifact.\n• Flame of Anor deals 5 damage to target creature.",
+  "textJa": "以下から１つを選ぶ。この呪文を唱える際にあなたがウィザードをコントロールしているなら、代わりに、２つを選んでもよい。\n・プレイヤー１人を対象とする。そのプレイヤーはカード２枚を引く。\n・アーティファクト１つを対象とする。それを破壊する。\n・クリーチャー１体を対象とする。アノールの焔はそれに５点のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/8/e8261cfb-9a87-4e9a-bb1c-e04ea0391454.jpg?1786549872"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/8/e8261cfb-9a87-4e9a-bb1c-e04ea0391454.jpg?1786549872",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/a/c/ac0930fa-cba7-406e-ba56-5d3e8a16f603.jpg?1784377289"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/a/c/ac0930fa-cba7-406e-ba56-5d3e8a16f603.jpg?1784377289",
+  "pairs": [
+   "UR"
+  ]
+ },
+ {
+  "index": 79,
+  "nameEn": "Questing Beast",
+  "aliases": [],
+  "nameJa": "探索する獣",
+  "colorGroup": "Green",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Beast",
+  "typeJa": "伝説のクリーチャー — ビースト",
+  "textEn": "Vigilance, deathtouch, haste\nQuesting Beast can't be blocked by creatures with power 2 or less.\nCombat damage that would be dealt by creatures you control can't be prevented.\nWhenever Questing Beast deals combat damage to an opponent, it deals that much damage to target planeswalker that player controls.",
+  "textJa": "警戒、接死、速攻\n探索する獣は、パワーが２以下のクリーチャーによってはブロックされない。\nあなたがコントロールしているクリーチャーが与える戦闘ダメージは軽減できない。\n探索する獣が対戦相手１人に戦闘ダメージを与えるたび、そのプレイヤーがコントロールしているプレインズウォーカー１体を対象とする。これはそれに、その点数に等しい点数のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/c/a/cae2d4d0-3fad-4e7d-9020-a6cb14b5aee8.jpg?1782912967"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/c/a/cae2d4d0-3fad-4e7d-9020-a6cb14b5aee8.jpg?1782912967",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/4/e41cf82d-3213-47ce-a015-6e51a8b07e4f.jpg?1783932604"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/4/e41cf82d-3213-47ce-a015-6e51a8b07e4f.jpg?1783932604",
+  "pairs": [
+   "RG"
+  ]
+ },
+ {
+  "index": 80,
+  "nameEn": "Cloak and Dagger, Entwined",
+  "aliases": [],
+  "nameJa": "絡み合う絆、クロークとダガー",
+  "colorGroup": "Multicolored",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Hero",
+  "typeJa": null,
+  "textEn": "Deathtouch, lifelink\nWhen Cloak and Dagger enter, choose target opponent and up to one target creature they control. They reveal their hand. You may exile a nonland card from their hand or the chosen creature until Cloak and Dagger leave the battlefield.",
+  "textJa": "接死、絆魂\nこれが戦場に出たとき、対戦相手１人を対象とし、そのプレイヤーがコントロールしているクリーチャー最大１体を対象とする。そのプレイヤーは自分の手札を公開する。これが戦場を離れるまで、あなたはそのプレイヤーの手札にある土地でないカード１枚、またはその対象としたクリーチャーを追放してもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/7/67972bcc-cdaf-458f-b4cb-c7ed212a3b2d.jpg?1785272572"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/7/67972bcc-cdaf-458f-b4cb-c7ed212a3b2d.jpg?1785272572",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/a/fa01d35f-1064-4a7c-9475-4504566df850.jpg?1783902902"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/a/fa01d35f-1064-4a7c-9475-4504566df850.jpg?1783902902",
+  "pairs": [
+   "WB"
+  ]
+ },
+ {
+  "index": 81,
+  "nameEn": "Chain Lightning",
+  "aliases": [],
+  "nameJa": "稲妻の連鎖",
+  "colorGroup": "Red",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": "ソーサリー",
+  "textEn": "Chain Lightning deals 3 damage to any target. Then that player or that permanent's controller may pay {R}{R}. If the player does, they may copy this spell and may choose a new target for that copy.",
+  "textJa": "クリーチャーやプレインズウォーカーやプレイヤーのうち１つを対象とする。稲妻の連鎖はそれに３点のダメージを与える。その後、そのプレイヤーかそのパーマネントのコントローラーは{R}{R}を支払ってもよい。そうしたなら、そのプレイヤーはこの呪文をコピーしてもよく、そのコピーの新しい対象を選んでもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/5/056af0df-accc-4cf5-878b-91864ddd4a62.jpg?1782832883"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/5/056af0df-accc-4cf5-878b-91864ddd4a62.jpg?1782832883",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/5/b5883762-ca0a-4932-8d2a-41a45796a5f8.jpg?1783948058"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/5/b5883762-ca0a-4932-8d2a-41a45796a5f8.jpg?1783948058",
+  "pairs": [
+   "RW"
+  ]
+ },
+ {
+  "index": 82,
+  "nameEn": "Kellan, Planar Trailblazer",
+  "aliases": [],
+  "nameJa": "次元の先駆者、ケラン",
+  "colorGroup": "Red",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Faerie Scout",
+  "typeJa": "伝説のクリーチャー — 人間・フェアリー・スカウト",
+  "textEn": "{1}{R}: If Kellan is a Scout, it becomes a Human Faerie Detective and gains \"Whenever Kellan deals combat damage to a player, exile the top card of your library. You may play that card this turn.\"\n{2}{R}: If Kellan is a Detective, it becomes a 3/2 Human Faerie Rogue and gains double strike.",
+  "textJa": "{1}{R}：これがスカウトなら、これは人間・フェアリー・探偵になり「これがプレイヤー１人に戦闘ダメージを与えるたび、あなたのライブラリーの一番上にあるカード１枚を追放する。このターン、そのカードをプレイしてもよい。」を得る。\n{2}{R}：これが探偵なら、これは３/２の人間・フェアリー・ならず者になり、二段攻撃を得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/5/75e52edc-c37c-4db8-9dae-5c2d928d4ebc.jpg?1791684216"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/5/75e52edc-c37c-4db8-9dae-5c2d928d4ebc.jpg?1791684216",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/4/f46a9329-7b91-441d-8653-50c1152c9120.jpg?1783909101"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/4/f46a9329-7b91-441d-8653-50c1152c9120.jpg?1783909101",
+  "pairs": [
+   "BR"
+  ]
+ },
+ {
+  "index": 83,
+  "nameEn": "Icetill Explorer",
+  "aliases": [],
+  "nameJa": "氷（こおり）耕（たがや）しの探（たん）検（けん）家（か）",
+  "colorGroup": "Green",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Creature — Insect Scout",
+  "typeJa": null,
+  "textEn": "You may play an additional land on each of your turns.\nYou may play lands from your graveyard.\nLandfall — Whenever a land you control enters, mill a card.",
+  "textJa": null,
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/e/3e022abd-fe18-4974-8f5c-8be455573a04.jpg?1794457166"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/e/3e022abd-fe18-4974-8f5c-8be455573a04.jpg?1794457166",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/9/d9482aab-6ddf-48e1-84fa-b13d5ff81e69.jpg?1783905935"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/9/d9482aab-6ddf-48e1-84fa-b13d5ff81e69.jpg?1783905935",
+  "pairs": [
+   "RG"
+  ]
+ },
+ {
+  "index": 84,
+  "nameEn": "Lion Sash",
+  "aliases": [],
+  "nameJa": "獅子の飾緒",
+  "colorGroup": "White",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Artifact Creature — Equipment Cat",
+  "typeJa": "アーティファクト・クリーチャー — 装備品・猫",
+  "textEn": "{W}: Exile target card from a graveyard. If it was a permanent card, put a +1/+1 counter on this permanent.\nEquipped creature gets +1/+1 for each +1/+1 counter on this Equipment.\nReconfigure {2} ({2}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
+  "textJa": "{W}：墓地にあるカード１枚を対象とする。それを追放する。それがパーマネント・カードであったなら、獅子の飾緒の上に＋１/＋１カウンター１個を置く。\n装備しているクリーチャーは、獅子の飾緒の上に置かれている＋１/＋１カウンター１個につき＋１/＋１の修整を受ける。\n換装{2} （{2}: これを、あなたがコントロールしているクリーチャー１体を対象としてつけるか、クリーチャーからはずす。換装はソーサリーとしてのみ行う。ついている間、これはクリーチャーではない。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/4/64c7ed83-5499-404e-af55-598ac8936962.jpg?1782863056"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/4/64c7ed83-5499-404e-af55-598ac8936962.jpg?1782863056",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/e/3e1766e9-2fa7-4446-a255-7beea1467ece.jpg?1783923917"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/e/3e1766e9-2fa7-4446-a255-7beea1467ece.jpg?1783923917",
+  "pairs": [
+   "GW"
+  ]
+ },
+ {
+  "index": 85,
+  "nameEn": "Inquisition of Kozilek",
+  "aliases": [],
+  "nameJa": "コジレックの審問",
+  "colorGroup": "Black",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": "ソーサリー",
+  "textEn": "Target player reveals their hand. You choose a nonland card from it with mana value 3 or less. That player discards that card.",
+  "textJa": "プレイヤー１人を対象とする。そのプレイヤーは自分の手札を公開する。あなたはその中から、マナ総量が３以下の土地でないカード１枚を選ぶ。そのプレイヤーはそのカードを捨てる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/6/a6af6cee-a60a-4953-8e22-c3bddc435619.jpg?1783927410"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/6/a6af6cee-a60a-4953-8e22-c3bddc435619.jpg?1783927410",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/a/6a3ff5c3-0fdb-4d54-b4e5-ce7bad9953f0.jpg?1783941984"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/a/6a3ff5c3-0fdb-4d54-b4e5-ce7bad9953f0.jpg?1783941984",
+  "pairs": [
+   "UB",
+   "WB"
+  ]
+ },
+ {
+  "index": 86,
+  "nameEn": "Glen Elendra Guardian",
+  "aliases": [],
+  "nameJa": "エレンドラ谷の守護者",
+  "colorGroup": "Blue",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Faerie Wizard",
+  "typeJa": null,
+  "textEn": "Flash\nFlying\nThis creature enters with a -1/-1 counter on it.\n{1}{U}, Remove a counter from this creature: Counter target noncreature spell. Its controller draws a card.",
+  "textJa": "瞬速\n飛行\nこのクリーチャーは－１/－１カウンター１個が置かれた状態で戦場に出る。\n{1}{U}, このクリーチャーの上からカウンター１個を取り除く：クリーチャーでない呪文１つを対象とする。それを打ち消す。それのコントローラーはカード１枚を引く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/c/4c4d5a95-0f5c-44ea-bfe8-8638fd147ca8.jpg?1791673451"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/c/4c4d5a95-0f5c-44ea-bfe8-8638fd147ca8.jpg?1791673451",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/8/b/8b8996a5-4d22-42d3-a706-44c258c938e9.jpg?1783904380"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/8/b/8b8996a5-4d22-42d3-a706-44c258c938e9.jpg?1783904380",
+  "pairs": [
+   "WU"
+  ]
+ },
+ {
+  "index": 87,
+  "nameEn": "Evolved Sleeper",
+  "aliases": [],
+  "nameJa": "進化した潜伏工作員",
+  "colorGroup": "Black",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Human",
+  "typeJa": "クリーチャー — 人間",
+  "textEn": "{B}: This creature becomes a Human Cleric with base power and toughness 2/2.\n{1}{B}: If this creature is a Cleric, put a deathtouch counter on it and it becomes a Phyrexian Human Cleric with base power and toughness 3/3.\n{1}{B}{B}: If this creature is a Phyrexian, put a +1/+1 counter on it, then you draw a card and you lose 1 life.",
+  "textJa": "{B}：進化した潜伏工作員は基本のパワーとタフネスが２/２の人間・クレリックになる。\n{1}{B}：進化した潜伏工作員がクレリックであるなら、これの上に接死カウンター１個を置く。これは基本のパワーとタフネスが３/３のファイレクシアン・人間・クレリックになる。\n{1}{B}{B}：進化した潜伏工作員がファイレクシアンであるなら、これの上に＋１/＋１カウンター１個を置く。その後、あなたはカード１枚を引き、１点のライフを失う。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/f/dfe5d68f-529c-4ab7-ae98-773ec75e1092.jpg?1782844795"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/f/dfe5d68f-529c-4ab7-ae98-773ec75e1092.jpg?1782844795",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/5/7/57c7253c-eb58-4b89-b1ae-a025e8ad1c20.jpg?1783921190"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/5/7/57c7253c-eb58-4b89-b1ae-a025e8ad1c20.jpg?1783921190",
+  "pairs": []
+ },
+ {
+  "index": 88,
+  "nameEn": "Figure of Fable",
+  "aliases": [],
+  "nameJa": "寓話の大立者",
+  "colorGroup": "Multicolored",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Kithkin",
+  "typeJa": null,
+  "textEn": "{G/W}: This creature becomes a Kithkin Scout with base power and toughness 2/3.\n{1}{G/W}{G/W}: If this creature is a Scout, it becomes a Kithkin Soldier with base power and toughness 4/5.\n{3}{G/W}{G/W}{G/W}: If this creature is a Soldier, it becomes a Kithkin Avatar with base power and toughness 7/8 and protection from each of your opponents.",
+  "textJa": "{G/W}：このクリーチャーは基本のパワーとタフネスが２/３のキスキン・スカウトになる。\n{1}{G/W}{G/W}：このクリーチャーがスカウトであるなら、これは基本のパワーとタフネスが４/５のキスキン・兵士になる。\n{3}{G/W}{G/W}{G/W}：このクリーチャーが兵士であるなら、これはプロテクション（各対戦相手）を持ち基本のパワーとタフネスが７/８のキスキン・アバターになる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/4/14892800-7953-43bf-85ad-e7900d8e5a06.jpg?1791677625"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/4/14892800-7953-43bf-85ad-e7900d8e5a06.jpg?1791677625",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/0/e0ef33dd-5f6d-48fa-8ef6-a8092868d50f.jpg?1783904409"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/0/e0ef33dd-5f6d-48fa-8ef6-a8092868d50f.jpg?1783904409",
+  "pairs": [
+   "GW"
+  ]
+ },
+ {
+  "index": 89,
+  "nameEn": "Ertai Resurrected",
+  "aliases": [],
+  "nameJa": "復活したアーテイ",
+  "colorGroup": "Multicolored",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Phyrexian Human Wizard",
+  "typeJa": null,
+  "textEn": "Flash\nWhen Ertai Resurrected enters, choose up to one —\n• Counter target spell, activated ability, or triggered ability. Its controller draws a card.\n• Destroy another target creature or planeswalker. Its controller draws a card.",
+  "textJa": "瞬速\nこれが戦場に出たとき、以下から最大１つを選ぶ。\n・呪文や起動型能力や誘発型能力である１つを対象とする。それを打ち消す。それのコントローラーはカード１枚を引く。\n・クリーチャーやプレインズウォーカーでありこれでない１体を対象とする。それを破壊する。それのコントローラーはカード１枚を引く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/b/3/b3893fb8-b32d-4742-9b40-e82bf238954d.jpg?1794270179"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/b/3/b3893fb8-b32d-4742-9b40-e82bf238954d.jpg?1794270179",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/2/c/2c46a2ca-27fd-44d4-80d0-7c83ed0a564e.jpg?1783921216"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/2/c/2c46a2ca-27fd-44d4-80d0-7c83ed0a564e.jpg?1783921216",
+  "pairs": [
+   "UB"
+  ]
+ },
+ {
+  "index": 90,
+  "nameEn": "Tenacious Underdog",
+  "aliases": [],
+  "nameJa": "しつこい負け犬",
+  "colorGroup": "Black",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Human Warrior",
+  "typeJa": "クリーチャー — 人間・戦士",
+  "textEn": "Blitz—{2}{B}{B}, Pay 2 life. (If you cast this spell for its blitz cost, it gains haste and \"When this creature dies, draw a card.\" Sacrifice it at the beginning of the next end step.)\nYou may cast this card from your graveyard using its blitz ability.",
+  "textJa": "奇襲—{2}{B}{B}, ２点のライフを支払う。（あなたがこの呪文を奇襲コストで唱えたなら、これは速攻と「このクリーチャーが死亡したとき、カード１枚を引く。」を得る。次の終了ステップの開始時に、これを生け贄に捧げる。）\nあなたは、あなたの墓地にあるしつこい負け犬をこれの奇襲能力で唱えてもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/c/9c5a84d7-62b9-4e8f-a561-2def87fe1aad.jpg?1782856147"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/c/9c5a84d7-62b9-4e8f-a561-2def87fe1aad.jpg?1782856147",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/b/9b6a6d00-3e00-4827-8420-13343ac3d0fd.jpg?1783923123"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/b/9b6a6d00-3e00-4827-8420-13343ac3d0fd.jpg?1783923123",
+  "pairs": [
+   "UB"
+  ]
+ },
+ {
+  "index": 91,
+  "nameEn": "Mother of Runes",
+  "aliases": [],
+  "nameJa": "ルーンの母",
+  "colorGroup": "White",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Human Cleric",
+  "typeJa": "クリーチャー — 人間・クレリック",
+  "textEn": "{T}: Target creature you control gains protection from the color of your choice until end of turn.",
+  "textJa": "{T}：あなたがコントロールしているクリーチャー１体を対象とする。色１色を選ぶ。ターン終了時まで、それはプロテクション（その選ばれた色）を得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/8/38c86421-7afd-4658-b201-faaa65b6f6a3.jpg?1782849620"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/8/38c86421-7afd-4658-b201-faaa65b6f6a3.jpg?1782849620",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/1/11bce850-487d-41ca-a012-d591daf3687b.jpg?1783944462"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/1/11bce850-487d-41ca-a012-d591daf3687b.jpg?1783944462",
+  "pairs": [
+   "GW",
+   "WB"
+  ]
+ },
+ {
+  "index": 92,
+  "nameEn": "Gideon Jura",
+  "aliases": [],
+  "nameJa": "ギデオン・ジュラ",
+  "colorGroup": "White",
+  "mv": 5,
+  "type": "Planeswalker",
+  "typeEn": "Legendary Planeswalker — Gideon",
+  "typeJa": "伝説のプレインズウォーカー — ギデオン",
+  "textEn": "+2: During target opponent's next turn, creatures that player controls attack Gideon Jura if able.\n−2: Destroy target tapped creature.\n0: Until end of turn, Gideon Jura becomes a 6/6 Human Soldier creature that's still a planeswalker. Prevent all damage that would be dealt to him this turn.",
+  "textJa": "+2：対戦相手１人を対象とする。次のそのプレイヤーのターンの間、そのプレイヤーがコントロールしているすべてのクリーチャーは可能ならギデオン・ジュラを攻撃する。\n-2：タップ状態のクリーチャー１体を対象とする。それを破壊する。\n0：ターン終了時まで、ギデオン・ジュラは６/６の人間・兵士・クリーチャーになる。これはプレインズウォーカーでもある。このターン、これが受けるすべてのダメージを軽減する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/0/003b2aa7-c443-4fb7-a5d9-d19275a3286a.jpg?1782815212"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/0/003b2aa7-c443-4fb7-a5d9-d19275a3286a.jpg?1782815212",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/0/e0440668-1b0e-437c-9e42-7166dd14dfe5.jpg?1783942009"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/0/e0440668-1b0e-437c-9e42-7166dd14dfe5.jpg?1783942009",
+  "pairs": []
+ },
+ {
+  "index": 93,
+  "nameEn": "Palace Jailer",
+  "aliases": [],
+  "nameJa": "宮殿の看守",
+  "colorGroup": "White",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Creature — Human Soldier",
+  "typeJa": null,
+  "textEn": "When this creature enters, you become the monarch.\nWhen this creature enters, exile target creature an opponent controls until an opponent becomes the monarch.",
+  "textJa": "このクリーチャーが戦場に出たとき、あなたが統治者になる。\nこのクリーチャーが戦場に出たとき、対戦相手がコントロールしているクリーチャー１体を対象とする。対戦相手１人が統治者になるまで、それを追放する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/8/6808c870-6cfe-4e54-9f0a-9df3fe902a89.jpg?1785262609"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/8/6808c870-6cfe-4e54-9f0a-9df3fe902a89.jpg?1785262609",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/8/78cef262-c753-4658-b3ec-fec8db47f944.jpg?1783937364"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/8/78cef262-c753-4658-b3ec-fec8db47f944.jpg?1783937364",
+  "pairs": [
+   "WU",
+   "GW"
+  ]
+ },
+ {
+  "index": 94,
+  "nameEn": "Elite Spellbinder",
+  "aliases": [],
+  "nameJa": "精鋭呪文縛り",
+  "colorGroup": "White",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Human Cleric",
+  "typeJa": "クリーチャー — 人間・クレリック",
+  "textEn": "Flying\nWhen this creature enters, look at target opponent's hand. You may exile a nonland card from it. For as long as that card remains exiled, its owner may play it. A spell cast this way costs {2} more to cast.",
+  "textJa": "飛行\n精鋭呪文縛りが戦場に出たとき、対戦相手１人を対象とする。そのプレイヤーの手札を見る。あなたはその中から土地でないカード１枚を追放してもよい。そのカードが追放され続けているかぎり、それのオーナーはそれをプレイしてもよい。これにより呪文を唱えるためのコストは{2}多くなる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/b/9b54b343-ee5c-4214-bd11-db4c48f7acab.jpg?1782884836"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/b/9b54b343-ee5c-4214-bd11-db4c48f7acab.jpg?1782884836",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/3/63fb443a-4023-4353-8060-c0db6b2c596b.jpg?1783920224"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/3/63fb443a-4023-4353-8060-c0db6b2c596b.jpg?1783920224",
+  "pairs": [
+   "WB"
+  ]
+ },
+ {
+  "index": 95,
+  "nameEn": "Ajani, Nacatl Pariah",
+  "aliases": [
+   "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger"
+  ],
+  "nameJa": "ナカティルの最下層民、アジャニ",
+  "colorGroup": "White",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Cat Warrior",
+  "typeJa": "伝説のクリーチャー — 猫・戦士 // 伝説のプレインズウォーカー — アジャニ",
+  "textEn": "When Ajani enters, create a 2/1 white Cat Warrior creature token.\nWhenever one or more other Cats you control die, you may exile Ajani, then return him to the battlefield transformed under his owner's control.\n+2: Put a +1/+1 counter on each Cat you control.\n0: Create a 2/1 white Cat Warrior creature token. When you do, if you control a red permanent other than Ajani, he deals damage equal to the number of creatures you control to any target.\n−4: Each opponent chooses an artifact, a creature, an enchantment, and a planeswalker from among the nonland permanents they control, then sacrifices the rest.",
+  "textJa": "ナカティルの最下層民、アジャニが戦場に出たとき、白の２/１の猫・戦士・クリーチャー・トークン１体を生成する。\nあなたがコントロールしていてこれでない１体以上の猫が死亡するたび、「これを追放し、その後、オーナーのコントロール下で変身させた状態で戦場に戻す。」を選んでもよい。\n\n+2：あなたがコントロールしている各猫の上にそれぞれ＋１/＋１カウンター１個を置く。\n0：白の２/１の猫・戦士・クリーチャー・トークン１体を生成する。そうしたとき、あなたがナカティルの報復者、アジャニでない赤のパーマネントをコントロールしている場合、１つを対象とする。これはそれに、あなたがコントロールしているクリーチャーの数に等しい点数のダメージを与える。\n-4：各対戦相手はそれぞれ、自分がコントロールしていて土地でないパーマネントの中からアーティファクト１つとクリーチャー１体とエンチャント１つとプレインズウォーカー１体を選び、その後、残りを生け贄に捧げる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/2/629b600a-e613-4a3c-85e4-12fc9f2de249.jpg?1782792858",
+   "https://cards.scryfall.io/normal/back/6/2/629b600a-e613-4a3c-85e4-12fc9f2de249.jpg?1782792858"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/2/629b600a-e613-4a3c-85e4-12fc9f2de249.jpg?1782792858",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/d/0d16e8e0-31b2-4389-afd6-783c501f6fa0.jpg?1791803778",
+   "https://cards.scryfall.io/normal/back/0/d/0d16e8e0-31b2-4389-afd6-783c501f6fa0.jpg?1791803778"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/d/0d16e8e0-31b2-4389-afd6-783c501f6fa0.jpg?1791803778",
+  "pairs": [
+   "RW"
+  ]
+ },
+ {
+  "index": 96,
+  "nameEn": "Rhys, the Evermore",
+  "aliases": [],
+  "nameJa": "不朽不変、ライズ",
+  "colorGroup": "White",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Elf Warrior",
+  "typeJa": null,
+  "textEn": "Flash\nWhen Rhys enters, another target creature you control gains persist until end of turn. (When it dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.)\n{W}, {T}: Remove any number of counters from target creature you control. Activate only as a sorcery.",
+  "textJa": "瞬速\nこれが戦場に出たとき、あなたがコントロールしていてこれでないクリーチャー１体を対象とする。ターン終了時まで、それは頑強を得る。（それが死亡したとき、それの上に－１/－１カウンターがない場合、それを－１/－１カウンター１個が置かれた状態でオーナーのコントロール下で戦場に戻す。）\n{W}, {T}：あなたがコントロールしているクリーチャー１体を対象とする。それの上から望む個数のカウンターを取り除く。起動はソーサリーとしてのみ行う。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/8/d8a65bd0-9dc6-4050-abed-0472e2707e87.jpg?1791672963"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/8/d8a65bd0-9dc6-4050-abed-0472e2707e87.jpg?1791672963",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/a/7/a7072412-4aa2-40ef-a267-bd717551a42b.jpg?1783904499"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/a/7/a7072412-4aa2-40ef-a267-bd717551a42b.jpg?1783904499",
+  "pairs": [
+   "GW"
+  ]
+ },
+ {
+  "index": 97,
+  "nameEn": "Guide of Souls",
+  "aliases": [],
+  "nameJa": "魂の導き手",
+  "colorGroup": "White",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Human Cleric",
+  "typeJa": "クリーチャー — 人間・クレリック",
+  "textEn": "Whenever another creature you control enters, you gain 1 life and get {E} (an energy counter).\nWhenever you attack, you may pay {E}{E}{E}. When you do, put two +1/+1 counters and a flying counter on target attacking creature. It becomes an Angel in addition to its other types.",
+  "textJa": "これでないクリーチャー１体があなたのコントロール下で戦場に出るたび、１点のライフと {E} （エネルギー・カウンター１個）.を得る。\nあなたが攻撃するたび、{E}{E}{E}を支払ってもよい。そうしたとき、攻撃クリーチャー１体を対象とする。それの上に＋１/＋１カウンター２個と飛行カウンター１個を置く。それは他のタイプに加えて天使になる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/c/b/cb397a22-2a2d-45f9-9bbc-65d8ebc450ab.jpg?1782794127"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/c/b/cb397a22-2a2d-45f9-9bbc-65d8ebc450ab.jpg?1782794127",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/2/9/298de33f-cb39-47c5-9579-54d91eb34414.jpg?1783911160"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/2/9/298de33f-cb39-47c5-9579-54d91eb34414.jpg?1783911160",
+  "pairs": [
+   "GW",
+   "WB"
+  ]
+ },
+ {
+  "index": 98,
+  "nameEn": "Phelia, Exuberant Shepherd",
+  "aliases": [],
+  "nameJa": "溌剌の牧羊犬、フィリア",
+  "colorGroup": "White",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Dog",
+  "typeJa": "伝説のクリーチャー — 犬",
+  "textEn": "Flash\nWhenever Phelia attacks, exile up to one other target nonland permanent. At the beginning of the next end step, return that card to the battlefield under its owner's control. If it entered under your control, put a +1/+1 counter on Phelia.",
+  "textJa": "瞬速\n溌剌の牧羊犬、フィリアが攻撃するたび、土地でもこれでもないパーマネント最大１つを対象とする。それを追放する。次の終了ステップの開始時に、そのカードをオーナーのコントロール下で戦場に戻す。それがあなたのコントロール下で戦場に出たなら、これの上に＋１/＋１カウンター１個を置く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/8/d81b5573-284f-4ed6-bc64-2068f7468482.jpg?1782794062"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/8/d81b5573-284f-4ed6-bc64-2068f7468482.jpg?1782794062",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/5/95505d46-fc4f-4e2d-8e08-380d392b74a4.jpg?1783911187"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/5/95505d46-fc4f-4e2d-8e08-380d392b74a4.jpg?1783911187",
+  "pairs": [
+   "WU",
+   "GW"
+  ]
+ },
+ {
+  "index": 99,
+  "nameEn": "Overlord of the Mistmoors",
+  "aliases": [],
+  "nameJa": "ミストムーアの大主",
+  "colorGroup": "White",
+  "mv": 7,
+  "type": "Creature",
+  "typeEn": "Enchantment Creature — Avatar Horror",
+  "typeJa": null,
+  "textEn": "Impending 4—{2}{W}{W} (If you cast this spell for its impending cost, it enters with four time counters and isn't a creature until the last is removed. At the beginning of your end step, remove a time counter from it.)\nWhenever this permanent enters or attacks, create two 2/1 white Insect creature tokens with flying.",
+  "textJa": "兆候４ ― {2}{W}{W} （兆候コストでこの呪文を唱えたなら、これは時間カウンター４個が置かれた状態で戦場に出て、最後の時間カウンターが取り除かれるまで、これはクリーチャーではない。あなたの終了ステップの開始時に、これの上から時間カウンター１個を取り除く。）\nこのパーマネントが戦場に出るか攻撃するたび、飛行を持つ白の２/１の昆虫・クリーチャー・トークン２体を生成する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/9/69c505d3-db36-43bc-87ed-1185ba625548.jpg?1790693028"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/9/69c505d3-db36-43bc-87ed-1185ba625548.jpg?1790693028",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/b/6bcafc2e-cef6-412d-8c5d-1658c3337292.jpg?1783909507"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/b/6bcafc2e-cef6-412d-8c5d-1658c3337292.jpg?1783909507",
+  "pairs": [
+   "WB"
+  ]
+ },
+ {
+  "index": 100,
+  "nameEn": "Sheltered by Ghosts",
+  "aliases": [],
+  "nameJa": "幽霊による庇護",
+  "colorGroup": "White",
+  "mv": 2,
+  "type": "Enchantment",
+  "typeEn": "Enchantment — Aura",
+  "typeJa": null,
+  "textEn": "Enchant creature you control\nWhen this Aura enters, exile target nonland permanent an opponent controls until this Aura leaves the battlefield.\nEnchanted creature gets +1/+0 and has lifelink and ward {2}.",
+  "textJa": "エンチャント（あなたがコントロールしているクリーチャー）\nこのオーラが戦場に出たとき、対戦相手がコントロールしていて土地でないパーマネント１つを対象とする。このオーラが戦場を離れるまで、それを追放する。\nエンチャントしているクリーチャーは＋１/＋０の修整を受け、絆魂と護法{2}を持つ。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/5/e5ee1a1c-c8ee-4bc4-8b46-299da567356b.jpg?1782759409"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/5/e5ee1a1c-c8ee-4bc4-8b46-299da567356b.jpg?1782759409",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/8/389f3f7b-be40-4a2d-b5cc-28471a577981.jpg?1783909504"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/8/389f3f7b-be40-4a2d-b5cc-28471a577981.jpg?1783909504",
+  "pairs": []
+ },
+ {
+  "index": 101,
+  "nameEn": "Reprieve",
+  "aliases": [],
+  "nameJa": "一時の猶予",
+  "colorGroup": "White",
+  "mv": 2,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Return target spell to its owner's hand.\nDraw a card.",
+  "textJa": "呪文１つを対象とする。それをオーナーの手札に戻す。\nカード１枚を引く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/7/87f1fb77-049c-4c45-9c54-6d972aa69685.jpg?1786549463"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/7/87f1fb77-049c-4c45-9c54-6d972aa69685.jpg?1786549463",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/b/1bd3fa8a-6c50-4f7f-9ae3-0810eec5e3db.jpg?1783916330"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/b/1bd3fa8a-6c50-4f7f-9ae3-0810eec5e3db.jpg?1783916330",
+  "pairs": []
+ },
+ {
+  "index": 102,
+  "nameEn": "Balance",
+  "aliases": [],
+  "nameJa": "天秤",
+  "colorGroup": "White",
+  "mv": 2,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": "ソーサリー",
+  "textEn": "Each player chooses a number of lands they control equal to the number of lands controlled by the player who controls the fewest, then sacrifices the rest. Players discard cards and sacrifice creatures the same way.",
+  "textJa": "各プレイヤーはそれぞれ、最も少ない土地をコントロールしているプレイヤーの土地の総数に等しい数の自分がコントロールする土地を選び、その後残りを生け贄に捧げる。プレイヤーは同様にカードを捨て、同様にクリーチャーを生け贄に捧げる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/9/49bcb944-31ce-40a0-9746-9eab32290349.jpg?1783061123"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/9/49bcb944-31ce-40a0-9746-9eab32290349.jpg?1783061123",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/e/7ecf2cae-8bb6-48a9-9fb0-2930ce2a540a.jpg?1783947785"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/e/7ecf2cae-8bb6-48a9-9fb0-2930ce2a540a.jpg?1783947785",
+  "pairs": []
+ },
+ {
+  "index": 103,
+  "nameEn": "Yawgmoth, Thran Physician",
+  "aliases": [],
+  "nameJa": "スランの医師、ヨーグモス",
+  "colorGroup": "Black",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Cleric",
+  "typeJa": null,
+  "textEn": "Protection from Humans\nPay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.\n{B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "textJa": "プロテクション（人間）\n１点のライフを支払う, これでないクリーチャー１体を生け贄に捧げる：クリーチャー最大１体を対象とする。それの上に－１/－１カウンター１個を置き、あなたはカード１枚を引く。\n{B}{B}, カード１枚を捨てる：増殖を行う。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/c/ec17ec62-8ab1-4bce-b5d0-59fae25a67a8.jpg?1782770408"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/c/ec17ec62-8ab1-4bce-b5d0-59fae25a67a8.jpg?1782770408",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/8/6/8690cbcc-f8fd-41f7-9e28-e61c12b04014.jpg?1783933118"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/8/6/8690cbcc-f8fd-41f7-9e28-e61c12b04014.jpg?1783933118",
+  "pairs": []
+ },
+ {
+  "index": 104,
+  "nameEn": "Bitter Triumph",
+  "aliases": [],
+  "nameJa": "苦々しい勝利",
+  "colorGroup": "Black",
+  "mv": 2,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "As an additional cost to cast this spell, discard a card or pay 3 life.\nDestroy target creature or planeswalker.",
+  "textJa": "この呪文を唱えるための追加コストとして、カード１枚を捨てるか、３点のライフを支払う。\nクリーチャーやプレインズウォーカーである１体を対象とする。それを破壊する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/e/3ef1ce21-4fe6-49e5-b0a6-8eb6fdc924ee.jpg?1794274737"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/e/3ef1ce21-4fe6-49e5-b0a6-8eb6fdc924ee.jpg?1794274737",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/b/db465858-0593-4850-8f1d-400fe230a18d.jpg?1783903925"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/b/db465858-0593-4850-8f1d-400fe230a18d.jpg?1783903925",
+  "pairs": [
+   "UB",
+   "BR"
+  ]
+ },
+ {
+  "index": 105,
+  "nameEn": "Barrowgoyf",
+  "aliases": [],
+  "nameJa": "バロウゴイフ",
+  "colorGroup": "Black",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Lhurgoyf",
+  "typeJa": "クリーチャー — ルアゴイフ",
+  "textEn": "Deathtouch, lifelink\nBarrowgoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.\nWhenever this creature deals combat damage to a player, you may mill that many cards. If you do, you may put a creature card from among them into your hand.",
+  "textJa": "接死、絆魂\nバロウゴイフのパワーはすべての墓地にあるカードの中のカード・タイプの種類数に等しく、タフネスはその値に１を足したものに等しい。\nバロウゴイフがプレイヤー１人に戦闘ダメージを与えるたび、あなたはその点数に等しい枚数のカードを切削してもよい。そうしたなら、その中からクリーチャー・カード１枚をあなたの手札に加えてもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/9/29ef5f2f-941e-4666-9bf9-c9ba4182e0c6.jpg?1782795150"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/9/29ef5f2f-941e-4666-9bf9-c9ba4182e0c6.jpg?1782795150",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/9/f979fc86-2c7e-49b3-965e-607a203cbfb1.jpg?1783911423"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/9/f979fc86-2c7e-49b3-965e-607a203cbfb1.jpg?1783911423",
+  "pairs": [
+   "UB",
+   "BG"
+  ]
+ },
+ {
+  "index": 106,
+  "nameEn": "Caustic Bronco",
+  "aliases": [],
+  "nameJa": "腐食の荒馬",
+  "colorGroup": "Black",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Snake Horse Mount",
+  "typeJa": "クリーチャー — 蛇・馬・乗騎",
+  "textEn": "Whenever this creature attacks, reveal the top card of your library and put it into your hand. You lose life equal to that card's mana value if this creature isn't saddled. Otherwise, each opponent loses that much life.\nSaddle 3 (Tap any number of other creatures you control with total power 3 or more: This Mount becomes saddled until end of turn. Saddle only as a sorcery.)",
+  "textJa": "腐食の荒馬が攻撃するたび、あなたのライブラリーの一番上にあるカード１枚を公開し、あなたの手札に加える。腐食の荒馬が騎乗された状態でないなら、あなたはそのカードのマナ総量に等しい点数のライフを失う。騎乗された状態なら、各対戦相手はそれぞれそのカードのマナ総量に等しい点数のライフを失う。\n騎乗3（あなたがコントロールしていてこれでない望む数のクリーチャーをパワーの合計が3以上になるように選び、タップする：ターン終了時まで、この乗騎は騎乗された状態になる。騎乗はソーサリーとしてのみ行う。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/e/6ede31f8-3004-4583-b58d-ea73e37a8acf.jpg?1782797216"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/e/6ede31f8-3004-4583-b58d-ea73e37a8acf.jpg?1782797216",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/9/e9a268ba-c442-4fe4-90b4-2810c8474f4e.jpg?1783911835"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/9/e9a268ba-c442-4fe4-90b4-2810c8474f4e.jpg?1783911835",
+  "pairs": [
+   "BR"
+  ]
+ },
+ {
+  "index": 107,
+  "nameEn": "Count Dracula",
+  "aliases": [
+   "Sorin the Mirthless"
+  ],
+  "nameJa": "不笑のソリン",
+  "colorGroup": "Black",
+  "mv": 4,
+  "type": "Planeswalker",
+  "typeEn": "Legendary Planeswalker — Sorin",
+  "typeJa": "伝説のプレインズウォーカー — ソリン",
+  "textEn": "+1: Look at the top card of your library. You may reveal that card and put it into your hand. If you do, you lose life equal to its mana value.\n−2: Create a 2/3 black Vampire creature token with flying and lifelink.\n−7: Sorin deals 13 damage to any target. You gain 13 life.",
+  "textJa": "+1：あなたのライブラリーの一番上にあるカード１枚を見る。あなたは「そのカードを公開し、あなたの手札に加える。」を選んでもよい。そうしたなら、あなたは、それのマナ総量に等しい点数のライフを失う。\n-2：飛行と絆魂を持つ黒の２/３の吸血鬼・クリーチャー・トークン１体を生成する。\n-7：クリーチャーやプレインズウォーカーやプレイヤーのうち１つを対象とする。不笑のソリンはそれに13点のダメージを与える。あなたは13点のライフを得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/4/240d4d37-0752-4ef0-a9a1-28f1d4075e1b.jpg?1782866411"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/4/240d4d37-0752-4ef0-a9a1-28f1d4075e1b.jpg?1782866411",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/2/6/260d784d-0213-44da-8f78-58968a185012.jpg?1783924744"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/2/6/260d784d-0213-44da-8f78-58968a185012.jpg?1783924744",
+  "pairs": []
+ },
+ {
+  "index": 108,
+  "nameEn": "Forsaken Miner",
+  "aliases": [],
+  "nameJa": "見捨てられた鉱夫",
+  "colorGroup": "Black",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Skeleton Rogue",
+  "typeJa": "クリーチャー — スケルトン・ならず者",
+  "textEn": "This creature can't block.\nWhenever you commit a crime, you may pay {B}. If you do, return this card from your graveyard to the battlefield. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+  "textJa": "見捨てられた鉱夫ではブロックできない。\nあなたが悪事を働くたび、{B}を支払ってもよい。そうしたなら、あなたの墓地にある見捨てられた鉱夫を戦場に戻す。（悪事を働くとは、対戦相手や対戦相手がコントロールしているものや対戦相手の墓地にあるカードを対象とすることである。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/a/8a77c11c-b3ed-4c0a-9dc2-697cdbd035dd.jpg?1782797184"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/a/8a77c11c-b3ed-4c0a-9dc2-697cdbd035dd.jpg?1782797184",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/6/1679f74d-00f8-436c-9f8c-aa3f843a546c.jpg?1783911833"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/6/1679f74d-00f8-436c-9f8c-aa3f843a546c.jpg?1783911833",
+  "pairs": []
+ },
+ {
+  "index": 109,
+  "nameEn": "Harvester of Misery",
+  "aliases": [],
+  "nameJa": "苦難の収穫者",
+  "colorGroup": "Black",
+  "mv": 5,
+  "type": "Creature",
+  "typeEn": "Creature — Spirit",
+  "typeJa": "クリーチャー — スピリット",
+  "textEn": "Menace\nWhen this creature enters, other creatures get -2/-2 until end of turn.\n{1}{B}, Discard this card: Target creature gets -2/-2 until end of turn.",
+  "textJa": "威迫\n苦難の収穫者が戦場に出たとき、ターン終了時まで、これでないすべてのクリーチャーは－２/－２の修整を受ける。\n{1}{B}, 苦難の収穫者を捨てる：クリーチャー１体を対象とする。ターン終了時まで、それは－２/－２の修整を受ける。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/c/e/ce7ec771-df4c-4fa5-ba53-729f41ac2704.jpg?1782799132"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/c/e/ce7ec771-df4c-4fa5-ba53-729f41ac2704.jpg?1782799132",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/1/d1e81c9e-02f4-4c18-9326-127e08c9b47f.jpg?1783911990"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/1/d1e81c9e-02f4-4c18-9326-127e08c9b47f.jpg?1783911990",
+  "pairs": [
+   "UB",
+   "BR",
+   "BG"
+  ]
+ },
+ {
+  "index": 110,
+  "nameEn": "Bitterblossom",
+  "aliases": [],
+  "nameJa": "苦花",
+  "colorGroup": "Black",
+  "mv": 2,
+  "type": "Enchantment",
+  "typeEn": "Kindred Enchantment — Faerie",
+  "typeJa": null,
+  "textEn": "At the beginning of your upkeep, you lose 1 life and create a 1/1 black Faerie Rogue creature token with flying.",
+  "textJa": "あなたのアップキープの開始時に、１点のライフを失い、飛行を持つ黒の１/１のフェアリー・ならず者・クリーチャー・トークン１体を生成する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/4/24a57b5e-7961-4310-88d4-20f12a4075a9.jpg?1792435168"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/4/24a57b5e-7961-4310-88d4-20f12a4075a9.jpg?1792435168",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/8/1/8145fed6-6b51-420a-84cf-4ea5e0aa1883.jpg?1783942795"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/8/1/8145fed6-6b51-420a-84cf-4ea5e0aa1883.jpg?1783942795",
+  "pairs": [
+   "WB"
+  ]
+ },
+ {
+  "index": 111,
+  "nameEn": "Reanimate",
+  "aliases": [],
+  "nameJa": "再活性",
+  "colorGroup": "Black",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": null,
+  "textEn": "Put target creature card from a graveyard onto the battlefield under your control. You lose life equal to that card's mana value.",
+  "textJa": "墓地にあるクリーチャー・カード１枚を対象とする。それをあなたのコントロール下で戦場に出す。あなたはそのカードのマナ総量に等しい点数のライフを失う。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/5/8/5859bcf4-4702-4524-bce7-e20bf0310821.jpg?1782766483"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/5/8/5859bcf4-4702-4524-bce7-e20bf0310821.jpg?1782766483",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/e/bee3dad4-88d8-424c-b3f8-d089b6891fb8.jpg?1783941913"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/e/bee3dad4-88d8-424c-b3f8-d089b6891fb8.jpg?1783941913",
+  "pairs": [
+   "UB",
+   "BR",
+   "BG"
+  ]
+ },
+ {
+  "index": 112,
+  "nameEn": "Dismember",
+  "aliases": [],
+  "nameJa": "四肢切断",
+  "colorGroup": "Black",
+  "mv": 3,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "({B/P} can be paid with either {B} or 2 life.)\nTarget creature gets -5/-5 until end of turn.",
+  "textJa": "（{B/P}は{B}でも２点のライフでも支払うことができる。）\nクリーチャー１体を対象とする。ターン終了時まで、それは－５/－５の修整を受ける。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/e/4ea7be08-04a1-4ade-a16b-763bfeefed6e.jpg?1782760135"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/e/4ea7be08-04a1-4ade-a16b-763bfeefed6e.jpg?1782760135",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/4/c/4cf874b6-5616-4d33-a5e4-4e5a80db1a13.jpg?1783940868"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/4/c/4cf874b6-5616-4d33-a5e4-4e5a80db1a13.jpg?1783940868",
+  "pairs": []
+ },
+ {
+  "index": 113,
+  "nameEn": "Chainsaw",
+  "aliases": [],
+  "nameJa": "チェーンソー",
+  "colorGroup": "Red",
+  "mv": 2,
+  "type": "Artifact",
+  "typeEn": "Artifact — Equipment",
+  "typeJa": "アーティファクト — 装備品",
+  "textEn": "When this Equipment enters, it deals 3 damage to up to one target creature.\nWhenever one or more creatures die, put a rev counter on this Equipment.\nEquipped creature gets +X/+0, where X is the number of rev counters on this Equipment.\nEquip {3}",
+  "textJa": "チェーンソーが戦場に出たとき、クリーチャー最大１体を対象とする。これはそれに３点のダメージを与える。\n１体以上のクリーチャーが死亡するたび、チェーンソーの上に回転カウンター１個を置く。\n装備しているクリーチャーは＋Ｘ/＋０の修整を受ける。Ｘは、チェーンソーの上にある回転カウンターの個数に等しい。\n装備{3}",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/c/ac66c789-e32c-467b-809d-67dd633bf6ba.jpg?1782785065"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/c/ac66c789-e32c-467b-809d-67dd633bf6ba.jpg?1782785065",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/c/1c8d0f4e-6b1e-4444-8851-adf857273964.jpg?1783909411"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/c/1c8d0f4e-6b1e-4444-8851-adf857273964.jpg?1783909411",
+  "pairs": []
+ },
+ {
+  "index": 114,
+  "nameEn": "Fable of the Mirror-Breaker",
+  "aliases": [
+   "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+  ],
+  "nameJa": "鏡割りの寓話",
+  "colorGroup": "Red",
+  "mv": 3,
+  "type": "Enchantment",
+  "typeEn": "Enchantment — Saga",
+  "typeJa": "エンチャント — 英雄譚 // クリーチャー・エンチャント — ゴブリン・シャーマン",
+  "textEn": "(As this Saga enters and after your draw step, add a lore counter.)\nI — Create a 2/2 red Goblin Shaman creature token with \"Whenever this token attacks, create a Treasure token.\"\nII — You may discard up to two cards. If you do, draw that many cards.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.\n{1}, {T}: Create a token that's a copy of another target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step.",
+  "textJa": "（この英雄譚が出た際とあなたのドロー・ステップの後に、伝承カウンター１個を加える。）\nI — 「このクリーチャーが攻撃するたび、宝物・トークン１つを生成する。」を持つ赤の２/２のゴブリン・シャーマン・クリーチャー・トークン１体を生成する。\nII — あなたは最大２枚のカードを捨ててもよい。そうしたなら、その枚数に等しい枚数のカードを引く。\nIII — この英雄譚を追放する。その後、これを変身させた状態であなたのコントロール下で戦場に戻す。\n\n{1}, {T}：あなたがコントロールしていてこれでも伝説でもないクリーチャー１体を対象とする。速攻を持つことを除きそれのコピーであるトークン１体を生成する。次の終了ステップの開始時に、それを生け贄に捧げる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/d/9dc5d989-dba5-45a8-8537-c291bf49e545.jpg?1782862134",
+   "https://cards.scryfall.io/normal/back/9/d/9dc5d989-dba5-45a8-8537-c291bf49e545.jpg?1782862134"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/d/9dc5d989-dba5-45a8-8537-c291bf49e545.jpg?1782862134",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/b/0b696cd1-0d72-4df5-bacc-dc77e62f9a13.jpg?1783923787",
+   "https://cards.scryfall.io/normal/back/0/b/0b696cd1-0d72-4df5-bacc-dc77e62f9a13.jpg?1783923787"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/b/0b696cd1-0d72-4df5-bacc-dc77e62f9a13.jpg?1783923787",
+  "pairs": [
+   "BR",
+   "UR",
+   "RW"
+  ]
+ },
+ {
+  "index": 115,
+  "nameEn": "Monstrous Rage",
+  "aliases": [],
+  "nameJa": "巨怪の怒り",
+  "colorGroup": "Red",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Target creature gets +2/+0 until end of turn. Create a Monster Role token attached to it. (If you control another Role on it, put that one into the graveyard. Enchanted creature gets +1/+1 and has trample.)",
+  "textJa": "クリーチャー１体を対象とする。ターン終了時まで、それは＋２/＋０の修整を受ける。怪物・役割・トークン１つをそれについた状態で生成する。（あなたがコントロールしている役割がすでにそれについていたなら、その役割を墓地に置く。エンチャントしているクリーチャーは＋１/＋１の修整を受けトランプルを持つ。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/5/650c9b7f-3f7c-4995-afee-d31612a17845.jpg?1782760068"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/5/650c9b7f-3f7c-4995-afee-d31612a17845.jpg?1782760068",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/e/eef5a0ae-5907-42c9-a097-3f973737e392.jpg?1796038009"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/e/eef5a0ae-5907-42c9-a097-3f973737e392.jpg?1796038009",
+  "pairs": [
+   "RG"
+  ]
+ },
+ {
+  "index": 116,
+  "nameEn": "Firebolt",
+  "aliases": [],
+  "nameJa": "炎の稲妻",
+  "colorGroup": "Red",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": "ソーサリー",
+  "textEn": "Firebolt deals 2 damage to any target.\nFlashback {4}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+  "textJa": "クリーチャーやプレインズウォーカーやプレイヤーのうち１つを対象とする。炎の稲妻はそれに２点のダメージを与える。\nフラッシュバック{4}{R}（あなたはあなたの墓地にあるこのカードをフラッシュバック・コストで唱えてもよい。その後、これを追放する。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/0/40ef0c26-2f7c-4361-9507-71c2be45474f.jpg?1782834887"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/0/40ef0c26-2f7c-4361-9507-71c2be45474f.jpg?1782834887",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/5/f/5feef053-6788-4124-8ec5-b3aca7139177.jpg?1783943180"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/5/f/5feef053-6788-4124-8ec5-b3aca7139177.jpg?1783943180",
+  "pairs": []
+ },
+ {
+  "index": 117,
+  "nameEn": "Headliner Scarlett",
+  "aliases": [],
+  "nameJa": null,
+  "colorGroup": "Red",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Warlock",
+  "typeJa": null,
+  "textEn": "Haste\nWhen Headliner Scarlett enters, creatures target player controls can't block this turn.\nAt the beginning of your upkeep, exile the top card of your library face down. You may look at and play that card this turn.",
+  "textJa": null,
+  "imagesJa": [],
+  "smallJa": null,
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/e/be77b98a-dd79-477c-8ab2-7ebf5637a89e.jpg?1783912584"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/e/be77b98a-dd79-477c-8ab2-7ebf5637a89e.jpg?1783912584",
+  "pairs": []
+ },
+ {
+  "index": 118,
+  "nameEn": "Nova Hellkite",
+  "aliases": [],
+  "nameJa": "新（しん）星（せい）のヘルカイト",
+  "colorGroup": "Red",
+  "mv": 5,
+  "type": "Creature",
+  "typeEn": "Creature — Dragon",
+  "typeJa": null,
+  "textEn": "Flying, haste\nWhen this creature enters, it deals 1 damage to target creature an opponent controls.\nWarp {2}{R} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)",
+  "textJa": null,
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/5/45f1ee3d-2931-416b-a5c4-febe6d00d2c5.jpg?1782767385"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/5/45f1ee3d-2931-416b-a5c4-febe6d00d2c5.jpg?1782767385",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/c/6/c627d558-98e8-459e-860b-7ac4dfac44de.jpg?1783905894"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/c/6/c627d558-98e8-459e-860b-7ac4dfac44de.jpg?1783905894",
+  "pairs": [
+   "RG"
+  ]
+ },
+ {
+  "index": 119,
+  "nameEn": "Inti, Seneschal of the Sun",
+  "aliases": [],
+  "nameJa": "太陽の執事長、インティ",
+  "colorGroup": "Red",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Knight",
+  "typeJa": "伝説のクリーチャー — 人間・騎士",
+  "textEn": "Whenever you attack, you may discard a card. When you do, put a +1/+1 counter on target attacking creature. It gains trample until end of turn.\nWhenever you discard one or more cards, exile the top card of your library. You may play that card until your next end step.",
+  "textJa": "あなたが攻撃するたび、カード１枚を捨ててもよい。そうしたとき、攻撃クリーチャー１体を対象とする。それの上に＋１/＋１カウンター１個を置く。ターン終了時まで、それはトランプルを得る。\nあなたが１枚以上のカードを捨てるたび、あなたのライブラリーの一番上にあるカード１枚を追放する。次のあなたの終了ステップまで、それをプレイしてもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/0/40cdaff8-e2ce-499c-bcdc-aae8921356f8.jpg?1783906091"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/0/40cdaff8-e2ce-499c-bcdc-aae8921356f8.jpg?1783906091",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/5/0548ddb6-5301-4911-93fd-bb988275f44a.jpg?1783913709"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/5/0548ddb6-5301-4911-93fd-bb988275f44a.jpg?1783913709",
+  "pairs": [
+   "BR"
+  ]
+ },
+ {
+  "index": 120,
+  "nameEn": "Dragon's Rage Channeler",
+  "aliases": [],
+  "nameJa": "ドラゴンの怒りの媒介者",
+  "colorGroup": "Red",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Human Shaman",
+  "typeJa": "クリーチャー — 人間・シャーマン",
+  "textEn": "Whenever you cast a noncreature spell, surveil 1. (Look at the top card of your library. You may put that card into your graveyard.)\nDelirium — As long as there are four or more card types among cards in your graveyard, this creature gets +2/+2, has flying, and attacks each combat if able.",
+  "textJa": "あなたがクリーチャーでない呪文を唱えるたび、諜報１を行う。（あなたのライブラリーの一番上のカードを見る。あなたはそのカードをあなたの墓地に置いてもよい。）\n昂揚 ― あなたの墓地にあるカードの中に４種類以上のカード・タイプがあるかぎり、ドラゴンの怒りの媒介者は＋２/＋２の修整を受け、飛行を持ち、各戦闘で可能なら攻撃する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/0/90406572-92f0-4bdc-9b3e-149611bd230c.jpg?1782881491"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/0/90406572-92f0-4bdc-9b3e-149611bd230c.jpg?1782881491",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/4/c/4ced112a-e775-4f97-97b3-74877e9dce12.jpg?1783926848"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/4/c/4ced112a-e775-4f97-97b3-74877e9dce12.jpg?1783926848",
+  "pairs": [
+   "BR",
+   "UR"
+  ]
+ },
+ {
+  "index": 121,
+  "nameEn": "Malcolm, Alluring Scoundrel",
+  "aliases": [],
+  "nameJa": "魅惑の悪漢、マルコム",
+  "colorGroup": "Blue",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Siren Pirate",
+  "typeJa": "伝説のクリーチャー — セイレーン・海賊",
+  "textEn": "Flash\nFlying\nWhenever Malcolm deals combat damage to a player, put a chorus counter on it. Draw a card, then discard a card. If there are four or more chorus counters on Malcolm, you may cast the discarded card without paying its mana cost.",
+  "textJa": "瞬速\n飛行\n魅惑の悪漢、マルコムがプレイヤー１人に戦闘ダメージを与えるたび、これの上に合唱カウンター１個を置く。カード１枚を引く。その後、カード１枚を捨てる。これの上に４個以上の合唱カウンターがあるなら、その捨てたカードをマナ・コストを支払うことなく唱えてもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/6/26e2cb95-ac94-4ebd-9fb6-b0964a253ca3.jpg?1782808842"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/6/26e2cb95-ac94-4ebd-9fb6-b0964a253ca3.jpg?1782808842",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/3/b3ed6341-59f4-44f3-99c9-80f636fa484d.jpg?1783913711"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/3/b3ed6341-59f4-44f3-99c9-80f636fa484d.jpg?1783913711",
+  "pairs": []
+ },
+ {
+  "index": 122,
+  "nameEn": "Spell Pierce",
+  "aliases": [],
+  "nameJa": "呪文貫き",
+  "colorGroup": "Blue",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Counter target noncreature spell unless its controller pays {2}.",
+  "textJa": "クリーチャーでない呪文１つを対象とする。それのコントローラーが{2}を支払わないかぎり、それを打ち消す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/e/9e3ab910-c338-41b4-b413-e01ed651ffa8.jpg?1782760157"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/e/9e3ab910-c338-41b4-b413-e01ed651ffa8.jpg?1782760157",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/c/bc8f80e2-dd9d-4abc-b44c-fbef4d403e6f.jpg?1783903929"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/c/bc8f80e2-dd9d-4abc-b44c-fbef4d403e6f.jpg?1783903929",
+  "pairs": []
+ },
+ {
+  "index": 123,
+  "nameEn": "Tamiyo, Inquisitive Student",
+  "aliases": [
+   "Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar"
+  ],
+  "nameJa": "知りたがりの学徒、タミヨウ",
+  "colorGroup": "Blue",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Moonfolk Wizard",
+  "typeJa": "伝説のクリーチャー — ムーンフォーク・ウィザード // 伝説のプレインズウォーカー — タミヨウ",
+  "textEn": "Flying\nWhenever Tamiyo attacks, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nWhen you draw your third card in a turn, exile Tamiyo, then return her to the battlefield transformed under her owner's control.\n+2: Until your next turn, whenever a creature attacks you or a planeswalker you control, it gets -1/-0 until end of turn.\n−3: Return target instant or sorcery card from your graveyard to your hand. If it's a green card, add one mana of any color.\n−7: Draw cards equal to half the number of cards in your library, rounded up. You get an emblem with \"You have no maximum hand size.\"",
+  "textJa": "飛行\n知りたがりの学徒、タミヨウが攻撃するたび、調査を行う。（手掛かり・トークン１つを生成する。それは「{2}, このアーティファクトを生け贄に捧げる：カード１枚を引く。」を持つアーティファクトである。）\nあなたが各ターン内のあなたの３枚目のカードを引いたとき、これを追放する。その後、これをオーナーのコントロール下で変身させた状態で戦場に戻す。\n\n+2：次のあなたのターンまで、クリーチャー１体があなたやあなたがコントロールしているプレインズウォーカー１体を攻撃するたび、ターン終了時まで、そのクリーチャーは－１/ー０の修整を受ける。\n-3：あなたの墓地にありインスタントやソーサリーであるカード１枚を対象とする。それをあなたの手札に戻す。それが緑のカードなら、好きな色１色のマナ１点を加える。\n-7：あなたのライブラリーにあるカードの枚数の端数を切り上げた半分に等しい枚数のカードを引く。あなたは「あなたの手札の上限はなくなる。」を持つ紋章を得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/c/fcbcb7d8-8aea-415d-ac20-6928dc611b5e.jpg?1782792809",
+   "https://cards.scryfall.io/normal/back/f/c/fcbcb7d8-8aea-415d-ac20-6928dc611b5e.jpg?1782792809"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/c/fcbcb7d8-8aea-415d-ac20-6928dc611b5e.jpg?1782792809",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/b/1b234fee-a2b6-4661-9f98-4da6fc26aebc.jpg?1783911166",
+   "https://cards.scryfall.io/normal/back/1/b/1b234fee-a2b6-4661-9f98-4da6fc26aebc.jpg?1783911166"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/b/1b234fee-a2b6-4661-9f98-4da6fc26aebc.jpg?1783911166",
+  "pairs": [
+   "UB",
+   "GU"
+  ]
+ },
+ {
+  "index": 124,
+  "nameEn": "Remand",
+  "aliases": [],
+  "nameJa": "差し戻し",
+  "colorGroup": "Blue",
+  "mv": 2,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": "インスタント",
+  "textEn": "Counter target spell. If that spell is countered this way, put it into its owner's hand instead of into that player's graveyard.\nDraw a card.",
+  "textJa": "呪文１つを対象とする。それを打ち消す。その呪文がこれにより打ち消されたなら、それをそのプレイヤーの墓地に置く代わりにオーナーの手札に加える。\nカード１枚を引く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/2/7297eadd-37f2-412d-a067-cb0167fa42e7.jpg?1782780350"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/2/7297eadd-37f2-412d-a067-cb0167fa42e7.jpg?1782780350",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/4/d41e8cc0-4e05-412b-8ea3-d5b5c45da601.jpg?1783942818"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/4/d41e8cc0-4e05-412b-8ea3-d5b5c45da601.jpg?1783942818",
+  "pairs": []
+ },
+ {
+  "index": 125,
+  "nameEn": "Brainstorm",
+  "aliases": [],
+  "nameJa": "渦まく知識",
+  "colorGroup": "Blue",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Draw three cards, then put two cards from your hand on top of your library in any order.",
+  "textJa": "カード３枚を引く。その後、あなたの手札にあるカード２枚をあなたのライブラリーの一番上に望む順番で置く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/3/9321c0da-943c-43cf-a035-f5481403bd7c.jpg?1794274490"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/3/9321c0da-943c-43cf-a035-f5481403bd7c.jpg?1794274490",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/8/d/8d42d7aa-7f53-4cfc-842a-086aab2448d1.jpg?1783947518"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/8/d/8d42d7aa-7f53-4cfc-842a-086aab2448d1.jpg?1783947518",
+  "pairs": []
+ },
+ {
+  "index": 126,
+  "nameEn": "Primal Might",
+  "aliases": [],
+  "nameJa": "原初の力",
+  "colorGroup": "Green",
+  "mv": 1,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": null,
+  "textEn": "Target creature you control gets +X/+X until end of turn. Then it fights up to one target creature you don't control. (Each deals damage equal to its power to the other.)",
+  "textJa": "あなたがコントロールしているクリーチャー１体を対象とし、あなたがコントロールしていないクリーチャー最大１体を対象とする。ターン終了時まで、その前者は＋Ｘ/＋Ｘの修整を受ける。その後、その前者はその後者と格闘を行う。（それぞれはもう一方に自身のパワーに等しい点数のダメージを与える。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/f/8f915e2f-e65e-4ee4-8304-9dcd761382c3.jpg?1791701099"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/f/8f915e2f-e65e-4ee4-8304-9dcd761382c3.jpg?1791701099",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/1/d11a1ac4-b025-4bc7-a00f-5de04acefbf8.jpg?1783911717"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/1/d11a1ac4-b025-4bc7-a00f-5de04acefbf8.jpg?1783911717",
+  "pairs": [
+   "RG",
+   "GU"
+  ]
+ },
+ {
+  "index": 127,
+  "nameEn": "Baloth Prime",
+  "aliases": [],
+  "nameJa": "最（さい）強（きょう）のベイロス",
+  "colorGroup": "Green",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Creature — Beast",
+  "typeJa": null,
+  "textEn": "This creature enters tapped with six stun counters on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)\nWhenever you sacrifice a land, create a tapped 4/4 green Beast creature token and untap this creature.\n{4}, Sacrifice a land: You gain 2 life.",
+  "textJa": null,
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/d/0d2f8f9d-2dd3-4332-bc31-25e110e87292.jpg?1782768751"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/d/0d2f8f9d-2dd3-4332-bc31-25e110e87292.jpg?1782768751",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/e/9ea5a4f4-14d0-4da4-9cd0-0b3188307302.jpg?1783906057"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/e/9ea5a4f4-14d0-4da4-9cd0-0b3188307302.jpg?1783906057",
+  "pairs": [
+   "RG",
+   "GW",
+   "GU"
+  ]
+ },
+ {
+  "index": 128,
+  "nameEn": "Tifa Lockhart",
+  "aliases": [],
+  "nameJa": "ティファ・ロックハート",
+  "colorGroup": "Green",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Human Monk",
+  "typeJa": null,
+  "textEn": "Trample\nLandfall — Whenever a land you control enters, double Tifa Lockhart's power until end of turn.",
+  "textJa": "トランプル\n上陸 ― あなたがコントロールしている土地１つが戦場に出るたび、ターン終了時まで、ティファ・ロックハートのパワーを２倍にする。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/c/fc483991-4fbf-430a-846c-aaf04e4d6f6a.jpg?1782771805"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/c/fc483991-4fbf-430a-846c-aaf04e4d6f6a.jpg?1782771805",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/b/fb781323-2746-405d-a9b2-e778c037a6e9.jpg?1783906580"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/b/fb781323-2746-405d-a9b2-e778c037a6e9.jpg?1783906580",
+  "pairs": [
+   "RG"
+  ]
+ },
+ {
+  "index": 129,
+  "nameEn": "Once Upon a Time",
+  "aliases": [],
+  "nameJa": "むかしむかし",
+  "colorGroup": "Green",
+  "mv": 2,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": "インスタント",
+  "textEn": "If this spell is the first spell you've cast this game, you may cast it without paying its mana cost.\nLook at the top five cards of your library. You may reveal a creature or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+  "textJa": "この呪文があなたがこのゲームで唱えた最初の呪文であるなら、あなたはこれを、これのマナ・コストを支払うことなく唱えてもよい。\nあなたのライブラリーの一番上からカードを５枚見る。あなたはその中からクリーチャーか土地であるカード１枚を公開してあなたの手札に加えてもよい。残りをあなたのライブラリーの一番下に無作為の順番で置く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/6/46e1237a-bcc8-4538-8ed9-16f0ea55f62f.jpg?1782912984"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/6/46e1237a-bcc8-4538-8ed9-16f0ea55f62f.jpg?1782912984",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/4/0/4034e5ba-9974-43e3-bde7-8d9b4586c3a4.jpg?1783932607"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/4/0/4034e5ba-9974-43e3-bde7-8d9b4586c3a4.jpg?1783932607",
+  "pairs": []
+ },
+ {
+  "index": 130,
+  "nameEn": "Birds of Paradise",
+  "aliases": [],
+  "nameJa": "極楽鳥",
+  "colorGroup": "Green",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Bird",
+  "typeJa": null,
+  "textEn": "Flying\n{T}: Add one mana of any color.",
+  "textJa": "飛行\n{T}：好きな色１色のマナ１点を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/2/1292e506-002d-4ed3-96eb-369c27b570ae.jpg?1785263936"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/2/1292e506-002d-4ed3-96eb-369c27b570ae.jpg?1785263936",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/8/a/8a3ea83c-2978-4a2a-a109-915b9a738a13.jpg?1783948158"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/8/a/8a3ea83c-2978-4a2a-a109-915b9a738a13.jpg?1783948158",
+  "pairs": [
+   "RG"
+  ]
+ },
+ {
+  "index": 131,
+  "nameEn": "Sylvan Safekeeper",
+  "aliases": [],
+  "nameJa": "森を護る者",
+  "colorGroup": "Green",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Human Wizard",
+  "typeJa": "クリーチャー — 人間・ウィザード",
+  "textEn": "Sacrifice a land: Target creature you control gains shroud until end of turn. (It can't be the target of spells or abilities.)",
+  "textJa": "土地１つを生け贄に捧げる：あなたがコントロールしているクリーチャー１体を対象とする。ターン終了時まで、それは被覆を得る。（それは呪文や能力の対象にならない。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/f/0f146cfc-a5a7-4af6-8cdc-493a39f62beb.jpg?1782792468"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/f/0f146cfc-a5a7-4af6-8cdc-493a39f62beb.jpg?1782792468",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/1/f1b8413f-c9fc-4cea-b416-a1fcf651b009.jpg?1783945108"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/1/f1b8413f-c9fc-4cea-b416-a1fcf651b009.jpg?1783945108",
+  "pairs": [
+   "GW",
+   "GU"
+  ]
+ },
+ {
+  "index": 132,
+  "nameEn": "Noble Hierarch",
+  "aliases": [],
+  "nameJa": "貴族の教主",
+  "colorGroup": "Green",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Human Druid",
+  "typeJa": "クリーチャー — 人間・ドルイド",
+  "textEn": "Exalted (Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)\n{T}: Add {G}, {W}, or {U}.",
+  "textJa": "賛美（あなたがコントロールしているクリーチャーが単独で攻撃するたび、ターン終了時まで、そのクリーチャーは＋１/＋１の修整を受ける。）\n{T}：{G}か{W}か{U}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/3/63c7963d-93dc-4341-9b63-ab418916087d.jpg?1782903102"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/3/63c7963d-93dc-4341-9b63-ab418916087d.jpg?1782903102",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/2/02b642ff-eb7d-4c10-9d5b-477af2e52e59.jpg?1783940865"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/2/02b642ff-eb7d-4c10-9d5b-477af2e52e59.jpg?1783940865",
+  "pairs": [
+   "RG",
+   "GU"
+  ]
+ },
+ {
+  "index": 133,
+  "nameEn": "Seachrome Coast",
+  "aliases": [],
+  "nameJa": "金属海の沿岸",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {W} or {U}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているかぎり、金属海の沿岸はタップ状態で戦場に出る。\n{T}：{W}か{U}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/6/f65856b7-1d7b-443f-b009-fe40338ba978.jpg?1782787346"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/6/f65856b7-1d7b-443f-b009-fe40338ba978.jpg?1782787346",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/d/fd8a9bf6-07c7-4dde-8c37-4bae64ca10ef.jpg?1783929434"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/d/fd8a9bf6-07c7-4dde-8c37-4bae64ca10ef.jpg?1783929434",
+  "pairs": []
+ },
+ {
+  "index": 134,
+  "nameEn": "Darkslick Shores",
+  "aliases": [],
+  "nameJa": "闇滑りの岸",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {U} or {B}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているなら、闇滑りの岸はタップ状態で戦場に出る。\n{T}：{U}か{B}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/c/7cd0323d-e7d3-46d9-8f04-555e0364e2c8.jpg?1782797860"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/c/7cd0323d-e7d3-46d9-8f04-555e0364e2c8.jpg?1782797860",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/7/e703a4f0-6aaf-418a-8ef7-f4a0317b7a26.jpg?1783929432"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/7/e703a4f0-6aaf-418a-8ef7-f4a0317b7a26.jpg?1783929432",
+  "pairs": []
+ },
+ {
+  "index": 135,
+  "nameEn": "Blackcleave Cliffs",
+  "aliases": [],
+  "nameJa": "黒割れの崖",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {B} or {R}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているなら、黒割れの崖はタップ状態で戦場に出る。\n{T}：{B}か{R}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/c/1c9433d8-8a7e-4aaa-9136-4d72e36bc6bd.jpg?1782786092"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/c/1c9433d8-8a7e-4aaa-9136-4d72e36bc6bd.jpg?1782786092",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/4/f4b8308e-53c5-4c60-b692-1d096e475268.jpg?1783929431"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/4/f4b8308e-53c5-4c60-b692-1d096e475268.jpg?1783929431",
+  "pairs": []
+ },
+ {
+  "index": 136,
+  "nameEn": "Copperline Gorge",
+  "aliases": [],
+  "nameJa": "銅線の地溝",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {R} or {G}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているかぎり、銅線の地溝はタップ状態で戦場に出る。\n{T}：{R}か{G}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/3/43a3d0b9-c4fe-42af-8c06-21f52720da33.jpg?1782787438"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/3/43a3d0b9-c4fe-42af-8c06-21f52720da33.jpg?1782787438",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/7/671486a5-4050-430c-8af4-58def77562ec.jpg?1783929431"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/7/671486a5-4050-430c-8af4-58def77562ec.jpg?1783929431",
+  "pairs": []
+ },
+ {
+  "index": 137,
+  "nameEn": "Razorverge Thicket",
+  "aliases": [],
+  "nameJa": "剃刀境の茂み",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": null,
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {G} or {W}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているなら、この土地はタップ状態で戦場に出る。\n{T}：{G}か{W}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/5/b/5bf3b353-237d-43d8-9ba2-b725fe6a6dd8.jpg?1785267456"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/5/b/5bf3b353-237d-43d8-9ba2-b725fe6a6dd8.jpg?1785267456",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/5/d578981f-cda3-4ba4-bdc0-275a37386b84.jpg?1783929431"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/5/d578981f-cda3-4ba4-bdc0-275a37386b84.jpg?1783929431",
+  "pairs": []
+ },
+ {
+  "index": 138,
+  "nameEn": "Concealed Courtyard",
+  "aliases": [],
+  "nameJa": "秘密の中庭",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {W} or {B}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているなら、秘密の中庭はタップ状態で戦場に出る。\n{T}：{W}か{B}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/3/e34f5134-8653-4349-b965-4a0c96dba93b.jpg?1782796187"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/3/e34f5134-8653-4349-b965-4a0c96dba93b.jpg?1782796187",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/c/8/c8769e97-aee8-4466-a9d7-0f4245ae4a97.jpg?1783937145"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/c/8/c8769e97-aee8-4466-a9d7-0f4245ae4a97.jpg?1783937145",
+  "pairs": []
+ },
+ {
+  "index": 139,
+  "nameEn": "Spirebluff Canal",
+  "aliases": [],
+  "nameJa": "尖塔断の運河",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {U} or {R}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているなら、尖塔断の運河はタップ状態で戦場に出る。\n{T}：{U}か{R}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/b/d/bd551bdd-0ab1-4d53-a791-6f0ba05d76fb.jpg?1782796177"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/b/d/bd551bdd-0ab1-4d53-a791-6f0ba05d76fb.jpg?1782796177",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/4/e/4e587ea7-0632-4789-ba75-3c410da2bb96.jpg?1783937143"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/4/e/4e587ea7-0632-4789-ba75-3c410da2bb96.jpg?1783937143",
+  "pairs": []
+ },
+ {
+  "index": 140,
+  "nameEn": "Blooming Marsh",
+  "aliases": [],
+  "nameJa": "花盛りの湿地",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {B} or {G}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているなら、花盛りの湿地はタップ状態で戦場に出る。\n{T}：{B}か{G}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/a/da4a0043-8f9c-4b3b-8d5d-36c489a4b78f.jpg?1782796197"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/a/da4a0043-8f9c-4b3b-8d5d-36c489a4b78f.jpg?1782796197",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/0/90da33d4-fe9c-42fe-b326-2fe337dc3ecd.jpg?1783937147"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/0/90da33d4-fe9c-42fe-b326-2fe337dc3ecd.jpg?1783937147",
+  "pairs": []
+ },
+ {
+  "index": 141,
+  "nameEn": "Inspiring Vantage",
+  "aliases": [],
+  "nameJa": "感動的な眺望所",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {R} or {W}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているなら、感動的な眺望所はタップ状態で戦場に出る。\n{T}：{R}か{W}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/d/fdb60c2a-2a1a-4203-9be6-10e78bcfb7a6.jpg?1782795311"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/d/fdb60c2a-2a1a-4203-9be6-10e78bcfb7a6.jpg?1782795311",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/6/160ac412-005f-48ca-a204-10207307c6c2.jpg?1783937144"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/6/160ac412-005f-48ca-a204-10207307c6c2.jpg?1783937144",
+  "pairs": []
+ },
+ {
+  "index": 142,
+  "nameEn": "Botanical Sanctum",
+  "aliases": [],
+  "nameJa": "植物の聖域",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {G} or {U}.",
+  "textJa": "あなたがこれでない３つ以上の土地をコントロールしているなら、植物の聖域はタップ状態で戦場に出る。\n{T}：{G}か{U}を加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/5/6/56b13561-b8bc-46f0-b22a-84215aab187d.jpg?1782796192"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/5/6/56b13561-b8bc-46f0-b22a-84215aab187d.jpg?1782796192",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/8/7/8744471b-a528-47d9-84d0-4526273f55e9.jpg?1783937144"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/8/7/8744471b-a528-47d9-84d0-4526273f55e9.jpg?1783937144",
+  "pairs": []
+ },
+ {
+  "index": 143,
+  "nameEn": "Flooded Strand",
+  "aliases": [],
+  "nameJa": "溢れかえる岸辺",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Island card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, 溢れかえる岸辺を生け贄に捧げる：あなたのライブラリーから平地や島であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/5/0/502f514f-574e-4868-8103-b9fd673228d9.jpg?1782792964"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/5/0/502f514f-574e-4868-8103-b9fd673228d9.jpg?1782792964",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/4/b4e3d844-d3b4-41d8-921d-c1cb3af343f8.jpg?1783945029"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/4/b4e3d844-d3b4-41d8-921d-c1cb3af343f8.jpg?1783945029",
+  "pairs": []
+ },
+ {
+  "index": 144,
+  "nameEn": "Polluted Delta",
+  "aliases": [],
+  "nameJa": "汚染された三角州",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Swamp card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, 汚染された三角州を生け贄に捧げる：あなたのライブラリーから島や沼であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/2/f2ed3c03-147c-4a93-83e4-c87dad6304c0.jpg?1783030787"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/2/f2ed3c03-147c-4a93-83e4-c87dad6304c0.jpg?1783030787",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/f/0f7585c8-9e21-4eef-afc1-2852de23db2f.jpg?1783945028"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/f/0f7585c8-9e21-4eef-afc1-2852de23db2f.jpg?1783945028",
+  "pairs": []
+ },
+ {
+  "index": 145,
+  "nameEn": "Bloodstained Mire",
+  "aliases": [],
+  "nameJa": "血染めのぬかるみ",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, 血染めのぬかるみを生け贄に捧げる：あなたのライブラリーから沼や山であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/b/9/b962ca61-ac60-459d-bbdf-19cc99b66c66.jpg?1782792990"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/b/9/b962ca61-ac60-459d-bbdf-19cc99b66c66.jpg?1782792990",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/8/68c72226-6f52-4322-8b14-18737293dfa0.jpg?1783945030"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/8/68c72226-6f52-4322-8b14-18737293dfa0.jpg?1783945030",
+  "pairs": []
+ },
+ {
+  "index": 146,
+  "nameEn": "Wooded Foothills",
+  "aliases": [],
+  "nameJa": "樹木茂る山麓",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Forest card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, 樹木茂る山麓を生け贄に捧げる：あなたのライブラリーから山や森であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/4/c/4cebd725-a5d1-4dc9-959f-92ff17d11be9.jpg?1782792866"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/4/c/4cebd725-a5d1-4dc9-959f-92ff17d11be9.jpg?1782792866",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/c/d/cdad38f7-9dfa-4f1b-9fac-41ab2b253f53.jpg?1783945025"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/c/d/cdad38f7-9dfa-4f1b-9fac-41ab2b253f53.jpg?1783945025",
+  "pairs": []
+ },
+ {
+  "index": 147,
+  "nameEn": "Windswept Heath",
+  "aliases": [],
+  "nameJa": "吹きさらしの荒野",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": "土地",
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, 吹きさらしの荒野を生け贄に捧げる：あなたのライブラリーから森や平地であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/c/fc30e04f-2afa-4e3d-a704-dfda7f393a90.jpg?1782792872"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/c/fc30e04f-2afa-4e3d-a704-dfda7f393a90.jpg?1782792872",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/a/7a7c5941-9c8a-4a40-9efb-a84f05c58e53.jpg?1783945026"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/a/7a7c5941-9c8a-4a40-9efb-a84f05c58e53.jpg?1783945026",
+  "pairs": []
+ },
+ {
+  "index": 148,
+  "nameEn": "Marsh Flats",
+  "aliases": [],
+  "nameJa": "湿地の干潟",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": null,
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, この土地を生け贄に捧げる：あなたのライブラリーから平地や沼であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/4/1405156a-fcbd-4055-b859-268bc4ec14e5.jpg?1792434818"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/4/1405156a-fcbd-4055-b859-268bc4ec14e5.jpg?1792434818",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/4/5/45026d57-0324-4312-8b86-2e7d4f581ee9.jpg?1783942123"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/4/5/45026d57-0324-4312-8b86-2e7d4f581ee9.jpg?1783942123",
+  "pairs": []
+ },
+ {
+  "index": 149,
+  "nameEn": "Scalding Tarn",
+  "aliases": [],
+  "nameJa": "沸騰する小湖",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": null,
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Mountain card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, この土地を生け贄に捧げる：あなたのライブラリーから島や山であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/c/6/c6f9a4d6-488d-45c0-8605-a9f36677aec6.jpg?1792434891"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/c/6/c6f9a4d6-488d-45c0-8605-a9f36677aec6.jpg?1792434891",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/3/2/327cf118-cc92-4073-85d0-94d2a0a6989a.jpg?1783942122"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/3/2/327cf118-cc92-4073-85d0-94d2a0a6989a.jpg?1783942122",
+  "pairs": []
+ },
+ {
+  "index": 150,
+  "nameEn": "Verdant Catacombs",
+  "aliases": [],
+  "nameJa": "新緑の地下墓地",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": null,
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Forest card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, この土地を生け贄に捧げる：あなたのライブラリーから沼や森であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/7/d73bd3d4-16ea-42c6-ba32-dd3ddb60e021.jpg?1792434920"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/7/d73bd3d4-16ea-42c6-ba32-dd3ddb60e021.jpg?1792434920",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/a/7abd2723-2851-4f1a-b2d0-dfcb526472c3.jpg?1783942121"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/a/7abd2723-2851-4f1a-b2d0-dfcb526472c3.jpg?1783942121",
+  "pairs": []
+ },
+ {
+  "index": 151,
+  "nameEn": "Arid Mesa",
+  "aliases": [],
+  "nameJa": "乾燥台地",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": null,
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, この土地を生け贄に捧げる：あなたのライブラリーから山や平地であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/0/80d13c5c-e218-4010-bdf6-868e63724a61.jpg?1792434783"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/0/80d13c5c-e218-4010-bdf6-868e63724a61.jpg?1792434783",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/6/16c8d2fa-54a7-46e8-980c-905258497c90.jpg?1783942125"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/6/16c8d2fa-54a7-46e8-980c-905258497c90.jpg?1783942125",
+  "pairs": []
+ },
+ {
+  "index": 152,
+  "nameEn": "Misty Rainforest",
+  "aliases": [],
+  "nameJa": "霧深い雨林",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": null,
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Island card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, この土地を生け贄に捧げる：あなたのライブラリーから森や島であるカード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/e/3e0160be-3200-440a-851b-c54f467a396b.jpg?1792434852"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/e/3e0160be-3200-440a-851b-c54f467a396b.jpg?1792434852",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/2/4/24a5cc2c-0fbf-4a5f-b175-6e0ffd0d0787.jpg?1783942123"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/2/4/24a5cc2c-0fbf-4a5f-b175-6e0ffd0d0787.jpg?1783942123",
+  "pairs": []
+ },
+ {
+  "index": 153,
+  "nameEn": "Deathrite Shaman",
+  "aliases": [],
+  "nameJa": "死儀礼のシャーマン",
+  "colorGroup": "Multicolored",
+  "mv": 1,
+  "type": "Creature",
+  "typeEn": "Creature — Elf Shaman",
+  "typeJa": "クリーチャー — エルフ・シャーマン",
+  "textEn": "{T}: Exile target land card from a graveyard. Add one mana of any color. (Activate only as an instant.)\n{B}, {T}: Exile target instant or sorcery card from a graveyard. Each opponent loses 2 life.\n{G}, {T}: Exile target creature card from a graveyard. You gain 2 life.",
+  "textJa": "{T}：墓地にある土地・カード１枚を対象とする。それを追放する。好きな色１色のマナ１点を加える。\n{B}, {T}：墓地にありインスタントやソーサリーであるカード１枚を対象とする。それを追放する。各対戦相手はそれぞれ２点のライフを失う。\n{G}, {T}：墓地にあるクリーチャー・カード１枚を対象とする。それを追放する。あなたは２点のライフを得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/2/d226e7cb-f535-463b-8283-f3718c98837e.jpg?1782805649"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/2/d226e7cb-f535-463b-8283-f3718c98837e.jpg?1782805649",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/0/70496f16-c4c0-4c03-beef-454eb4824cd1.jpg?1783940328"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/0/70496f16-c4c0-4c03-beef-454eb4824cd1.jpg?1783940328",
+  "pairs": [
+   "BG"
+  ]
+ },
+ {
+  "index": 154,
+  "nameEn": "Assassin's Trophy",
+  "aliases": [],
+  "nameJa": "暗殺者の戦利品",
+  "colorGroup": "Multicolored",
+  "mv": 2,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.",
+  "textJa": "対戦相手がコントロールしているパーマネント１つを対象とする。それを破壊する。それのコントローラーは「自分のライブラリーから基本土地・カード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。」を選んでもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/0/700fa680-5f8d-4b17-9329-3a919433b1e3.jpg?1782761334"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/0/700fa680-5f8d-4b17-9329-3a919433b1e3.jpg?1782761334",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/0/906b6e99-128f-4c11-8daf-16099d35b0d4.jpg?1783934143"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/0/906b6e99-128f-4c11-8daf-16099d35b0d4.jpg?1783934143",
+  "pairs": [
+   "BG"
+  ]
+ },
+ {
+  "index": 155,
+  "nameEn": "Fractured Identity",
+  "aliases": [],
+  "nameJa": "自我破摧",
+  "colorGroup": "Multicolored",
+  "mv": 5,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": null,
+  "textEn": "Exile target nonland permanent. Each player other than its controller creates a token that's a copy of it.",
+  "textJa": "土地でないパーマネント１つを対象とする。それを追放する。それのコントローラーでない各プレイヤーはそれぞれ、それのコピーであるトークン１つを生成する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/5/856cb165-9965-4d28-8302-865e4ca46cd0.jpg?1794272356"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/5/856cb165-9965-4d28-8302-865e4ca46cd0.jpg?1794272356",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/8/d/8db735ea-f9cf-4e3c-9200-4f180df55baa.jpg?1787982278"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/8/d/8db735ea-f9cf-4e3c-9200-4f180df55baa.jpg?1787982278",
+  "pairs": [
+   "WU"
+  ]
+ },
+ {
+  "index": 156,
+  "nameEn": "Expressive Iteration",
+  "aliases": [],
+  "nameJa": "表現の反復",
+  "colorGroup": "Multicolored",
+  "mv": 2,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": null,
+  "textEn": "Look at the top three cards of your library. Put one of them into your hand, put one of them on the bottom of your library, and exile one of them. You may play the exiled card this turn.",
+  "textJa": "あなたのライブラリーの一番上にあるカード３枚を見る。それらのうち１枚をあなたの手札に加え、それらのうち１枚をあなたのライブラリーの一番下に置き、それらのうち１枚を追放する。このターン、その追放されているカードをプレイしてもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/2/92bda6b0-0963-40e2-a429-a73c86af9459.jpg?1785264517"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/2/92bda6b0-0963-40e2-a429-a73c86af9459.jpg?1785264517",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/d/6da813aa-7fca-4e7e-8946-b5a900bba6c8.jpg?1783911901"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/d/6da813aa-7fca-4e7e-8946-b5a900bba6c8.jpg?1783911901",
+  "pairs": [
+   "UR"
+  ]
+ },
+ {
+  "index": 157,
+  "nameEn": "Wrenn and Six",
+  "aliases": [],
+  "nameJa": "レンと六番",
+  "colorGroup": "Multicolored",
+  "mv": 2,
+  "type": "Planeswalker",
+  "typeEn": "Legendary Planeswalker — Wrenn",
+  "typeJa": "伝説のプレインズウォーカー — レン",
+  "textEn": "+1: Return up to one target land card from your graveyard to your hand.\n−1: Wrenn and Six deals 1 damage to any target.\n−7: You get an emblem with \"Instant and sorcery cards in your graveyard have retrace.\" (You may cast instant and sorcery cards from your graveyard by discarding a land card in addition to paying their other costs.)",
+  "textJa": "＋１：あなたの墓地にある土地・カード最大１枚を対象とする。それをあなたの手札に戻す。\n－１：クリーチャーやプレインズウォーカーやプレイヤーのうち１つを対象とする。レンと六番はそれに１点のダメージを与える。\n－７：あなたは「あなたの墓地にありインスタントやソーサリーであるすべてのカードは回顧を持つ。」を持つ紋章を得る。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/1/d16d6152-3d1a-4a04-85fb-657be53647c7.jpg?1782847139"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/1/d16d6152-3d1a-4a04-85fb-657be53647c7.jpg?1782847139",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/4/a/4a706ecf-3277-40e3-871c-4ba4ead16e20.jpg?1783933076"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/4/a/4a706ecf-3277-40e3-871c-4ba4ead16e20.jpg?1783933076",
+  "pairs": [
+   "RG"
+  ]
+ },
+ {
+  "index": 158,
+  "nameEn": "Nadu, Winged Wisdom",
+  "aliases": [],
+  "nameJa": "有翼の叡智、ナドゥ",
+  "colorGroup": "Multicolored",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Bird Wizard",
+  "typeJa": "伝説のクリーチャー — 鳥・ウィザード",
+  "textEn": "Flying\nCreatures you control have \"Whenever this creature becomes the target of a spell or ability, reveal the top card of your library. If it's a land card, put it onto the battlefield. Otherwise, put it into your hand. This ability triggers only twice each turn.\"",
+  "textJa": "飛行\nあなたがコントロールしているすべてのクリーチャーは「このクリーチャーが呪文や能力の対象になるたび、あなたのライブラリーの一番上にあるカード１枚を公開する。それが土地・カードなら、それを戦場に出す。そうでないなら、それをあなたの手札に加える。この能力は、毎ターン２回しか誘発しない。」を持つ。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/4/1492b1c7-d68c-4f17-95e2-00f22b21e09b.jpg?1782793125"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/4/1492b1c7-d68c-4f17-95e2-00f22b21e09b.jpg?1782793125",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/4/94b67489-5eb0-4406-9bf3-27e50dc632eb.jpg?1791803795"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/4/94b67489-5eb0-4406-9bf3-27e50dc632eb.jpg?1791803795",
+  "pairs": [
+   "GU"
+  ]
+ },
+ {
+  "index": 159,
+  "nameEn": "Skullclamp",
+  "aliases": [],
+  "nameJa": "頭蓋骨絞め",
+  "colorGroup": "Colorless",
+  "mv": 1,
+  "type": "Artifact",
+  "typeEn": "Artifact — Equipment",
+  "typeJa": null,
+  "textEn": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+  "textJa": "装備しているクリーチャーは＋１/－１の修整を受ける。\n装備しているクリーチャーが死亡するたび、カード２枚を引く。\n装備{1}",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/7/5/75ab5d59-9205-415d-97fd-dd760bb01110.jpg?1794273050"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/7/5/75ab5d59-9205-415d-97fd-dd760bb01110.jpg?1794273050",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/5/c/5c06cf8d-cade-4b94-bc8e-11a5fca29bf5.jpg?1787745761"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/5/c/5c06cf8d-cade-4b94-bc8e-11a5fca29bf5.jpg?1787745761",
+  "pairs": [
+   "WB"
+  ]
+ },
+ {
+  "index": 160,
+  "nameEn": "Horned Loch-Whale",
+  "aliases": [
+   "Horned Loch-Whale // Lagoon Breach"
+  ],
+  "nameJa": "有角の湖鯨",
+  "colorGroup": "Blue",
+  "mv": 6,
+  "type": "Creature",
+  "typeEn": "Creature — Whale",
+  "typeJa": "クリーチャー — 鯨 // インスタント ― 出来事",
+  "textEn": "Flash\nWard {2}\nThis creature enters tapped unless it's your turn.\nThe owner of target attacking creature you don't control puts it on their choice of the top or bottom of their library.",
+  "textJa": "瞬速\n護法{2}\nあなたのターンでないかぎり、有角の湖鯨はタップ状態で戦場に出る。\n\nあなたがコントロールしていない攻撃クリーチャー１体を対象とする。それのオーナーはそれを自分のライブラリーの一番上か一番下に置く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/5/85b1a2fc-d719-446c-ac17-e1d355c49964.jpg?1782814397"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/5/85b1a2fc-d719-446c-ac17-e1d355c49964.jpg?1782814397",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/a/f/af969428-8dd2-47d6-bdbf-65eca632c3d4.jpg?1783915050"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/a/f/af969428-8dd2-47d6-bdbf-65eca632c3d4.jpg?1783915050",
+  "pairs": []
+ },
+ {
+  "index": 161,
+  "nameEn": "Sphinx of False Conclusions",
+  "aliases": [],
+  "nameJa": "誤謬結論のスフィンクス",
+  "colorGroup": "Blue",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Creature — Sphinx Illusion",
+  "typeJa": null,
+  "textEn": "Flash\nFlying\nWhenever this creature attacks, draw a card, then discard a card.\nWhen this creature dies, if it isn't a token, create a token that's a copy of it.",
+  "textJa": "瞬速\n飛行\nこのクリーチャーが攻撃するたび、カード１枚を引く。その後、カード１枚を捨てる。\nこのクリーチャーが死亡したとき、これがトークンでない場合、これのコピーであるトークン１体を生成する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/b/8b4d60c7-2e72-457d-a9ea-4e18971b2922.jpg?1790682086"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/b/8b4d60c7-2e72-457d-a9ea-4e18971b2922.jpg?1790682086",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/a/6/a62e9d0c-a802-4a14-9627-d784d6694375.jpg?1790135978"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/a/6/a62e9d0c-a802-4a14-9627-d784d6694375.jpg?1790135978",
+  "pairs": [
+   "UB"
+  ]
+ },
+ {
+  "index": 162,
+  "nameEn": "Occult Epiphany",
+  "aliases": [],
+  "nameJa": "密教の天啓",
+  "colorGroup": "Blue",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Draw X cards, then discard X cards. Create a 1/1 white Spirit creature token with flying for each card type among cards discarded this way.",
+  "textJa": "カードＸ枚を引く。その後、カードＸ枚を捨てる。これにより捨てられたそれらのカードの中のカード・タイプ１種類につき１体の、飛行を持つ白の１/１のスピリット・クリーチャー・トークンを生成する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/f/af67f666-547d-48df-b88b-3059678abda3.jpg?1790693411"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/f/af67f666-547d-48df-b88b-3059678abda3.jpg?1790693411",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/5/e5fcfaff-2fd0-46d8-b863-ad25558c9e95.jpg?1789599813"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/5/e5fcfaff-2fd0-46d8-b863-ad25558c9e95.jpg?1789599813",
+  "pairs": []
+ },
+ {
+  "index": 163,
+  "nameEn": "Stock Up",
+  "aliases": [],
+  "nameJa": "食糧補充",
+  "colorGroup": "Blue",
+  "mv": 3,
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": null,
+  "textEn": "Look at the top five cards of your library. Put two of them into your hand and the rest on the bottom of your library in any order.",
+  "textJa": "あなたのライブラリーの一番上にあるカード５枚を見る。そのうち２枚をあなたの手札に、残りをあなたのライブラリーの一番下に望む順番で置く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/b/7/b74fad0e-5f71-4e90-b73c-587adacb9a2a.jpg?1782760154"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/b/7/b74fad0e-5f71-4e90-b73c-587adacb9a2a.jpg?1782760154",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/a/0a786855-6eb4-42c0-a528-4842db46809d.jpg?1783907902"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/a/0a786855-6eb4-42c0-a528-4842db46809d.jpg?1783907902",
+  "pairs": []
+ },
+ {
+  "index": 164,
+  "nameEn": "Stern Scolding",
+  "aliases": [],
+  "nameJa": "厳しい説教",
+  "colorGroup": "Blue",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": null,
+  "textEn": "Counter target creature spell with power or toughness 2 or less.",
+  "textJa": "パワーやタフネスが２以下であるクリーチャー・呪文１つを対象とする。それを打ち消す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/6/e6e25c3f-5acd-4145-a95c-0921283e6ac9.jpg?1786551765"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/6/e6e25c3f-5acd-4145-a95c-0921283e6ac9.jpg?1786551765",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/2/b2dee261-e02f-47ab-8468-3ef055004c8c.jpg?1785497479"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/2/b2dee261-e02f-47ab-8468-3ef055004c8c.jpg?1785497479",
+  "pairs": []
+ },
+ {
+  "index": 165,
+  "nameEn": "Pyrogoyf",
+  "aliases": [],
+  "nameJa": "パイロゴイフ",
+  "colorGroup": "Red",
+  "mv": 4,
+  "type": "Creature",
+  "typeEn": "Creature — Lhurgoyf",
+  "typeJa": "クリーチャー — ルアゴイフ",
+  "textEn": "Pyrogoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.\nWhenever this creature or another Lhurgoyf creature you control enters, that creature deals damage equal to its power to any target.",
+  "textJa": "パイロゴイフのパワーはすべての墓地にあるカードの中のカード・タイプの種類数に等しく、タフネスはその値に１を足したものに等しい。\nパイロゴイフやこれでないルアゴイフ・クリーチャー１体があなたのコントロール下で戦場に出るたび、１つを対象とする。その戦場に出たクリーチャーはそれに、自身のパワーに等しい点数のダメージを与える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/e/f/ef8369f7-9595-417a-9f42-146db137a476.jpg?1782795117"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/e/f/ef8369f7-9595-417a-9f42-146db137a476.jpg?1782795117",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/f/a/fa87bf1e-2062-4983-b1c4-98bffea69a4c.jpg?1783911409"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/f/a/fa87bf1e-2062-4983-b1c4-98bffea69a4c.jpg?1783911409",
+  "pairs": []
+ },
+ {
+  "index": 166,
+  "nameEn": "Seasoned Pyromancer",
+  "aliases": [],
+  "nameJa": "歴戦の紅蓮術士",
+  "colorGroup": "Red",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Human Shaman",
+  "typeJa": "クリーチャー — 人間・シャーマン",
+  "textEn": "When this creature enters, discard two cards, then draw two cards. For each nonland card discarded this way, create a 1/1 red Elemental creature token.\n{3}{R}{R}, Exile this card from your graveyard: Create two 1/1 red Elemental creature tokens.",
+  "textJa": "歴戦の紅蓮術士が戦場に出たとき、カード２枚を捨て、その後、カード２枚を引く。これにより捨てられて土地でないカード１枚につき、赤の１/１のエレメンタル・クリーチャー・トークン１体を生成する。\n{3}{R}{R}, あなたの墓地にある歴戦の紅蓮術士を追放する：赤の１/１のエレメンタル・クリーチャー・トークン２体を生成する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/5/c/5caf31f9-d5b6-466a-bb74-74e93bf988a4.jpg?1782847693"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/5/c/5caf31f9-d5b6-466a-bb74-74e93bf988a4.jpg?1782847693",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/4/1427f615-8430-426e-a669-f9fe12033ac4.jpg?1783921882"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/4/1427f615-8430-426e-a669-f9fe12033ac4.jpg?1783921882",
+  "pairs": [
+   "BR",
+   "RW"
+  ]
+ },
+ {
+  "index": 167,
+  "nameEn": "Laelia, the Blade Reforged",
+  "aliases": [],
+  "nameJa": "再鍛の刃、ラエリア",
+  "colorGroup": "Red",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Spirit Warrior",
+  "typeJa": null,
+  "textEn": "Haste\nWhenever Laelia attacks, exile the top card of your library. You may play that card this turn.\nWhenever one or more cards are put into exile from your library and/or your graveyard, put a +1/+1 counter on Laelia.",
+  "textJa": "速攻\nこれが攻撃するたび、あなたのライブラリーの一番上にあるカード１枚を追放する。このターン、そのカードをプレイしてもよい。\nあなたのライブラリーやあなたの墓地にある１枚以上のカードが追放領域に置かれるたび、これの上に＋１/＋１カウンター１個を置く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/2/6/26c839d9-dcbf-42cc-b623-48117440a5f1.jpg?1782759121"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/2/6/26c839d9-dcbf-42cc-b623-48117440a5f1.jpg?1782759121",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/0/00760b58-8a7d-44fa-a5e7-9df54c21c77d.jpg?1783927458"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/0/00760b58-8a7d-44fa-a5e7-9df54c21c77d.jpg?1783927458",
+  "pairs": []
+ },
+ {
+  "index": 168,
+  "nameEn": "Fear of Missing Out",
+  "aliases": [],
+  "nameJa": "逸失への恐怖",
+  "colorGroup": "Red",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Enchantment Creature — Nightmare",
+  "typeJa": "クリーチャー・エンチャント — ナイトメア",
+  "textEn": "When this creature enters, discard a card, then draw a card.\nDelirium — Whenever this creature attacks for the first time each turn, if there are four or more card types among cards in your graveyard, untap target creature. After this phase, there is an additional combat phase.",
+  "textJa": "逸失への恐怖が戦場に出たとき、カード１枚を捨て、その後カード１枚を引く。\n昂揚 — 逸失への恐怖が各ターン内で初めて攻撃するたび、あなたの墓地にあるカードの中に４種類以上のカード・タイプがある場合、クリーチャー１体を対象とする。それをアンタップする。このフェイズの後に、追加の戦闘フェイズ１つを加える。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/3/d/3dee6e5e-13dd-49f6-9998-8d9d96309819.jpg?1782785030"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/3/d/3dee6e5e-13dd-49f6-9998-8d9d96309819.jpg?1782785030",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/d/9d48aaff-46ab-411b-9456-171d4709f951.jpg?1783909470"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/d/9d48aaff-46ab-411b-9456-171d4709f951.jpg?1783909470",
+  "pairs": [
+   "BR"
+  ]
+ },
+ {
+  "index": 169,
+  "nameEn": "Stingcaster Mage",
+  "aliases": [],
+  "nameJa": "棘唱の魔道士",
+  "colorGroup": "Red",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Human Wizard",
+  "typeJa": null,
+  "textEn": "Haste\nWhen this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback cost. Then exile it.)",
+  "textJa": "速攻\nこのクリーチャーが戦場に出たとき、あなたの墓地にありインスタントやソーサリーであるカード１枚を対象とする。ターン終了時まで、それはフラッシュバックを得る。そのフラッシュバック・コストは、それのマナ・コストに等しい。 （あなたの墓地にあるそのカードをフラッシュバック・コストで唱えてもよい。その後、それを追放する。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/1/a1b626f9-80df-4b99-bd79-a9a6f47e9270.jpg?1790683606"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/1/a1b626f9-80df-4b99-bd79-a9a6f47e9270.jpg?1790683606",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/0/8/086ef095-32ad-4311-a40b-996c5f7b86cf.jpg?1790135863"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/0/8/086ef095-32ad-4311-a40b-996c5f7b86cf.jpg?1790135863",
+  "pairs": []
+ },
+ {
+  "index": 170,
+  "nameEn": "Deep-Cavern Bat",
+  "aliases": [],
+  "nameJa": "大洞窟のコウモリ",
+  "colorGroup": "Black",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Bat",
+  "typeJa": "クリーチャー — コウモリ",
+  "textEn": "Flying, lifelink\nWhen this creature enters, look at target opponent's hand. You may exile a nonland card from it until this creature leaves the battlefield.",
+  "textJa": "飛行、絆魂\n大洞窟のコウモリが戦場に出たとき、対戦相手１人を対象とする。そのプレイヤーの手札を見る。その中から土地でないカード１枚を、大洞窟のコウモリが戦場を離れるまで、追放してもよい。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/9/5/95fbb95b-2044-4266-8890-0c3c5e5f8270.jpg?1782808594"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/9/5/95fbb95b-2044-4266-8890-0c3c5e5f8270.jpg?1782808594",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/6/9/69c68c95-b788-43b1-9f22-1b22c5a00b25.jpg?1783913780"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/6/9/69c68c95-b788-43b1-9f22-1b22c5a00b25.jpg?1783913780",
+  "pairs": [
+   "BR",
+   "WB"
+  ]
+ },
+ {
+  "index": 171,
+  "nameEn": "Cut Down",
+  "aliases": [],
+  "nameJa": "切り崩し",
+  "colorGroup": "Black",
+  "mv": 1,
+  "type": "Instant",
+  "typeEn": "Instant",
+  "typeJa": "インスタント",
+  "textEn": "Destroy target creature with total power and toughness 5 or less.",
+  "textJa": "パワーとタフネスの合計が５以下であるクリーチャー１体を対象とする。それを破壊する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/5/e/5e6cb8c3-eb21-4279-a8e6-074a0b95d51e.jpg?1783910499"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/5/e/5e6cb8c3-eb21-4279-a8e6-074a0b95d51e.jpg?1783910499",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/5/753db072-5d6a-4f37-8f7d-255572ecd3bd.jpg?1783921335"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/5/753db072-5d6a-4f37-8f7d-255572ecd3bd.jpg?1783921335",
+  "pairs": []
+ },
+ {
+  "index": 172,
+  "nameEn": "Fanatic of Rhonas",
+  "aliases": [],
+  "nameJa": "ロナスの狂信者",
+  "colorGroup": "Green",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Snake Druid",
+  "typeJa": "クリーチャー — 蛇・ドルイド",
+  "textEn": "{T}: Add {G}.\nFerocious — {T}: Add {G}{G}{G}{G}. Activate only if you control a creature with power 4 or greater.\nEternalize {2}{G}{G} ({2}{G}{G}, Exile this card from your graveyard: Create a token that's a copy of it, except it's a 4/4 black Zombie Snake Druid with no mana cost. Eternalize only as a sorcery.)",
+  "textJa": "{T}：{G}を加える。\n獰猛 ― {T}：{G}{G}{G}{G}を加える。あなたがパワーが４以上であるクリーチャーをコントロールしていなければ起動できない。\n永遠{2}{G}{G} （{2}{G}{G}, あなたの墓地にあるこのカードを追放する：マナ・コストを持たず黒で４/４でゾンビ・蛇・ドルイドであることを除きこれのコピーであるトークン１体を生成する。永遠はソーサリーとしてのみ行う。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/2/828c63b8-b88c-472f-9e52-750adc53faa3.jpg?1782793382"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/2/828c63b8-b88c-472f-9e52-750adc53faa3.jpg?1782793382",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/1/f/1f9fb33a-3b39-4aff-93b8-aedafe0ea694.jpg?1783911261"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/1/f/1f9fb33a-3b39-4aff-93b8-aedafe0ea694.jpg?1783911261",
+  "pairs": []
+ },
+ {
+  "index": 173,
+  "nameEn": "Bristly Bill, Spine Sower",
+  "aliases": [],
+  "nameJa": "棘を播く者、逆棘のビル",
+  "colorGroup": "Green",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Plant Druid",
+  "typeJa": null,
+  "textEn": "Landfall — Whenever a land you control enters, put a +1/+1 counter on target creature.\n{3}{G}{G}: Double the number of +1/+1 counters on each creature you control.",
+  "textJa": "上陸 ― あなたがコントロールしている土地１つが戦場に出るたび、クリーチャー１体を対象とする。それの上に＋１/＋１カウンター１個を置く。\n{3}{G}{G}：あなたがコントロールしている各クリーチャーの上にある＋１/＋１カウンターの個数をそれぞれ２倍にする。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/0/6/064190bb-0b57-46f0-b79d-72f2e898f9a0.jpg?1794269977"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/0/6/064190bb-0b57-46f0-b79d-72f2e898f9a0.jpg?1794269977",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/5/2/52eef0d6-24b7-40b7-8403-e8e863d0cd55.jpg?1783911810"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/5/2/52eef0d6-24b7-40b7-8403-e8e863d0cd55.jpg?1783911810",
+  "pairs": [
+   "RG",
+   "GW",
+   "GU"
+  ]
+ },
+ {
+  "index": 174,
+  "nameEn": "Springheart Nantuko",
+  "aliases": [],
+  "nameJa": "春心のナントゥーコ",
+  "colorGroup": "Green",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Enchantment Creature — Insect Monk",
+  "typeJa": "クリーチャー・エンチャント — 昆虫・モンク",
+  "textEn": "Bestow {1}{G}\nEnchanted creature gets +1/+1.\nLandfall — Whenever a land you control enters, you may pay {1}{G} if this permanent is attached to a creature you control. If you do, create a token that's a copy of that creature. If you didn't create a token this way, create a 1/1 green Insect creature token.",
+  "textJa": "授与 {1}{G}\nエンチャントしているクリーチャーは＋１/＋１の修整を受ける。\n上陸 ― 土地１つがあなたのコントロール下で戦場に出るたび、春心のナントゥーコがあなたがコントロールしているクリーチャーについているなら、{1}{G}を支払ってもよい。そうしたなら、そのクリーチャーのコピーであるトークン１つを生成する。これによりトークンを生成しなかったなら、緑の１/１の昆虫・クリーチャー・トークン１体を生成する。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/c/7/c7aeaa39-598b-44a2-aab1-7af5d72cab71.jpg?1782793261"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/c/7/c7aeaa39-598b-44a2-aab1-7af5d72cab71.jpg?1782793261",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/5/4/54a3ea87-005e-4985-b2a5-21711d0b71c0.jpg?1783911255"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/5/4/54a3ea87-005e-4985-b2a5-21711d0b71c0.jpg?1783911255",
+  "pairs": [
+   "GW",
+   "GU"
+  ]
+ },
+ {
+  "index": 175,
+  "nameEn": "Bristlebane Battler",
+  "aliases": [],
+  "nameJa": "鋸折りの戦闘員",
+  "colorGroup": "Green",
+  "mv": 2,
+  "type": "Creature",
+  "typeEn": "Creature — Kithkin Soldier",
+  "typeJa": null,
+  "textEn": "Trample, ward {2}\nThis creature enters with five -1/-1 counters on it.\nWhenever another creature you control enters while this creature has a -1/-1 counter on it, remove a -1/-1 counter from this creature.",
+  "textJa": "トランプル、護法{2}\nこのクリーチャーは－１/－１カウンター５個が置かれた状態で戦場に出る。\nこのクリーチャーの上に－１/－１カウンターがある間、あなたがコントロールしていてこれでないクリーチャー１体が戦場に出るたび、このクリーチャーの上から－１/－１カウンター１個を取り除く。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/f/e/fe889104-6a12-4bc5-b2ed-8403aea836ed.jpg?1791676187"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/f/e/fe889104-6a12-4bc5-b2ed-8403aea836ed.jpg?1791676187",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/0/7028368a-5711-416c-b5d9-874ef373335d.jpg?1783904373"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/0/7028368a-5711-416c-b5d9-874ef373335d.jpg?1783904373",
+  "pairs": [
+   "GW"
+  ]
+ },
+ {
+  "index": 176,
+  "nameEn": "Six",
+  "aliases": [],
+  "nameJa": "六番",
+  "colorGroup": "Green",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Legendary Creature — Treefolk",
+  "typeJa": "伝説のクリーチャー — ツリーフォーク",
+  "textEn": "Reach\nWhenever Six attacks, mill three cards. You may put a land card from among them into your hand.\nDuring your turn, nonland permanent cards in your graveyard have retrace. (You may cast permanent cards from your graveyard by discarding a land card in addition to paying their other costs.)",
+  "textJa": "到達\n六番が攻撃するたび、カード３枚を切削する。その中から土地・カード１枚をあなたの手札に加えてもよい。\nあなたのターンの間、あなたの墓地にあり土地でないすべてのパーマネント・カードは回顧を持つ。（あなたの墓地にあるパーマネント・カードを、他のコストの支払いに加えて土地・カード１枚を捨てることで唱えてもよい。）",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/8/7/8794b8ca-6544-4b98-91ba-99202122a19e.jpg?1782793277"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/8/7/8794b8ca-6544-4b98-91ba-99202122a19e.jpg?1782793277",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/d/e/de4ff685-8694-4939-8f92-d91bb7ae5b76.jpg?1783911166"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/d/e/de4ff685-8694-4939-8f92-d91bb7ae5b76.jpg?1783911166",
+  "pairs": []
+ },
+ {
+  "index": 177,
+  "nameEn": "Ursine Monstrosity",
+  "aliases": [],
+  "nameJa": "熊の怪物",
+  "colorGroup": "Green",
+  "mv": 3,
+  "type": "Creature",
+  "typeEn": "Creature — Bear Mutant",
+  "typeJa": "クリーチャー — 熊・ミュータント",
+  "textEn": "Trample\nAt the beginning of combat on your turn, mill a card and choose an opponent at random. This creature attacks that player this combat if able. Until end of turn, this creature gains indestructible and gets +1/+1 for each card type among cards in your graveyard.",
+  "textJa": "トランプル\nあなたのターンの戦闘の開始時に、カード１枚を切削し対戦相手１人を無作為に選ぶ。この戦闘で、熊の怪物は可能ならそのプレイヤーを攻撃する。ターン終了時まで、熊の怪物は破壊不能を得、あなたの墓地にあるカードの中のカード・タイプ１種類につき＋１/＋１の修整を受ける。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/d/6/d62157f8-e23c-4095-bf55-0927a9e27031.jpg?1782787084"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/d/6/d62157f8-e23c-4095-bf55-0927a9e27031.jpg?1782787084",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/7/3/73cc6df4-3564-4ace-bf8a-eac3e62d725a.jpg?1783909653"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/7/3/73cc6df4-3564-4ace-bf8a-eac3e62d725a.jpg?1783909653",
+  "pairs": [
+   "RG"
+  ]
+ },
+ {
+  "index": 178,
+  "nameEn": "Fabled Passage",
+  "aliases": [],
+  "nameJa": "寓話の小道",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": null,
+  "textEn": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. Then if you control four or more lands, untap that land.",
+  "textJa": "{T}, この土地を生け贄に捧げる：あなたのライブラリーから基本土地・カード１枚を探し、タップ状態で戦場に出す。その後、ライブラリーを切り直す。その後、あなたが４つ以上の土地をコントロールしているなら、その土地をアンタップする。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/6/2/623dabfc-8c8f-4259-acf2-ec35fef58a68.jpg?1794273525"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/6/2/623dabfc-8c8f-4259-acf2-ec35fef58a68.jpg?1794273525",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/b/8/b841bfa8-7c17-4df2-8466-780ab9a4a53a.jpg?1783932578"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/b/8/b841bfa8-7c17-4df2-8466-780ab9a4a53a.jpg?1783932578",
+  "pairs": []
+ },
+ {
+  "index": 179,
+  "nameEn": "Prismatic Vista",
+  "aliases": [],
+  "nameJa": "虹色の眺望",
+  "colorGroup": "Lands",
+  "mv": 0,
+  "type": "Land",
+  "typeEn": "Land",
+  "typeJa": null,
+  "textEn": "{T}, Pay 1 life, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield, then shuffle.",
+  "textJa": "{T}, １点のライフを支払う, 虹色の眺望を生け贄に捧げる：あなたのライブラリーから基本土地・カード１枚を探し、戦場に出す。その後、ライブラリーを切り直す。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/a/9/a9544c39-3503-47a3-9596-b9d1ae17e6ef.jpg?1792431951"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/a/9/a9544c39-3503-47a3-9596-b9d1ae17e6ef.jpg?1792431951",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/9/9/991a1790-a3a2-4def-8848-cc698915a242.jpg?1787739636"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/9/9/991a1790-a3a2-4def-8848-cc698915a242.jpg?1787739636",
+  "pairs": []
+ }
+]
