@@ -62,10 +62,22 @@ export function findCard(name: string): Card | undefined {
   return byName.get(fold(name.trim()));
 }
 
+/** `fold`, then without whitespace and punctuation ("Tishana's" → "tishanas"). */
+function bare(text: string): string {
+  return fold(text).replace(/[\s\p{P}\p{S}]/gu, '');
+}
+
 export function matches(card: Card, query: string): boolean {
   const wanted = fold(query.trim());
   if (!wanted) return true;
-  return [card.nameEn, card.nameJa ?? '', ...card.aliases].some((name) => fold(name).includes(wanted));
+  // Every word of the query (punctuation dropped) must appear in the name, so "jace mind sculptor"
+  // finds "Jace, the Mind Sculptor" and "tishanas" finds "Tishana's Tidebinder".
+  const words = fold(query).split(/[\s\p{P}\p{S}]+/u).filter(Boolean);
+  return [card.nameEn, card.nameJa ?? '', ...card.aliases].some((name) => {
+    if (fold(name).includes(wanted)) return true;
+    const key = bare(name);
+    return words.length > 0 && words.every((word) => key.includes(word));
+  });
 }
 
 export function cardName(card: Card, lang: Lang): string {

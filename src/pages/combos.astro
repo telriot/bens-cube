@@ -5,8 +5,8 @@ import ja from '../primer/primer-ja.md?raw';
 import en from '../primer/primer-en.md?raw';
 
 const versions = [
-  { lang: 'ja' as const, ...parseCombos(splitPrimer(ja).combos, 'ja', 'primer-ja.md') },
-  { lang: 'en' as const, ...parseCombos(splitPrimer(en).combos, 'en', 'primer-en.md') },
+  { lang: 'ja' as const, ...parseCombos(splitPrimer(ja, 'primer-ja.md').combos, 'ja', 'primer-ja.md') },
+  { lang: 'en' as const, ...parseCombos(splitPrimer(en, 'primer-en.md').combos, 'en', 'primer-en.md') },
 ];
 ---
 
