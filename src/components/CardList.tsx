@@ -1,3 +1,4 @@
+import ManaCost from './ManaCost';
 import { cardName, COLOR_GROUPS, type Card, type Lang } from '../lib/cards';
 
 /** Name list view: colour group → mana value (6 = 6 or more) → cards by name. */
@@ -21,9 +22,9 @@ export default function CardList({ cards, lang }: { cards: Card[]; lang: Lang })
   return (
     <div className="list-view">
       {groups.map((group) => (
-        <section key={group.key}>
-          <h2>
-            {ja ? group.ja : group.en} <span className="count">({group.count})</span>
+        <section key={group.key} className={`group group-${group.key.toLowerCase()}`}>
+          <h2 className="group-heading">
+            {ja ? group.ja : group.en} <span className="count">{group.count}</span>
           </h2>
           {group.byValue.map(({ value, cards: valueCards }) => (
             <div key={value}>
@@ -32,8 +33,11 @@ export default function CardList({ cards, lang }: { cards: Card[]; lang: Lang })
                 {valueCards.map((card) => (
                   <li key={card.index}>
                     <button type="button" data-card={card.index}>
-                      <span>{cardName(card, lang)}</span>
-                      {ja && card.nameJa && <small>{card.nameEn}</small>}
+                      <span className="names">
+                        <span>{cardName(card, lang)}</span>
+                        {ja && card.nameJa && <small>{card.nameEn}</small>}
+                      </span>
+                      <ManaCost symbols={card.manaCost} />
                     </button>
                   </li>
                 ))}

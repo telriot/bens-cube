@@ -9,6 +9,7 @@ export type Card = {
   nameJa: string | null;
   colorGroup: string;
   mv: number;
+  manaCost: string[];
   type: string;
   typeEn: string;
   typeJa: string | null;
@@ -45,6 +46,20 @@ export const TYPES: { key: string; ja: string; en: string }[] = [
   { key: 'Battle', ja: 'バトル', en: 'Battle' },
   { key: 'Land', ja: '土地', en: 'Land' },
   { key: 'Other', ja: 'その他', en: 'Other' },
+];
+
+/** Colour pairs in primer order, named as in the primer headings. */
+export const PAIRS: { key: string; ja: string; en: string }[] = [
+  { key: 'WU', ja: '白青', en: 'White-blue' },
+  { key: 'UB', ja: '青黒', en: 'Blue-black' },
+  { key: 'BR', ja: '黒赤', en: 'Black-red' },
+  { key: 'RG', ja: '赤緑', en: 'Red-green' },
+  { key: 'GW', ja: '緑白', en: 'Green-white' },
+  { key: 'WB', ja: '白黒', en: 'White-black' },
+  { key: 'UR', ja: '青赤', en: 'Blue-red' },
+  { key: 'BG', ja: '黒緑', en: 'Black-green' },
+  { key: 'RW', ja: '赤白', en: 'Red-white' },
+  { key: 'GU', ja: '緑青', en: 'Green-blue' },
 ];
 
 /** Search form of a string: NFKC (full-width → half-width), lower case, hiragana → katakana. */

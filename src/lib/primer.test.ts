@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { cardName, findCard } from './cards';
-import { esc, parseCombos, renderMarkdown, splitPrimer } from './primer';
+import { esc, parseCombos, renderMarkdown, splitPairs, splitPrimer } from './primer';
 
 const a = findCard('Brainstorm')!;
 const b = findCard('Minsc & Boo, Timeless Heroes')!;
@@ -91,6 +91,26 @@ describe('the real primers', () => {
       const wanted = gold.reduce((n, l) => n + new Set([...l.matchAll(/\[\[([^\]]+)\]\]/g)].map((m) => m[1])).size, 0);
       expect(gold.length).toBeGreaterThan(0);
       expect(html.match(/class="card-thumb"/g)?.length ?? 0).toBe(wanted);
+    }
+  });
+});
+
+describe('splitPairs', () => {
+  it('cuts the colour pairs into sections keyed by their symbols', () => {
+    const md = ['## Colour pairs', '', 'Intro.', '', '### {W}{U} White-blue', '', '- WU plan', '', '### {U}{B} Blue-black', '- UB plan', '', '## Other', 'Tail.'].join('\n');
+    const { intro, pairs, outro } = splitPairs(md);
+    expect(intro).toContain('Intro.');
+    expect(pairs.map((pair) => [pair.key, pair.title])).toEqual([['WU', 'White-blue'], ['UB', 'Blue-black']]);
+    expect(pairs[0].body).toContain('- WU plan');
+    expect(pairs[0].body).not.toContain('UB plan');
+    expect(pairs[1].body).not.toContain('Tail.');
+    expect(outro).toContain('## Other');
+    expect(outro).toContain('Tail.');
+  });
+  it('finds all ten pairs in both primers', () => {
+    for (const file of ['primer-en.md', 'primer-ja.md']) {
+      const md = fs.readFileSync(`src/primer/${file}`, 'utf8');
+      expect(splitPairs(splitPrimer(md, file).main).pairs).toHaveLength(10);
     }
   });
 });

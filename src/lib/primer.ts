@@ -6,6 +6,8 @@ const SYMBOL = /\{([WUBRGCX0-9]+)\}/g;
 const GOLD_LINE = /^\*(?:Gold cards|多色カード)[:：]\s*(.*)\*$/;
 const COMBOS_HEADING = /^## (?:Combos and synergies|コンボとシナジー)\s*$/m;
 
+const PAIR_HEADING = /^### ((?:\{[WUBRG]\})+)\s*(.*)$/;
+
 export type ComboRow = { cards: Card[]; cardsHtml: string; textHtml: string };
 
 export function esc(text: string): string {
@@ -33,7 +35,8 @@ function inline(text: string, lang: Lang, file: string): string {
   return text
     .replace(REF, (_, name: string) => {
       const card = lookup(name, file);
-      return `<button type="button" class="card-ref" data-card="${card.index}">${esc(cardName(card, lang))}</button>`;
+      // A link, not a button, so long names wrap like the text around them.
+      return `<a class="card-ref" href="#" role="button" data-card="${card.index}">${esc(cardName(card, lang))}</a>`;
     })
     .replace(SYMBOL, (_, symbol: string) => `<img class="ms" src="${symbolUrl(symbol)}" alt="{${symbol}}">`);
 }
@@ -51,7 +54,7 @@ export function renderMarkdown(md: string, lang: Lang, file: string): string {
 /** A `[[` left after rendering means a reference that was split over lines or sits in a code span. */
 function noLeftoverRefs(html: string, file: string): string {
   const at = html.indexOf('[[');
-  if (at < 0 && html.includes('&lt;button')) throw new Error(`Card reference inside a code span in ${file}`);
+  if (at < 0 && html.includes('&lt;a class=&quot;card-ref')) throw new Error(`Card reference inside a code span in ${file}`);
   if (at >= 0) throw new Error(`Unresolved [[ reference in ${file}: ...${html.slice(Math.max(0, at - 20), at + 40)}...`);
   return html;
 }
@@ -85,4 +88,30 @@ export function parseCombos(md: string, lang: Lang, file: string): { rows: Combo
     }
   }
   return { rows, notesHtml: renderMarkdown(notes.join(''), lang, file) };
+}
+
+export type PairSection = { key: string; title: string; body: string };
+
+/** The colour-pairs part of the primer: text before the first pair heading, one section per
+ * `### {W}{U} Name` heading (up to the next heading of level 2 or 3), and anything after. */
+export function splitPairs(md: string): { intro: string; pairs: PairSection[]; outro: string } {
+  const intro: string[] = [];
+  const outro: string[] = [];
+  const pairs: PairSection[] = [];
+  let current: PairSection | null = null;
+  for (const line of md.split('\n')) {
+    const heading = line.match(PAIR_HEADING);
+    if (heading) {
+      current = { key: heading[1].replace(/[{}]/g, ''), title: heading[2].trim(), body: '' };
+      pairs.push(current);
+    } else if (/^#{2,3} /.test(line)) {
+      current = null;
+      (pairs.length ? outro : intro).push(line);
+    } else if (current) {
+      current.body += `${line}\n`;
+    } else {
+      (pairs.length ? outro : intro).push(line);
+    }
+  }
+  return { intro: intro.join('\n'), pairs, outro: outro.join('\n') };
 }

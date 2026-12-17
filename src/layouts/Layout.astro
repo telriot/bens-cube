@@ -1,25 +1,40 @@
 ---
 import '../styles/global.css';
 import CardDetail from '../components/CardDetail.tsx';
+import { ICONS } from '../lib/icons';
 
 interface Props {
   titleJa: string;
   titleEn: string;
+  /** Wider main column (card list). */
+  wide?: boolean;
+  /** No page heading (home page has its own). */
+  bare?: boolean;
 }
-const { titleJa, titleEn } = Astro.props;
+const { titleJa, titleEn, wide = false, bare = false } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const path = Astro.url.pathname.replace(/\/?$/, '/');
 const nav = [
-  { href: `${base}/cards/`, ja: 'カードリスト', en: 'Card list' },
-  { href: `${base}/primer/`, ja: '入門', en: 'Primer' },
-  { href: `${base}/combos/`, ja: 'コンボ', en: 'Combos' },
+  { href: `${base}/`, ja: 'ホーム', en: 'Home', icon: ICONS.home },
+  { href: `${base}/cards/`, ja: 'カード', en: 'Cards', icon: ICONS.cards },
+  { href: `${base}/primer/`, ja: '入門', en: 'Primer', icon: ICONS.primer },
+  { href: `${base}/combos/`, ja: 'コンボ', en: 'Combos', icon: ICONS.combos },
 ];
+const description = '長野のキューブ「Nagano Cube」の日本語ガイド。全カードの日本語画像、入門、コンボ。';
 ---
 
 <!doctype html>
 <html lang="ja" data-lang="ja" data-title-ja={`${titleJa} | Nagano Cube`} data-title-en={`${titleEn} | Nagano Cube`}>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16150f" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Nagano Cube" />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <title>{titleJa} | Nagano Cube</title>
     <script is:inline>
       (function () {
@@ -35,18 +50,37 @@ const nav = [
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href={`${base}/`}>Nagano Cube</a>
-      <nav>
-        {nav.map((item) => (
-          <a href={item.href}><span class="l-ja">{item.ja}</span><span class="l-en">{item.en}</span></a>
+      <a class="brand" href={`${base}/`}>
+        <img src={`${base}/favicon.svg`} alt="" width="24" height="24" />
+        Nagano Cube
+      </a>
+      <nav class="top-nav" aria-label="Main">
+        {nav.slice(1).map((item) => (
+          <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>
+            <span class="l-ja">{item.ja}</span><span class="l-en">{item.en}</span>
+          </a>
         ))}
       </nav>
-      <button id="lang-toggle" type="button"><span class="l-ja">English</span><span class="l-en">日本語</span></button>
+      <button id="lang-toggle" type="button" aria-label="Language / 言語">
+        <span class="l-ja">EN</span><span class="l-en">日本語</span>
+      </button>
     </header>
-    <main>
-      <h1><span class="l-ja">{titleJa}</span><span class="l-en">{titleEn}</span></h1>
+    <main class:list={[{ wide }]}>
+      {!bare && <h1><span class="l-ja">{titleJa}</span><span class="l-en">{titleEn}</span></h1>}
       <slot />
     </main>
+    <nav class="tab-bar" aria-label="Main">
+      {nav.map((item) => (
+        <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>
+          <svg viewBox="0 0 24 24" aria-hidden="true" set:html={item.icon} />
+          <span class="l-ja">{item.ja}</span><span class="l-en">{item.en}</span>
+        </a>
+      ))}
+    </nav>
+    <button id="to-top" type="button" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6" /></svg>
+      <span class="l-ja">上へ</span><span class="l-en">Top</span>
+    </button>
     <CardDetail client:load />
     <script is:inline>
       document.getElementById('lang-toggle').addEventListener('click', function () {
@@ -59,6 +93,17 @@ const nav = [
         } catch (e) {}
         document.dispatchEvent(new CustomEvent('langchange'));
       });
+      (function () {
+        var top = document.getElementById('to-top');
+        var update = function () {
+          top.hidden = window.scrollY < 900;
+        };
+        window.addEventListener('scroll', update, { passive: true });
+        update();
+        top.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      })();
     </script>
   </body>
 </html>

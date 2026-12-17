@@ -1,41 +1,69 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { cards } from '../lib/cards';
+import { cardSmall, cards, findCard } from '../lib/cards';
+import { ICONS } from '../lib/icons';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// One card per colour for the fan at the top; any that left the cube are skipped.
+const fan = ['The Wandering Emperor', 'Jace, the Mind Sculptor', 'Bitterblossom', 'Fable of the Mirror-Breaker', 'Titania, Protector of Argoth']
+  .map((name) => findCard(name))
+  .filter((card) => card !== undefined);
 const sections = [
   {
-    href: `${base}/cards/`, ja: 'カードリスト', en: 'Card list',
-    aboutJa: '全カードを日本語の画像で。名前で検索、色・マナ総量・タイプで絞り込み。',
-    aboutEn: 'Every card with Japanese images. Search by name; filter by colour, mana value and type.',
+    href: `${base}/cards/`, ja: 'カードリスト', en: 'Card list', icon: ICONS.cards,
+    aboutJa: '全カードを日本語の画像で。色・マナ総量・タイプで絞り込み。',
+    aboutEn: 'Every card with Japanese images. Filter by colour, mana value and type.',
   },
   {
-    href: `${base}/primer/`, ja: '入門', en: 'Primer',
+    href: `${base}/primer/`, ja: '入門', en: 'Primer', icon: ICONS.primer,
     aboutJa: '2色の組み合わせごとのアーキタイプと主なカード。',
     aboutEn: 'Archetypes and key cards for each colour pair.',
   },
   {
-    href: `${base}/combos/`, ja: 'コンボ', en: 'Combos',
+    href: `${base}/combos/`, ja: 'コンボ', en: 'Combos', icon: ICONS.combos,
     aboutJa: 'このキューブのコンボとシナジー。',
     aboutEn: 'Combos and synergies in this cube.',
   },
 ];
 ---
 
-<Layout titleJa="Nagano Cube" titleEn="Nagano Cube">
-  <p>
-    <span class="l-ja">{cards.length}枚のキューブです。カードは英語版ですが、このページで日本語の名前・テキスト・画像を確認できます。</span>
-    <span class="l-en">A {cards.length}-card cube. The cards are in English; this page shows their Japanese names, text and images.</span>
-  </p>
+<Layout titleJa="Nagano Cube" titleEn="Nagano Cube" bare>
+  <section class="hero">
+    <div class="fan" aria-hidden="true">
+      {fan.map((card) => (
+        <button type="button" tabindex="-1" data-card={card.index}><img src={cardSmall(card, 'ja')} alt="" /></button>
+      ))}
+    </div>
+    <h1>Nagano Cube</h1>
+    <p class="lead">
+      <span class="l-ja">{cards.length}枚のキューブ。カードは英語版ですが、ここで日本語の名前・テキスト・画像を確認できます。</span>
+      <span class="l-en">A {cards.length}-card cube. The cards are in English; this site shows their Japanese names, text and images.</span>
+    </p>
+    <form class="search home-search" action={`${base}/cards/`} method="get" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg>
+      <input
+        type="search"
+        name="q"
+        enterkeyhint="search"
+        autocomplete="off"
+        placeholder="カード名（英語でもOK） / Card name"
+        aria-label="カード名で検索 / Search by card name"
+      />
+    </form>
+  </section>
   <ul class="sections">
     {sections.map((section) => (
       <li>
         <a href={section.href}>
-          <strong><span class="l-ja">{section.ja}</span><span class="l-en">{section.en}</span></strong>
-          <p><span class="l-ja">{section.aboutJa}</span><span class="l-en">{section.aboutEn}</span></p>
+          <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" set:html={section.icon} />
+          <span class="tile-text">
+            <strong><span class="l-ja">{section.ja}</span><span class="l-en">{section.en}</span></strong>
+            <span class="tile-about"><span class="l-ja">{section.aboutJa}</span><span class="l-en">{section.aboutEn}</span></span>
+          </span>
+          <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
         </a>
       </li>
     ))}
   </ul>
-  <p><a href="https://cubecobra.com/cube/list/c16231b7-0d8a-4ba2-9095-d5df69197f77">CubeCobra</a></p>
+  <p class="footer-link"><a href="https://cubecobra.com/cube/list/c16231b7-0d8a-4ba2-9095-d5df69197f77">CubeCobra ↗</a></p>
 </Layout>

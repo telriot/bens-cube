@@ -13,14 +13,16 @@ const versions = [
 <Layout titleJa="コンボとシナジー" titleEn="Combos and synergies">
   {versions.map((version) => (
     <div class={`l-${version.lang}`}>
-      {version.rows.map((row) => (
-        <section class="combo">
-          <div class="thumbs" set:html={row.cards.map((card) => thumbButton(card, version.lang)).join('')} />
-          <p><strong set:html={row.cardsHtml} /></p>
-          <p set:html={row.textHtml} />
-        </section>
-      ))}
-      <div set:html={version.notesHtml} />
+      <ol class="combos">
+        {version.rows.map((row) => (
+          <li class="combo">
+            <div class="thumbs" set:html={row.cards.map((card) => thumbButton(card, version.lang)).join('')} />
+            <p class="combo-cards" set:html={row.cardsHtml} />
+            <p set:html={row.textHtml} />
+          </li>
+        ))}
+      </ol>
+      <div class="notes" set:html={version.notesHtml} />
     </div>
   ))}
 </Layout>

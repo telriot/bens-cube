@@ -1,14 +1,59 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { renderMarkdown, splitPrimer } from '../lib/primer';
+import { PAIRS, symbolUrl } from '../lib/cards';
+import { renderMarkdown, splitPairs, splitPrimer } from '../lib/primer';
 import ja from '../primer/primer-ja.md?raw';
 import en from '../primer/primer-en.md?raw';
 
-const jaHtml = renderMarkdown(splitPrimer(ja, 'primer-ja.md').main, 'ja', 'primer-ja.md');
-const enHtml = renderMarkdown(splitPrimer(en, 'primer-en.md').main, 'en', 'primer-en.md');
+const versions = (
+  [
+    ['ja', ja, 'primer-ja.md'],
+    ['en', en, 'primer-en.md'],
+  ] as const
+).map(([lang, md, file]) => {
+  const { intro, pairs, outro } = splitPairs(splitPrimer(md, file).main);
+  return {
+    lang,
+    intro: renderMarkdown(intro, lang, file),
+    outro: renderMarkdown(outro, lang, file),
+    pairs: new Map(pairs.map((pair) => [pair.key, { title: pair.title, html: renderMarkdown(pair.body, lang, file) }])),
+  };
+});
+// One section per pair holding both languages, so #pair-wu works whichever language is shown.
+const sections = PAIRS.map((pair) => {
+  const texts = versions.map((version) => {
+    const text = version.pairs.get(pair.key);
+    if (!text) throw new Error(`No ${pair.key} section in the ${version.lang} primer`);
+    return { lang: version.lang, ...text };
+  });
+  return { key: pair.key, texts };
+});
+const icons = (key: string) => [...key].map((symbol) => `<img class="ms" src="${symbolUrl(symbol)}" alt="{${symbol}}">`).join('');
 ---
 
 <Layout titleJa="入門" titleEn="Primer">
-  <article class="l-ja" set:html={jaHtml} />
-  <article class="l-en" set:html={enHtml} />
+  <div class="primer">
+    <nav class="pair-nav" aria-label="2色 / Colour pairs">
+      {PAIRS.map((pair) => (
+        <a href={`#pair-${pair.key.toLowerCase()}`}>
+          <span class="pair-icons" set:html={icons(pair.key)} />
+          <span class="l-ja">{pair.ja}</span><span class="l-en">{pair.en}</span>
+        </a>
+      ))}
+    </nav>
+    <div class="primer-body">
+      {versions.map((version) => <div class={`l-${version.lang}`} set:html={version.intro} />)}
+      {sections.map((section) => (
+        <section class="pair-section" id={`pair-${section.key.toLowerCase()}`}>
+          {section.texts.map((text) => (
+            <div class={`l-${text.lang}`}>
+              <h3><span class="pair-icons" set:html={icons(section.key)} />{text.title}</h3>
+              <div set:html={text.html} />
+            </div>
+          ))}
+        </section>
+      ))}
+      {versions.map((version) => <div class={`l-${version.lang}`} set:html={version.outro} />)}
+    </div>
+  </div>
 </Layout>

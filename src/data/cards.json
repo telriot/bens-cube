@@ -6,6 +6,9 @@
   "nameJa": "スレイベンの検査官",
   "colorGroup": "White",
   "mv": 1,
+  "manaCost": [
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Soldier",
   "typeJa": "クリーチャー — 人間・兵士",
@@ -28,6 +31,10 @@
   "nameJa": "アダントの先兵",
   "colorGroup": "White",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Vampire Soldier",
   "typeJa": "クリーチャー — 吸血鬼・兵士",
@@ -53,6 +60,10 @@
   "nameJa": "光輝王の野心家",
   "colorGroup": "White",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Cleric",
   "typeJa": "クリーチャー — 人間・クレリック",
@@ -78,6 +89,10 @@
   "nameJa": "刃の接合者",
   "colorGroup": "White",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Phyrexian Human Artificer",
   "typeJa": "クリーチャー — ファイレクシアン・人間・工匠",
@@ -102,6 +117,10 @@
   "nameJa": "修復の天使",
   "colorGroup": "White",
   "mv": 4,
+  "manaCost": [
+   "3",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Angel",
   "typeJa": "クリーチャー — 天使",
@@ -126,6 +145,9 @@
   "nameJa": "鋼の熾天使",
   "colorGroup": "White",
   "mv": 6,
+  "manaCost": [
+   "6"
+  ],
   "type": "Creature",
   "typeEn": "Artifact Creature — Angel",
   "typeJa": "アーティファクト・クリーチャー — 天使",
@@ -150,6 +172,11 @@
   "nameJa": "放浪皇",
   "colorGroup": "White",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "W",
+   "W"
+  ],
   "type": "Planeswalker",
   "typeEn": "Legendary Planeswalker",
   "typeJa": "伝説のプレインズウォーカー",
@@ -175,6 +202,9 @@
   "nameJa": "儚い存在",
   "colorGroup": "White",
   "mv": 1,
+  "manaCost": [
+   "W"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -199,6 +229,9 @@
   "nameJa": "流刑への道",
   "colorGroup": "White",
   "mv": 1,
+  "manaCost": [
+   "W"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -221,6 +254,9 @@
   "nameJa": "剣を鍬に",
   "colorGroup": "White",
   "mv": 1,
+  "manaCost": [
+   "W"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -243,6 +279,9 @@
   "nameJa": "浸食作用",
   "colorGroup": "White",
   "mv": 1,
+  "manaCost": [
+   "W"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": null,
@@ -265,6 +304,10 @@
   "nameJa": "ヴリンの神童、ジェイス",
   "colorGroup": "Blue",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Wizard",
   "typeJa": "伝説のクリーチャー — 人間・ウィザード // プレインズウォーカー ― - ジェイス",
@@ -289,6 +332,10 @@
   "nameJa": "幻影の像",
   "colorGroup": "Blue",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Illusion",
   "typeJa": "クリーチャー — イリュージョン",
@@ -313,6 +360,10 @@
   "nameJa": "瞬唱の魔道士",
   "colorGroup": "Blue",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Wizard",
   "typeJa": "クリーチャー — 人間・ウィザード",
@@ -338,6 +389,11 @@
   "nameJa": "ヴェンディリオン三人衆",
   "colorGroup": "Blue",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "U",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Faerie Wizard",
   "typeJa": "伝説のクリーチャー — フェアリー・ウィザード",
@@ -364,6 +420,10 @@
   "nameJa": "ファイレクシアの変形者",
   "colorGroup": "Blue",
   "mv": 4,
+  "manaCost": [
+   "3",
+   "UP"
+  ],
   "type": "Creature",
   "typeEn": "Artifact Creature — Phyrexian Shapeshifter",
   "typeJa": "アーティファクト・クリーチャー — ファイレクシアン・多相の戦士",
@@ -388,6 +448,10 @@
   "nameJa": "熟考漂い",
   "colorGroup": "Blue",
   "mv": 5,
+  "manaCost": [
+   "4",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Elemental",
   "typeJa": "クリーチャー — エレメンタル",
@@ -414,6 +478,10 @@
   "nameJa": "ティシャーナの潮縛り",
   "colorGroup": "Blue",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Merfolk Wizard",
   "typeJa": "クリーチャー — マーフォーク・ウィザード",
@@ -438,6 +506,11 @@
   "nameJa": "精神を刻む者、ジェイス",
   "colorGroup": "Blue",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "U",
+   "U"
+  ],
   "type": "Planeswalker",
   "typeEn": "Legendary Planeswalker — Jace",
   "typeJa": "伝説のプレインズウォーカー — ジェイス",
@@ -464,6 +537,10 @@
   "nameJa": "対抗呪文",
   "colorGroup": "Blue",
   "mv": 2,
+  "manaCost": [
+   "U",
+   "U"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -486,6 +563,10 @@
   "nameJa": "マナ漏出",
   "colorGroup": "Blue",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "U"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -508,6 +589,10 @@
   "nameJa": "誤算",
   "colorGroup": "Blue",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "U"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": null,
@@ -528,6 +613,9 @@
   "nameJa": "思案",
   "colorGroup": "Blue",
   "mv": 1,
+  "manaCost": [
+   "U"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -550,6 +638,9 @@
   "nameJa": "定業",
   "colorGroup": "Blue",
   "mv": 1,
+  "manaCost": [
+   "U"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -572,6 +663,9 @@
   "nameJa": "漆黒軍の騎士",
   "colorGroup": "Black",
   "mv": 1,
+  "manaCost": [
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Vampire Knight",
   "typeJa": "クリーチャー — 吸血鬼・騎士",
@@ -597,6 +691,10 @@
   "nameJa": "骨の皇帝",
   "colorGroup": "Black",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Skeleton Noble",
   "typeJa": "クリーチャー — スケルトン・貴族",
@@ -622,6 +720,11 @@
   "nameJa": "貪欲なチュパカブラ",
   "colorGroup": "Black",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "B",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Beast Horror",
   "typeJa": "クリーチャー — ビースト・ホラー",
@@ -646,6 +749,10 @@
   "nameJa": "叫び大口",
   "colorGroup": "Black",
   "mv": 5,
+  "manaCost": [
+   "4",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Elemental",
   "typeJa": "クリーチャー — エレメンタル",
@@ -672,6 +779,11 @@
   "nameJa": "変化の狂信者",
   "colorGroup": "Black",
   "mv": 6,
+  "manaCost": [
+   "4",
+   "B",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Cleric",
   "typeJa": "クリーチャー — 人間・クレリック",
@@ -697,6 +809,9 @@
   "nameJa": "思考囲い",
   "colorGroup": "Black",
   "mv": 1,
+  "manaCost": [
+   "B"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -724,6 +839,9 @@
   "nameJa": "敏捷なこそ泥、ラガバン",
   "colorGroup": "Red",
   "mv": 1,
+  "manaCost": [
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Monkey Pirate",
   "typeJa": "伝説のクリーチャー — 猿・海賊",
@@ -748,6 +866,10 @@
   "nameJa": "ハゾレトの勇者、サムト",
   "colorGroup": "Red",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Warrior Cleric",
   "typeJa": null,
@@ -770,6 +892,11 @@
   "nameJa": "激情",
   "colorGroup": "Red",
   "mv": 5,
+  "manaCost": [
+   "3",
+   "R",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Elemental Incarnation",
   "typeJa": "クリーチャー — エレメンタル・インカーネーション",
@@ -794,6 +921,11 @@
   "nameJa": "ボイラービルジの大主",
   "colorGroup": "Red",
   "mv": 6,
+  "manaCost": [
+   "4",
+   "R",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Enchantment Creature — Avatar Horror",
   "typeJa": "クリーチャー・エンチャント — アバター・ホラー",
@@ -816,6 +948,11 @@
   "nameJa": "反逆の先導者、チャンドラ",
   "colorGroup": "Red",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "R",
+   "R"
+  ],
   "type": "Planeswalker",
   "typeEn": "Legendary Planeswalker — Chandra",
   "typeJa": "伝説のプレインズウォーカー — チャンドラ",
@@ -840,6 +977,9 @@
   "nameJa": "稲妻",
   "colorGroup": "Red",
   "mv": 1,
+  "manaCost": [
+   "R"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -864,6 +1004,9 @@
   "nameJa": "炎の斬りつけ",
   "colorGroup": "Red",
   "mv": 1,
+  "manaCost": [
+   "R"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -886,6 +1029,10 @@
   "nameJa": "漁る軟泥",
   "colorGroup": "Green",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Ooze",
   "typeJa": "クリーチャー — ウーズ",
@@ -910,6 +1057,11 @@
   "nameJa": "永遠の証人",
   "colorGroup": "Green",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "G",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Shaman",
   "typeJa": "クリーチャー — 人間・シャーマン",
@@ -935,6 +1087,11 @@
   "nameJa": "アゴナサウルス・レックス",
   "colorGroup": "Green",
   "mv": 5,
+  "manaCost": [
+   "3",
+   "G",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Dinosaur",
   "typeJa": "クリーチャー — 恐竜",
@@ -960,6 +1117,10 @@
   "nameJa": "不屈の追跡者",
   "colorGroup": "Green",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Scout",
   "typeJa": "クリーチャー — 人間・スカウト",
@@ -985,6 +1146,11 @@
   "nameJa": "クルフィックスの狩猟者",
   "colorGroup": "Green",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "G",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Enchantment Creature — Centaur",
   "typeJa": "クリーチャー・エンチャント — ケンタウルス",
@@ -1009,6 +1175,11 @@
   "nameJa": "アルゴスの庇護者、ティタニア",
   "colorGroup": "Green",
   "mv": 5,
+  "manaCost": [
+   "3",
+   "G",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Elemental",
   "typeJa": "伝説のクリーチャー — エレメンタル",
@@ -1035,6 +1206,11 @@
   "nameJa": "ギャレンブリグの宮廷",
   "colorGroup": "Green",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "G",
+   "G"
+  ],
   "type": "Enchantment",
   "typeEn": "Enchantment",
   "typeJa": "エンチャント",
@@ -1059,6 +1235,12 @@
   "nameJa": "至高の評決",
   "colorGroup": "Multicolored",
   "mv": 4,
+  "manaCost": [
+   "1",
+   "W",
+   "W",
+   "U"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -1083,6 +1265,10 @@
   "nameJa": "超能力蛙",
   "colorGroup": "Multicolored",
   "mv": 2,
+  "manaCost": [
+   "U",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Frog",
   "typeJa": "クリーチャー — カエル",
@@ -1107,6 +1293,10 @@
   "nameJa": "戦慄掘り",
   "colorGroup": "Multicolored",
   "mv": 2,
+  "manaCost": [
+   "B",
+   "R"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -1131,6 +1321,11 @@
   "nameJa": "コラガンの命令",
   "colorGroup": "Multicolored",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "B",
+   "R"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -1155,6 +1350,11 @@
   "nameJa": "時を超えた英雄、ミンスクとブー",
   "colorGroup": "Multicolored",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "R",
+   "G"
+  ],
   "type": "Planeswalker",
   "typeEn": "Legendary Planeswalker — Minsc",
   "typeJa": "伝説のプレインズウォーカー — ミンスク",
@@ -1179,6 +1379,11 @@
   "nameJa": "敬愛されし強き戦士、オコエ",
   "colorGroup": "Multicolored",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "G",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Warrior Hero",
   "typeJa": null,
@@ -1203,6 +1408,10 @@
   "nameJa": "未練ある魂",
   "colorGroup": "Multicolored",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "W"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -1227,6 +1436,11 @@
   "nameJa": "自然の怒りのタイタン、ウーロ",
   "colorGroup": "Multicolored",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "G",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Elder Giant",
   "typeJa": "伝説のクリーチャー — エルダー・巨人",
@@ -1251,6 +1465,9 @@
   "nameJa": "運命の大立者",
   "colorGroup": "Multicolored",
   "mv": 1,
+  "manaCost": [
+   "RW"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Kithkin",
   "typeJa": "クリーチャー — キスキン",
@@ -1275,6 +1492,9 @@
   "nameJa": "密輸人の回転翼機",
   "colorGroup": "Colorless",
   "mv": 2,
+  "manaCost": [
+   "2"
+  ],
   "type": "Artifact",
   "typeEn": "Artifact — Vehicle",
   "typeJa": "アーティファクト — 機体",
@@ -1297,6 +1517,10 @@
   "nameJa": "歩行バリスタ",
   "colorGroup": "Colorless",
   "mv": 0,
+  "manaCost": [
+   "X",
+   "X"
+  ],
   "type": "Creature",
   "typeEn": "Artifact Creature — Construct",
   "typeJa": "アーティファクト・クリーチャー — 構築物",
@@ -1319,6 +1543,7 @@
   "nameJa": "血の墓所",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Swamp Mountain",
   "typeJa": "土地 — 沼・山",
@@ -1341,6 +1566,7 @@
   "nameJa": "繁殖池",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Forest Island",
   "typeJa": "土地 — 森・島",
@@ -1363,6 +1589,7 @@
   "nameJa": "神無き祭殿",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Plains Swamp",
   "typeJa": "土地 — 平地・沼",
@@ -1385,6 +1612,7 @@
   "nameJa": "神聖なる泉",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Plains Island",
   "typeJa": "土地 — 平地・島",
@@ -1407,6 +1635,7 @@
   "nameJa": "草むした墓",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Swamp Forest",
   "typeJa": "土地 — 沼・森",
@@ -1429,6 +1658,7 @@
   "nameJa": "聖なる鋳造所",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Mountain Plains",
   "typeJa": "土地 — 山・平地",
@@ -1451,6 +1681,7 @@
   "nameJa": "蒸気孔",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Island Mountain",
   "typeJa": "土地 — 島・山",
@@ -1473,6 +1704,7 @@
   "nameJa": "踏み鳴らされる地",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Mountain Forest",
   "typeJa": "土地 — 山・森",
@@ -1495,6 +1727,7 @@
   "nameJa": "寺院の庭",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Forest Plains",
   "typeJa": "土地 — 森・平地",
@@ -1517,6 +1750,7 @@
   "nameJa": "湿った墓",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land — Island Swamp",
   "typeJa": "土地 — 島・沼",
@@ -1539,6 +1773,14 @@
   "nameJa": "厚かましい借り手",
   "colorGroup": "Blue",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "U",
+   "U",
+   "//",
+   "1",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Faerie Rogue",
   "typeJa": "クリーチャー — フェアリー・ならず者 // インスタント ― 出来事",
@@ -1564,6 +1806,15 @@
   "nameJa": "残忍な騎士",
   "colorGroup": "Black",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "B",
+   "B",
+   "//",
+   "1",
+   "B",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Zombie Knight",
   "typeJa": "クリーチャー — ゾンビ・騎士 // インスタント ― 出来事",
@@ -1588,6 +1839,13 @@
   "nameJa": "砕骨の巨人",
   "colorGroup": "Red",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "R",
+   "//",
+   "1",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Giant",
   "typeJa": "クリーチャー — 巨人 // インスタント ― 出来事",
@@ -1613,6 +1871,10 @@
   "nameJa": "名もなき都市の歩哨",
   "colorGroup": "Green",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Merfolk Warrior Scout",
   "typeJa": "クリーチャー — マーフォーク・戦士・スカウト",
@@ -1635,6 +1897,11 @@
   "nameJa": "スカイクレイブの亡霊",
   "colorGroup": "White",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "W",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Kor Spirit",
   "typeJa": "クリーチャー — コー・スピリット",
@@ -1659,6 +1926,13 @@
   "nameJa": "向上した精霊信者、ニッサ",
   "colorGroup": "Green",
   "mv": 7,
+  "manaCost": [
+   "3",
+   "G",
+   "G",
+   "GP",
+   "GP"
+  ],
   "type": "Planeswalker",
   "typeEn": "Legendary Planeswalker — Nissa",
   "typeJa": "伝説のプレインズウォーカー — ニッサ",
@@ -1681,6 +1955,9 @@
   "nameJa": "噴出の稲妻",
   "colorGroup": "Red",
   "mv": 1,
+  "manaCost": [
+   "R"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -1705,6 +1982,9 @@
   "nameJa": "血の長の渇き",
   "colorGroup": "Black",
   "mv": 1,
+  "manaCost": [
+   "B"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -1727,6 +2007,11 @@
   "nameJa": "火の怒りのタイタン、フレージ",
   "colorGroup": "Multicolored",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "R",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Elder Giant",
   "typeJa": "伝説のクリーチャー — エルダー・巨人",
@@ -1751,6 +2036,10 @@
   "nameJa": "タルモゴイフ",
   "colorGroup": "Green",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Lhurgoyf",
   "typeJa": "クリーチャー — ルアゴイフ",
@@ -1775,6 +2064,9 @@
   "nameJa": "致命的な一押し",
   "colorGroup": "Black",
   "mv": 1,
+  "manaCost": [
+   "B"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -1797,6 +2089,10 @@
   "nameJa": "闇の腹心",
   "colorGroup": "Black",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Wizard",
   "typeJa": "クリーチャー — 人間・ウィザード",
@@ -1819,6 +2115,10 @@
   "nameJa": "航空船を強襲する者、カーリ・ゼヴ",
   "colorGroup": "Red",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Pirate",
   "typeJa": "伝説のクリーチャー — 人間・海賊",
@@ -1844,6 +2144,11 @@
   "nameJa": "アノールの焔",
   "colorGroup": "Multicolored",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "U",
+   "R"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -1868,6 +2173,11 @@
   "nameJa": "探索する獣",
   "colorGroup": "Green",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "G",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Beast",
   "typeJa": "伝説のクリーチャー — ビースト",
@@ -1892,6 +2202,11 @@
   "nameJa": "絡み合う絆、クロークとダガー",
   "colorGroup": "Multicolored",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "W",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Hero",
   "typeJa": null,
@@ -1916,6 +2231,9 @@
   "nameJa": "稲妻の連鎖",
   "colorGroup": "Red",
   "mv": 1,
+  "manaCost": [
+   "R"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -1940,6 +2258,9 @@
   "nameJa": "次元の先駆者、ケラン",
   "colorGroup": "Red",
   "mv": 1,
+  "manaCost": [
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Faerie Scout",
   "typeJa": "伝説のクリーチャー — 人間・フェアリー・スカウト",
@@ -1964,6 +2285,11 @@
   "nameJa": "氷耕しの探検家",
   "colorGroup": "Green",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "G",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Insect Scout",
   "typeJa": null,
@@ -1988,6 +2314,10 @@
   "nameJa": "獅子の飾緒",
   "colorGroup": "White",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Artifact Creature — Equipment Cat",
   "typeJa": "アーティファクト・クリーチャー — 装備品・猫",
@@ -2012,6 +2342,9 @@
   "nameJa": "コジレックの審問",
   "colorGroup": "Black",
   "mv": 1,
+  "manaCost": [
+   "B"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -2037,6 +2370,10 @@
   "nameJa": "エレンドラ谷の守護者",
   "colorGroup": "Blue",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Faerie Wizard",
   "typeJa": null,
@@ -2061,6 +2398,9 @@
   "nameJa": "進化した潜伏工作員",
   "colorGroup": "Black",
   "mv": 1,
+  "manaCost": [
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human",
   "typeJa": "クリーチャー — 人間",
@@ -2083,6 +2423,9 @@
   "nameJa": "寓話の大立者",
   "colorGroup": "Multicolored",
   "mv": 1,
+  "manaCost": [
+   "GW"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Kithkin",
   "typeJa": null,
@@ -2107,6 +2450,11 @@
   "nameJa": "復活したアーテイ",
   "colorGroup": "Multicolored",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "U",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Phyrexian Human Wizard",
   "typeJa": "伝説のクリーチャー — ファイレクシアン・人間・ウィザード",
@@ -2131,6 +2479,10 @@
   "nameJa": "しつこい負け犬",
   "colorGroup": "Black",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Warrior",
   "typeJa": "クリーチャー — 人間・戦士",
@@ -2155,6 +2507,9 @@
   "nameJa": "ルーンの母",
   "colorGroup": "White",
   "mv": 1,
+  "manaCost": [
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Cleric",
   "typeJa": "クリーチャー — 人間・クレリック",
@@ -2180,6 +2535,11 @@
   "nameJa": "ギデオン・ジュラ",
   "colorGroup": "White",
   "mv": 5,
+  "manaCost": [
+   "3",
+   "W",
+   "W"
+  ],
   "type": "Planeswalker",
   "typeEn": "Legendary Planeswalker — Gideon",
   "typeJa": "伝説のプレインズウォーカー — ギデオン",
@@ -2202,6 +2562,11 @@
   "nameJa": "宮殿の看守",
   "colorGroup": "White",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "W",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Soldier",
   "typeJa": "クリーチャー — 人間・兵士",
@@ -2227,6 +2592,10 @@
   "nameJa": "精鋭呪文縛り",
   "colorGroup": "White",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Cleric",
   "typeJa": "クリーチャー — 人間・クレリック",
@@ -2251,6 +2620,10 @@
   "nameJa": "ナカティルの最下層民、アジャニ",
   "colorGroup": "White",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Cat Warrior",
   "typeJa": "伝説のクリーチャー — 猫・戦士 // 伝説のプレインズウォーカー — アジャニ",
@@ -2277,6 +2650,10 @@
   "nameJa": "不朽不変、ライズ",
   "colorGroup": "White",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Elf Warrior",
   "typeJa": null,
@@ -2301,6 +2678,9 @@
   "nameJa": "魂の導き手",
   "colorGroup": "White",
   "mv": 1,
+  "manaCost": [
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Cleric",
   "typeJa": "クリーチャー — 人間・クレリック",
@@ -2326,6 +2706,10 @@
   "nameJa": "溌剌の牧羊犬、フィリア",
   "colorGroup": "White",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Dog",
   "typeJa": "伝説のクリーチャー — 犬",
@@ -2351,6 +2735,11 @@
   "nameJa": "ミストムーアの大主",
   "colorGroup": "White",
   "mv": 7,
+  "manaCost": [
+   "5",
+   "W",
+   "W"
+  ],
   "type": "Creature",
   "typeEn": "Enchantment Creature — Avatar Horror",
   "typeJa": "クリーチャー・エンチャント — アバター・ホラー",
@@ -2375,6 +2764,10 @@
   "nameJa": "幽霊による庇護",
   "colorGroup": "White",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "W"
+  ],
   "type": "Enchantment",
   "typeEn": "Enchantment — Aura",
   "typeJa": "エンチャント — オーラ",
@@ -2397,6 +2790,10 @@
   "nameJa": "一時の猶予",
   "colorGroup": "White",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "W"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -2419,6 +2816,10 @@
   "nameJa": "天秤",
   "colorGroup": "White",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "W"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -2441,6 +2842,11 @@
   "nameJa": "スランの医師、ヨーグモス",
   "colorGroup": "Black",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "B",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Cleric",
   "typeJa": "伝説のクリーチャー — 人間・クレリック",
@@ -2463,6 +2869,10 @@
   "nameJa": "苦々しい勝利",
   "colorGroup": "Black",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "B"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -2488,6 +2898,10 @@
   "nameJa": "バロウゴイフ",
   "colorGroup": "Black",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Lhurgoyf",
   "typeJa": "クリーチャー — ルアゴイフ",
@@ -2513,6 +2927,10 @@
   "nameJa": "腐食の荒馬",
   "colorGroup": "Black",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Snake Horse Mount",
   "typeJa": "クリーチャー — 蛇・馬・乗騎",
@@ -2539,6 +2957,11 @@
   "nameJa": "不笑のソリン",
   "colorGroup": "Black",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "B",
+   "B"
+  ],
   "type": "Planeswalker",
   "typeEn": "Legendary Planeswalker — Sorin",
   "typeJa": "伝説のプレインズウォーカー — ソリン",
@@ -2561,6 +2984,9 @@
   "nameJa": "見捨てられた鉱夫",
   "colorGroup": "Black",
   "mv": 1,
+  "manaCost": [
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Skeleton Rogue",
   "typeJa": "クリーチャー — スケルトン・ならず者",
@@ -2583,6 +3009,11 @@
   "nameJa": "苦難の収穫者",
   "colorGroup": "Black",
   "mv": 5,
+  "manaCost": [
+   "3",
+   "B",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Spirit",
   "typeJa": "クリーチャー — スピリット",
@@ -2609,6 +3040,10 @@
   "nameJa": "苦花",
   "colorGroup": "Black",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "B"
+  ],
   "type": "Enchantment",
   "typeEn": "Kindred Enchantment — Faerie",
   "typeJa": "部族・エンチャント — フェアリー",
@@ -2633,6 +3068,9 @@
   "nameJa": "再活性",
   "colorGroup": "Black",
   "mv": 1,
+  "manaCost": [
+   "B"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -2659,6 +3097,11 @@
   "nameJa": "四肢切断",
   "colorGroup": "Black",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "BP",
+   "BP"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -2681,6 +3124,10 @@
   "nameJa": "チェーンソー",
   "colorGroup": "Red",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "R"
+  ],
   "type": "Artifact",
   "typeEn": "Artifact — Equipment",
   "typeJa": "アーティファクト — 装備品",
@@ -2703,6 +3150,10 @@
   "nameJa": "鏡割りの寓話",
   "colorGroup": "Red",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "R"
+  ],
   "type": "Enchantment",
   "typeEn": "Enchantment — Saga",
   "typeJa": "エンチャント — 英雄譚 // クリーチャー・エンチャント — ゴブリン・シャーマン",
@@ -2731,6 +3182,9 @@
   "nameJa": "巨怪の怒り",
   "colorGroup": "Red",
   "mv": 1,
+  "manaCost": [
+   "R"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -2755,6 +3209,9 @@
   "nameJa": "炎の稲妻",
   "colorGroup": "Red",
   "mv": 1,
+  "manaCost": [
+   "R"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -2777,6 +3234,10 @@
   "nameJa": null,
   "colorGroup": "Red",
   "mv": 4,
+  "manaCost": [
+   "3",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Warlock",
   "typeJa": null,
@@ -2797,6 +3258,11 @@
   "nameJa": "新星のヘルカイト",
   "colorGroup": "Red",
   "mv": 5,
+  "manaCost": [
+   "3",
+   "R",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Dragon",
   "typeJa": null,
@@ -2821,6 +3287,10 @@
   "nameJa": "太陽の執事長、インティ",
   "colorGroup": "Red",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Knight",
   "typeJa": "伝説のクリーチャー — 人間・騎士",
@@ -2845,6 +3315,9 @@
   "nameJa": "ドラゴンの怒りの媒介者",
   "colorGroup": "Red",
   "mv": 1,
+  "manaCost": [
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Shaman",
   "typeJa": "クリーチャー — 人間・シャーマン",
@@ -2870,6 +3343,10 @@
   "nameJa": "魅惑の悪漢、マルコム",
   "colorGroup": "Blue",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Siren Pirate",
   "typeJa": "伝説のクリーチャー — セイレーン・海賊",
@@ -2892,6 +3369,9 @@
   "nameJa": "呪文貫き",
   "colorGroup": "Blue",
   "mv": 1,
+  "manaCost": [
+   "U"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -2914,6 +3394,9 @@
   "nameJa": "知りたがりの学徒、タミヨウ",
   "colorGroup": "Blue",
   "mv": 1,
+  "manaCost": [
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Moonfolk Wizard",
   "typeJa": "伝説のクリーチャー — ムーンフォーク・ウィザード // 伝説のプレインズウォーカー — タミヨウ",
@@ -2941,6 +3424,10 @@
   "nameJa": "差し戻し",
   "colorGroup": "Blue",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "U"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -2963,6 +3450,9 @@
   "nameJa": "渦まく知識",
   "colorGroup": "Blue",
   "mv": 1,
+  "manaCost": [
+   "U"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -2985,6 +3475,10 @@
   "nameJa": "原初の力",
   "colorGroup": "Green",
   "mv": 1,
+  "manaCost": [
+   "X",
+   "G"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -3010,6 +3504,10 @@
   "nameJa": "最強のベイロス",
   "colorGroup": "Green",
   "mv": 4,
+  "manaCost": [
+   "3",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Beast",
   "typeJa": null,
@@ -3036,6 +3534,10 @@
   "nameJa": "ティファ・ロックハート",
   "colorGroup": "Green",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Human Monk",
   "typeJa": null,
@@ -3060,6 +3562,10 @@
   "nameJa": "むかしむかし",
   "colorGroup": "Green",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "G"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -3082,6 +3588,9 @@
   "nameJa": "極楽鳥",
   "colorGroup": "Green",
   "mv": 1,
+  "manaCost": [
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Bird",
   "typeJa": "クリーチャー — 鳥",
@@ -3106,6 +3615,9 @@
   "nameJa": "森を護る者",
   "colorGroup": "Green",
   "mv": 1,
+  "manaCost": [
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Wizard",
   "typeJa": "クリーチャー — 人間・ウィザード",
@@ -3131,6 +3643,9 @@
   "nameJa": "貴族の教主",
   "colorGroup": "Green",
   "mv": 1,
+  "manaCost": [
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Druid",
   "typeJa": "クリーチャー — 人間・ドルイド",
@@ -3156,6 +3671,7 @@
   "nameJa": "金属海の沿岸",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3178,6 +3694,7 @@
   "nameJa": "闇滑りの岸",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3200,6 +3717,7 @@
   "nameJa": "黒割れの崖",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3222,6 +3740,7 @@
   "nameJa": "銅線の地溝",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3244,6 +3763,7 @@
   "nameJa": "剃刀境の茂み",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3266,6 +3786,7 @@
   "nameJa": "秘密の中庭",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3288,6 +3809,7 @@
   "nameJa": "尖塔断の運河",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3310,6 +3832,7 @@
   "nameJa": "花盛りの湿地",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3332,6 +3855,7 @@
   "nameJa": "感動的な眺望所",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3354,6 +3878,7 @@
   "nameJa": "植物の聖域",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3376,6 +3901,7 @@
   "nameJa": "溢れかえる岸辺",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3398,6 +3924,7 @@
   "nameJa": "汚染された三角州",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3420,6 +3947,7 @@
   "nameJa": "血染めのぬかるみ",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3442,6 +3970,7 @@
   "nameJa": "樹木茂る山麓",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3464,6 +3993,7 @@
   "nameJa": "吹きさらしの荒野",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3486,6 +4016,7 @@
   "nameJa": "湿地の干潟",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3508,6 +4039,7 @@
   "nameJa": "沸騰する小湖",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3530,6 +4062,7 @@
   "nameJa": "新緑の地下墓地",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3552,6 +4085,7 @@
   "nameJa": "乾燥台地",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3574,6 +4108,7 @@
   "nameJa": "霧深い雨林",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -3596,6 +4131,9 @@
   "nameJa": "死儀礼のシャーマン",
   "colorGroup": "Multicolored",
   "mv": 1,
+  "manaCost": [
+   "BG"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Elf Shaman",
   "typeJa": "クリーチャー — エルフ・シャーマン",
@@ -3620,6 +4158,10 @@
   "nameJa": "暗殺者の戦利品",
   "colorGroup": "Multicolored",
   "mv": 2,
+  "manaCost": [
+   "B",
+   "G"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -3644,6 +4186,11 @@
   "nameJa": "自我破摧",
   "colorGroup": "Multicolored",
   "mv": 5,
+  "manaCost": [
+   "3",
+   "W",
+   "U"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -3668,6 +4215,10 @@
   "nameJa": "表現の反復",
   "colorGroup": "Multicolored",
   "mv": 2,
+  "manaCost": [
+   "U",
+   "R"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -3692,6 +4243,10 @@
   "nameJa": "レンと六番",
   "colorGroup": "Multicolored",
   "mv": 2,
+  "manaCost": [
+   "R",
+   "G"
+  ],
   "type": "Planeswalker",
   "typeEn": "Legendary Planeswalker — Wrenn",
   "typeJa": "伝説のプレインズウォーカー — レン",
@@ -3716,6 +4271,11 @@
   "nameJa": "有翼の叡智、ナドゥ",
   "colorGroup": "Multicolored",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "G",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Bird Wizard",
   "typeJa": "伝説のクリーチャー — 鳥・ウィザード",
@@ -3740,6 +4300,9 @@
   "nameJa": "頭蓋骨絞め",
   "colorGroup": "Colorless",
   "mv": 1,
+  "manaCost": [
+   "1"
+  ],
   "type": "Artifact",
   "typeEn": "Artifact — Equipment",
   "typeJa": "アーティファクト — 装備品",
@@ -3764,6 +4327,14 @@
   "nameJa": "有角の湖鯨",
   "colorGroup": "Blue",
   "mv": 6,
+  "manaCost": [
+   "4",
+   "U",
+   "U",
+   "//",
+   "1",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Whale",
   "typeJa": "クリーチャー — 鯨 // インスタント ― 出来事",
@@ -3786,6 +4357,11 @@
   "nameJa": "誤謬結論のスフィンクス",
   "colorGroup": "Blue",
   "mv": 4,
+  "manaCost": [
+   "2",
+   "U",
+   "U"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Sphinx Illusion",
   "typeJa": null,
@@ -3810,6 +4386,10 @@
   "nameJa": "密教の天啓",
   "colorGroup": "Blue",
   "mv": 1,
+  "manaCost": [
+   "X",
+   "U"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -3832,6 +4412,10 @@
   "nameJa": "食糧補充",
   "colorGroup": "Blue",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "U"
+  ],
   "type": "Sorcery",
   "typeEn": "Sorcery",
   "typeJa": "ソーサリー",
@@ -3854,6 +4438,9 @@
   "nameJa": "厳しい説教",
   "colorGroup": "Blue",
   "mv": 1,
+  "manaCost": [
+   "U"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -3876,6 +4463,10 @@
   "nameJa": "パイロゴイフ",
   "colorGroup": "Red",
   "mv": 4,
+  "manaCost": [
+   "3",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Lhurgoyf",
   "typeJa": "クリーチャー — ルアゴイフ",
@@ -3898,6 +4489,11 @@
   "nameJa": "歴戦の紅蓮術士",
   "colorGroup": "Red",
   "mv": 3,
+  "manaCost": [
+   "1",
+   "R",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Shaman",
   "typeJa": "クリーチャー — 人間・シャーマン",
@@ -3923,6 +4519,10 @@
   "nameJa": "再鍛の刃、ラエリア",
   "colorGroup": "Red",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Spirit Warrior",
   "typeJa": "伝説のクリーチャー — スピリット・戦士",
@@ -3945,6 +4545,10 @@
   "nameJa": "逸失への恐怖",
   "colorGroup": "Red",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Enchantment Creature — Nightmare",
   "typeJa": "クリーチャー・エンチャント — ナイトメア",
@@ -3969,6 +4573,10 @@
   "nameJa": "棘唱の魔道士",
   "colorGroup": "Red",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "R"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Human Wizard",
   "typeJa": null,
@@ -3991,6 +4599,10 @@
   "nameJa": "大洞窟のコウモリ",
   "colorGroup": "Black",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "B"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Bat",
   "typeJa": "クリーチャー — コウモリ",
@@ -4016,6 +4628,9 @@
   "nameJa": "切り崩し",
   "colorGroup": "Black",
   "mv": 1,
+  "manaCost": [
+   "B"
+  ],
   "type": "Instant",
   "typeEn": "Instant",
   "typeJa": "インスタント",
@@ -4038,6 +4653,10 @@
   "nameJa": "ロナスの狂信者",
   "colorGroup": "Green",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Snake Druid",
   "typeJa": "クリーチャー — 蛇・ドルイド",
@@ -4060,6 +4679,10 @@
   "nameJa": "棘を播く者、逆棘のビル",
   "colorGroup": "Green",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Plant Druid",
   "typeJa": "伝説のクリーチャー — 植物・ドルイド",
@@ -4086,6 +4709,10 @@
   "nameJa": "春心のナントゥーコ",
   "colorGroup": "Green",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Enchantment Creature — Insect Monk",
   "typeJa": "クリーチャー・エンチャント — 昆虫・モンク",
@@ -4111,6 +4738,10 @@
   "nameJa": "鋸折りの戦闘員",
   "colorGroup": "Green",
   "mv": 2,
+  "manaCost": [
+   "1",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Kithkin Soldier",
   "typeJa": null,
@@ -4135,6 +4766,10 @@
   "nameJa": "六番",
   "colorGroup": "Green",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Legendary Creature — Treefolk",
   "typeJa": "伝説のクリーチャー — ツリーフォーク",
@@ -4157,6 +4792,10 @@
   "nameJa": "熊の怪物",
   "colorGroup": "Green",
   "mv": 3,
+  "manaCost": [
+   "2",
+   "G"
+  ],
   "type": "Creature",
   "typeEn": "Creature — Bear Mutant",
   "typeJa": "クリーチャー — 熊・ミュータント",
@@ -4181,6 +4820,7 @@
   "nameJa": "寓話の小道",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
@@ -4203,6 +4843,7 @@
   "nameJa": "虹色の眺望",
   "colorGroup": "Lands",
   "mv": 0,
+  "manaCost": [],
   "type": "Land",
   "typeEn": "Land",
   "typeJa": "土地",
