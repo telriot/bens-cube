@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import CardList from './CardList';
 import { cardName, cardSmall, cards, COLOR_GROUPS, matches, TYPES } from '../lib/cards';
 import { useLang } from '../lib/lang';
 
@@ -11,6 +12,16 @@ function toggled<T>(set: Set<T>, value: T): Set<T> {
   return next;
 }
 
+type View = 'images' | 'list';
+
+function savedView(): View {
+  try {
+    return localStorage.getItem('cardView') === 'list' ? 'list' : 'images';
+  } catch {
+    return 'images';
+  }
+}
+
 export default function Spoiler() {
   const lang = useLang();
   const ja = lang === 'ja';
@@ -18,6 +29,16 @@ export default function Spoiler() {
   const [colors, setColors] = useState(new Set<string>());
   const [manaValues, setManaValues] = useState(new Set<number>());
   const [types, setTypes] = useState(new Set<string>());
+  const [view, setView] = useState<View>('images');
+  useEffect(() => setView(savedView()), []);
+  const chooseView = (next: View) => {
+    setView(next);
+    try {
+      localStorage.setItem('cardView', next);
+    } catch {
+      // storage unavailable: the choice just isn't remembered
+    }
+  };
 
   const searchLabel = ja ? 'カード名で検索（英語・日本語）' : 'Search by name (English or Japanese)';
   const visible = cards.filter(
@@ -66,9 +87,18 @@ export default function Spoiler() {
             </button>
           ))}
         </div>
+        <div className="chips" role="group" aria-label={ja ? '表示' : 'View'}>
+          <button type="button" className="chip" aria-pressed={view === 'images'} onClick={() => chooseView('images')}>
+            {ja ? '画像' : 'Images'}
+          </button>
+          <button type="button" className="chip" aria-pressed={view === 'list'} onClick={() => chooseView('list')}>
+            {ja ? 'リスト' : 'List'}
+          </button>
+        </div>
         <p className="count">{ja ? `${visible.length}枚` : `${visible.length} cards`}</p>
       </div>
-      {groups.map((group) => (
+      {view === 'list' && <CardList cards={visible} lang={lang} />}
+      {view === 'images' && groups.map((group) => (
         <section key={group.key}>
           <h2>{ja ? group.ja : group.en}</h2>
           <div className="grid">
