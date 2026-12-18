@@ -22,12 +22,12 @@ describe('dates', () => {
 });
 
 describe('predict', () => {
-  const ken: Meetup = { id: 'r1', date: '2027-03-06', from: 15, status: 'pending', names: ['Ken', 'Mio'], ids: ['r1', 'j1'] };
-  const yuki: Meetup = { id: 'r2', date: '2027-03-07', from: 14, status: 'ok', names: ['Yuki'], ids: ['r2'] };
+  const ken: Meetup = { id: 'r1', date: '2027-03-06', from: 15, place: '', status: 'pending', names: ['Ken', 'Mio'], ids: ['r1', 'j1'] };
+  const yuki: Meetup = { id: 'r2', date: '2027-03-07', from: 14, place: 'Yuki’s', status: 'ok', names: ['Yuki'], ids: ['r2'] };
   const list = [ken, yuki];
 
   it('adds a request in date order, marked as sending', () => {
-    const next = predict(list, { action: 'request', date: '2027-03-06', from: 14, name: 'Aya' });
+    const next = predict(list, { action: 'request', date: '2027-03-06', from: 14, name: 'Aya', place: '' });
     expect(next.map((meetup) => meetup.names[0])).toEqual(['Aya', 'Ken', 'Yuki']);
     expect(next[0]).toMatchObject({ id: SENDING, status: 'pending', sending: true });
   });

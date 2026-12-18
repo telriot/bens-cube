@@ -50,13 +50,13 @@ describe('handle and listMeetups', () => {
   it('lists a request with its joiners', () => {
     const rows: Row[] = [];
     const [request, join] = run(rows,
-      { action: 'request', date: '2027-03-06', from: 18, name: '  Ken  ' },
+      { action: 'request', date: '2027-03-06', from: 18, name: '  Ken  ', place: ' Ken’s   flat ' },
       { action: 'join', id: 'id1', name: 'Mio' });
     expect(request.result).toEqual({ ok: true, id: 'id1', key: 'key1' });
     expect(join.result).toEqual({ ok: true, id: 'id2', key: 'key2' });
     expect(rows[0]).toMatchObject({ name: 'Ken', status: 'pending', keyHash: '#key1' });
     expect(listMeetups(rows, TODAY, NOW)).toEqual([
-      { id: 'id1', date: '2027-03-06', from: 18, status: 'pending', names: ['Ken', 'Mio'], ids: ['id1', 'id2'] },
+      { id: 'id1', date: '2027-03-06', from: 18, place: 'Ken’s flat', status: 'pending', names: ['Ken', 'Mio'], ids: ['id1', 'id2'] },
     ]);
   });
 
@@ -102,6 +102,14 @@ describe('handle and listMeetups', () => {
     expect(run(rows, { action: 'join', id: 'id2', name: 'Mio' })[0].result.error).toBe('gone');
     run(rows, { action: 'remove', id: 'id1', admin: 'boss' });
     expect(listMeetups(rows, TODAY, NOW)).toHaveLength(1);
+  });
+
+  it('leaves the place empty for the usual one, also on rows from before the column', () => {
+    const rows: Row[] = [];
+    run(rows, { action: 'request', date: '2027-03-06', from: 14, name: 'Ken' });
+    expect(rows[0].place).toBe('');
+    delete rows[0].place;
+    expect(listMeetups(rows, TODAY, NOW)[0].place).toBe('');
   });
 
   it('hides requests whose day has passed', () => {

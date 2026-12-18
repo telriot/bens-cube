@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLang } from '../lib/lang';
 import {
-  alertBen, dateLabel, fetchMeetups, FIRST_HOUR, isConfigured, LAST_HOUR, post, predict, timeLabel, todayInJapan, weekendDays,
+  alertBen, cachedMeetups, cacheMeetups, dateLabel, fetchMeetups, FIRST_HOUR, isConfigured, LAST_HOUR, PLACE_MAX, post, predict,
+  timeLabel, todayInJapan, USUAL_PLACE, weekendDays,
   type Action, type Meetup, type Note, type Reply, type Status,
 } from '../lib/meetups';
 
@@ -10,8 +11,6 @@ const NAME_KEY = 'meetupName';
 const MINE_KEY = 'meetupMine';
 /** Ben's owner key, set by his owner link (#admin=…). */
 const ADMIN_KEY = 'meetupAdmin';
-/** The last list seen, shown at once on the next visit while the fresh one loads. */
-const LIST_KEY = 'meetupList';
 /** A list fetched while a send was still on its way may lack it: forget entries only once older. */
 const KEEP_NEW_FOR = 2 * 60 * 1000;
 const STARTS = Array.from({ length: LAST_HOUR - FIRST_HOUR + 1 }, (_, i) => FIRST_HOUR + i);
@@ -40,6 +39,7 @@ const ERRORS: Record<string, Text> = {
   full: { ja: 'いまは募集が多すぎます。しばらくしてからお試しください。', en: 'Too many open requests right now. Try again later.' },
   admin: { ja: 'オーナーリンクが無効です。', en: "The owner link isn't valid." },
   key: { ja: 'この端末からは取り消せません。', en: "This phone can't cancel that." },
+  busy: { ja: '混み合っています。少し待ってからもう一度お試しください。', en: 'Busy right now. Wait a moment and try again.' },
 };
 const OFFLINE: Text = { ja: '送信できませんでした。電波を確認して、もう一度お試しください。', en: "Couldn't send. Check your connection and try again." };
 
@@ -74,6 +74,7 @@ export default function Meetups() {
   const [name, setName] = useState('');
   const [date, setDate] = useState(days[0]);
   const [from, setFrom] = useState(FIRST_HOUR);
+  const [place, setPlace] = useState('');
   const [joining, setJoining] = useState<string | null>(null);
   /** "action:id" of a cancel or remove waiting for its second tap. */
   const [confirming, setConfirming] = useState<string | null>(null);
@@ -87,7 +88,7 @@ export default function Meetups() {
   const show = (meetups: Meetup[]) => {
     setList(meetups);
     setFailed(false);
-    save(LIST_KEY, meetups);
+    cacheMeetups(meetups);
     const live = new Set(meetups.flatMap((meetup) => meetup.ids));
     setMine((current) => {
       const kept = Object.fromEntries(
@@ -184,8 +185,8 @@ export default function Meetups() {
     }
     setAdmin(key);
     if (!isConfigured()) return;
-    const cached = load<Meetup[] | null>(LIST_KEY, null);
-    if (cached) setList(cached.filter((meetup) => meetup.date >= todayInJapan() && !meetup.sending));
+    const cached = cachedMeetups(todayInJapan());
+    if (cached) setList(cached.meetups);
     refresh();
     const onVisible = () => document.visibilityState === 'visible' && refresh();
     document.addEventListener('visibilitychange', onVisible);
@@ -214,11 +215,15 @@ export default function Meetups() {
     event.preventDefault();
     const nickname = name.trim();
     if (!nickname) return;
+    const where = place.trim();
     send(
-      { action: 'request', date, from, name: nickname },
+      { action: 'request', date, from, name: nickname, place: where },
       { ja: '募集しました。Benが確認すると「確定」になります。', en: 'Request sent. It shows as Confirmed once Ben approves it.' },
-      { what: 'request', date, from, name: nickname },
-      (reply) => remember(reply, nickname),
+      { what: 'request', date, from, name: nickname, with: where },
+      (reply) => {
+        remember(reply, nickname);
+        setPlace('');
+      },
     );
   };
 
@@ -265,7 +270,12 @@ export default function Meetups() {
       )}
 
       <h2>{ja ? '募集中' : 'Requests'}</h2>
-      {!list && !failed && <p className="count">{ja ? '読み込み中…' : 'Loading…'}</p>}
+      {!list && !failed && (
+        <ul className="meetup-list" aria-label={ja ? '読み込み中' : 'Loading'}>
+          <li className="meetup skeleton" />
+          <li className="meetup skeleton" />
+        </ul>
+      )}
       {failed && (
         <p className="count">
           {ja ? '読み込めませんでした。' : "Couldn't load the list."}{' '}
@@ -288,9 +298,18 @@ export default function Meetups() {
                 <span className="meetup-time">{timeLabel(meetup.from, lang)}</span>
                 <span className={status.className}>{ja ? status.ja : status.en}</span>
               </div>
+              <p className="meetup-place">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.4-6-10.5a6 6 0 0 1 12 0C18 15.6 12 21 12 21z" /><circle cx="12" cy="10.5" r="2.2" /></svg>
+                {meetup.place || USUAL_PLACE}
+              </p>
               <p className="meetup-names">
                 <span className="count">{ja ? `${meetup.names.length}人` : `${meetup.names.length} in`}</span>
-                {meetup.names.join(' · ')}
+                {meetup.names.map((person, i) => (
+                  <span key={meetup.ids[i]} className="person">
+                    {person}
+                    {mine[meetup.ids[i]] && <span className="you">{ja ? 'あなた' : 'You'}</span>}
+                  </span>
+                ))}
               </p>
               {meetup.sending ? (
                 <p className="sending-label">{ja ? '送信中…' : 'Sending…'}</p>
@@ -360,6 +379,15 @@ export default function Meetups() {
             </button>
           ))}
         </div>
+        <label className="chips-label" htmlFor="request-place">{ja ? '場所（空欄ならいつもの場所）' : 'Place (leave empty for the usual one)'}</label>
+        <input
+          id="request-place"
+          className="text-input"
+          value={place}
+          onChange={(event) => setPlace(event.target.value)}
+          maxLength={PLACE_MAX}
+          placeholder={USUAL_PLACE}
+        />
         <label className="chips-label" htmlFor="request-name">{ja ? 'ニックネーム（サイトに表示されます）' : 'Nickname (shown on this page)'}</label>
         <div className="inline-form">
           {nameInput('request-name')}

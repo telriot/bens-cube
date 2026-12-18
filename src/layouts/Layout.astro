@@ -109,5 +109,10 @@ const description = "「Ben's Cube」の日本語ガイド。全カードの日�
         });
       })();
     </script>
+    <script>
+      // Fetch the meetups list in the background, so the meetups page opens with it (Google takes ~2 s).
+      import { prefetchMeetups } from '../lib/meetups';
+      setTimeout(prefetchMeetups, 1500);
+    </script>
   </body>
 </html>

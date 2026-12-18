@@ -223,7 +223,7 @@ h3 { line-height: 1.4; }
 @keyframes fade { from { opacity: 0; } }
 @keyframes rise { from { transform: translateY(24px); opacity: 0.6; } }
 @media (prefers-reduced-motion: reduce) {
-  .overlay, .sheet, .toast, .sending-label { animation: none; }
+  .overlay, .sheet, .toast, .sending-label, .meetup.skeleton { animation: none; }
   html { scroll-behavior: auto; }
 }
 
@@ -307,6 +307,12 @@ h3 { line-height: 1.4; }
 }
 .meetup.declined { opacity: 0.6; }
 .meetup.sending { border-style: dashed; }
+.meetup.skeleton { height: 112px; background: linear-gradient(90deg, var(--card) 30%, var(--chip) 50%, var(--card) 70%) 0 0 / 300% 100%; animation: shimmer 1.4s linear infinite; }
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
+.meetup-place { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 0.9rem; color: var(--muted); }
+.meetup-place svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; }
+.person + .person::before { content: '·'; margin-right: 10px; color: var(--muted); }
+.you { margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 0.75rem; font-weight: 700; vertical-align: 1px; }
 .sending-label { margin: 0; font-size: 0.9rem; color: var(--muted); animation: pulse 1.2s ease-in-out infinite alternate; }
 @keyframes pulse { to { opacity: 0.4; } }
 /* Result of an action, kept in view at the bottom whatever the scroll. */

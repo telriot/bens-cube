@@ -12,6 +12,9 @@ export const FIRST_HOUR = 14;
 export const LAST_HOUR = 18;
 /** How far ahead requests can go. */
 export const WEEKS = 6;
+/** Where meetups are unless a request names another place (`place` empty). */
+export const USUAL_PLACE = 'Big Red Miyazaki';
+export const PLACE_MAX = 40;
 
 export type Status = 'pending' | 'ok' | 'declined';
 
@@ -19,6 +22,8 @@ export interface Meetup {
   id: string;
   date: string;
   from: number;
+  /** '' for the usual place. */
+  place: string;
   status: Status;
   names: string[];
   /** The request's id, then each join's. */
@@ -28,7 +33,7 @@ export interface Meetup {
 }
 
 export type Action =
-  | { action: 'request'; date: string; from: number; name: string }
+  | { action: 'request'; date: string; from: number; name: string; place: string }
   | { action: 'join'; id: string; name: string }
   | { action: 'cancel'; id: string; key: string }
   | { action: 'approve' | 'decline' | 'remove'; id: string; admin: string };
@@ -55,7 +60,7 @@ export async function post(body: Action): Promise<Reply> {
   return (await response.json()) as Reply;
 }
 
-/** What Ben's alert says: who did what, for which meetup, and whose request it is (`with`). */
+/** What Ben's alert says: who did what, for which meetup, and whose request it is (`with`; for a request, the place asked for). */
 export interface Note {
   what: 'request' | 'join' | 'cancel' | 'leave';
   date: string;
@@ -94,7 +99,7 @@ export function predict(list: Meetup[], action: Action): Meetup[] {
   switch (action.action) {
     case 'request': {
       const added: Meetup = {
-        id: SENDING, date: action.date, from: action.from, status: 'pending', names: [action.name], ids: [SENDING], sending: true,
+        id: SENDING, date: action.date, from: action.from, place: action.place, status: 'pending', names: [action.name], ids: [SENDING], sending: true,
       };
       return [...list, added].sort((a, b) => a.date.localeCompare(b.date) || a.from - b.from);
     }
@@ -117,6 +122,41 @@ export function predict(list: Meetup[], action: Action): Meetup[] {
       return touch(action.id, (meetup) => ({ ...meetup, status: 'declined' }));
     case 'remove':
       return touch(action.id, () => null);
+  }
+}
+
+const CACHE_KEY = 'meetupList';
+/** Another page fetches the list at most this often for the meetups page. */
+const PREFETCH_EVERY = 60 * 1000;
+
+/** The last list seen on this phone, from today on, so the meetups page can show it at once. */
+export function cachedMeetups(today: string): { at: number; meetups: Meetup[] } | null {
+  try {
+    const cached = JSON.parse(localStorage.getItem(CACHE_KEY) ?? 'null');
+    if (!cached?.meetups) return null;
+    return { at: cached.at, meetups: (cached.meetups as Meetup[]).filter((meetup) => meetup.date >= today && !meetup.sending) };
+  } catch {
+    return null;
+  }
+}
+
+export function cacheMeetups(meetups: Meetup[]) {
+  try {
+    localStorage.setItem(CACHE_KEY, JSON.stringify({ at: Date.now(), meetups }));
+  } catch {
+    // storage unavailable: the page just loads it
+  }
+}
+
+/** Run on the other pages: Google takes ~2 s to send the list, so fetch it before the player opens the meetups page. */
+export async function prefetchMeetups() {
+  if (!isConfigured() || location.pathname.includes('/meetups/')) return;
+  const cached = cachedMeetups(todayInJapan());
+  if (cached && Date.now() - cached.at < PREFETCH_EVERY) return;
+  try {
+    cacheMeetups(await fetchMeetups());
+  } catch {
+    // offline: the meetups page tries again
   }
 }
 
