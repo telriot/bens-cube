@@ -4,8 +4,8 @@ import type { Lang } from './cards';
 /**
  * Cube meetups: players ask for a weekend afternoon or join someone else's request.
  * Requests go to a Google Form (one row each in its Sheet); the page reads the Sheet back as
- * published CSV. Form questions, all short answer: id, date, from, to, name, joins (the id of the
- * request joined; empty for a new request). The owner confirms a request by typing OK in a
+ * published CSV. Form questions, all short answer: id, date, from (start hour), name, joins (the id
+ * of the request joined; empty for a new request); the form's old "to" question is left unused. The owner confirms a request by typing OK in a
  * "status" column added after them in the Sheet.
  */
 export const CONFIG = config;
@@ -18,7 +18,6 @@ export interface Entry {
   id: string;
   date: string;
   from: number;
-  to: number;
   name: string;
   joins: string;
 }
@@ -27,7 +26,6 @@ export interface Meetup {
   id: string;
   date: string;
   from: number;
-  to: number;
   names: string[];
   confirmed: boolean;
 }
@@ -56,8 +54,9 @@ export function weekendDays(today: string): string[] {
   return days;
 }
 
-export function validTimes(from: number, to: number): boolean {
-  return Number.isInteger(from) && Number.isInteger(to) && FIRST_HOUR <= from && from < to && to <= LAST_HOUR;
+/** Start hours run from FIRST_HOUR to LAST_HOUR, both included. */
+export function validStart(from: number): boolean {
+  return Number.isInteger(from) && FIRST_HOUR <= from && from <= LAST_HOUR;
 }
 
 /** RFC 4180 CSV, as Google Sheets publishes it. */
@@ -103,7 +102,7 @@ export function parseCsv(text: string): string[][] {
 export function readSheet(csv: string): { entries: Entry[]; confirmed: Set<string> } {
   const [header = [], ...rows] = parseCsv(csv);
   const column = (name: string) => header.findIndex((title) => title.trim().toLowerCase() === name);
-  const at = Object.fromEntries(['id', 'date', 'from', 'to', 'name', 'joins', 'status'].map((name) => [name, column(name)]));
+  const at = Object.fromEntries(['id', 'date', 'from', 'name', 'joins', 'status'].map((name) => [name, column(name)]));
   const cell = (row: string[], name: string) => (at[name] < 0 ? '' : (row[at[name]] ?? '').trim());
   const entries: Entry[] = [];
   const confirmed = new Set<string>();
@@ -112,7 +111,6 @@ export function readSheet(csv: string): { entries: Entry[]; confirmed: Set<strin
       id: cell(row, 'id'),
       date: cell(row, 'date'),
       from: Number(cell(row, 'from')),
-      to: Number(cell(row, 'to')),
       name: cell(row, 'name'),
       joins: cell(row, 'joins'),
     };
@@ -129,15 +127,15 @@ export function meetups(entries: Entry[], confirmed: Set<string>, today: string)
   for (const entry of entries) {
     if (entry.joins || byId.has(entry.id)) continue;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(entry.date) || entry.date < today || !isWeekend(entry.date)) continue;
-    if (!validTimes(entry.from, entry.to)) continue;
-    const { id, date, from, to, name } = entry;
-    byId.set(id, { id, date, from, to, names: [name], confirmed: confirmed.has(id) });
+    if (!validStart(entry.from)) continue;
+    const { id, date, from, name } = entry;
+    byId.set(id, { id, date, from, names: [name], confirmed: confirmed.has(id) });
   }
   for (const entry of entries) {
     const meetup = byId.get(entry.joins);
     if (meetup && !meetup.names.includes(entry.name)) meetup.names.push(entry.name);
   }
-  return [...byId.values()].sort((a, b) => a.date.localeCompare(b.date) || a.from - b.from || a.to - b.to);
+  return [...byId.values()].sort((a, b) => a.date.localeCompare(b.date) || a.from - b.from);
 }
 
 /** The Google Form's POST body for an entry. */
@@ -160,4 +158,5 @@ export function dateLabel(iso: string, lang: Lang): string {
   return lang === 'ja' ? `${month + 1}/${date}(${WEEKDAYS_JA[weekday]})` : `${WEEKDAYS_EN[weekday]} ${date} ${MONTHS_EN[month]}`;
 }
 
-export const timeLabel = (from: number, to: number) => `${from}:00–${to}:00`;
+/** "14:00〜" or "from 14:00". */
+export const timeLabel = (from: number, lang: Lang) => (lang === 'ja' ? `${from}:00〜` : `from ${from}:00`);

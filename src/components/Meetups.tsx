@@ -9,8 +9,7 @@ const NAME_KEY = 'meetupName';
 const PENDING_KEY = 'meetupPending';
 /** Sent entries show from local storage until the published sheet has them (it lags ~5 minutes). */
 const PENDING_FOR = 30 * 60 * 1000;
-const STARTS = Array.from({ length: LAST_HOUR - FIRST_HOUR }, (_, i) => FIRST_HOUR + i);
-const ENDS = STARTS.map((hour) => hour + 1);
+const STARTS = Array.from({ length: LAST_HOUR - FIRST_HOUR + 1 }, (_, i) => FIRST_HOUR + i);
 
 interface Pending {
   entry: Entry;
@@ -51,7 +50,6 @@ export default function Meetups() {
   const [name, setName] = useState('');
   const [date, setDate] = useState(days[0]);
   const [from, setFrom] = useState(FIRST_HOUR);
-  const [to, setTo] = useState(LAST_HOUR);
   const [joining, setJoining] = useState<string | null>(null);
   const [sending, setSending] = useState(false);
   const [notice, setNotice] = useState<{ ok: boolean; ja: string; en: string } | null>(null);
@@ -113,9 +111,9 @@ export default function Meetups() {
       setNotice({ ok: false, ja: `${nickname}さんはすでに参加しています。`, en: `${nickname} is already in.` });
       return;
     }
-    const { date: day, from: start, to: end } = meetup;
+    const { date: day, from: start } = meetup;
     submit(
-      { id: crypto.randomUUID(), date: day, from: start, to: end, name: nickname, joins: id },
+      { id: crypto.randomUUID(), date: day, from: start, name: nickname, joins: id },
       { ja: '参加しました。ほかの人には数分後に表示されます。', en: "You're in. Others will see it within a few minutes." },
     );
   };
@@ -125,14 +123,9 @@ export default function Meetups() {
     const nickname = name.trim();
     if (!nickname) return;
     submit(
-      { id: crypto.randomUUID(), date, from, to, name: nickname, joins: '' },
+      { id: crypto.randomUUID(), date, from, name: nickname, joins: '' },
       { ja: '募集しました。ほかの人には数分後に表示されます。', en: 'Request sent. Others will see it within a few minutes.' },
     );
-  };
-
-  const chooseFrom = (hour: number) => {
-    setFrom(hour);
-    if (to <= hour) setTo(hour + 1);
   };
 
   const nameInput = (id: string) => (
@@ -174,7 +167,7 @@ export default function Meetups() {
           <li key={meetup.id} className="meetup">
             <div className="meetup-head">
               <strong>{dateLabel(meetup.date, lang)}</strong>
-              <span className="meetup-time">{timeLabel(meetup.from, meetup.to)}</span>
+              <span className="meetup-time">{timeLabel(meetup.from, lang)}</span>
               <span className={meetup.confirmed ? 'meta-chip hot' : 'meta-chip'}>
                 {meetup.confirmed ? (ja ? '確定' : 'Confirmed') : (ja ? '募集中' : 'Open')}
               </span>
@@ -210,21 +203,13 @@ export default function Meetups() {
         {sameDay.length > 0 && (
           <p className="hint">
             {ja ? 'この日はすでに募集があります。上から参加できます：' : 'This day already has a request you can join above: '}
-            {sameDay.map((meetup) => `${timeLabel(meetup.from, meetup.to)} ${meetup.names.join('・')}`).join(', ')}
+            {sameDay.map((meetup) => `${timeLabel(meetup.from, lang)} ${meetup.names.join('・')}`).join(', ')}
           </p>
         )}
-        <p className="chips-label">{ja ? '開始' : 'From'}</p>
+        <p className="chips-label">{ja ? '開始時間' : 'Start time'}</p>
         <div className="chips">
           {STARTS.map((hour) => (
-            <button key={hour} type="button" className="chip num" aria-pressed={hour === from} onClick={() => chooseFrom(hour)}>
-              {hour}:00
-            </button>
-          ))}
-        </div>
-        <p className="chips-label">{ja ? '終了' : 'Until'}</p>
-        <div className="chips">
-          {ENDS.map((hour) => (
-            <button key={hour} type="button" className="chip num" aria-pressed={hour === to} disabled={hour <= from} onClick={() => setTo(hour)}>
+            <button key={hour} type="button" className="chip num" aria-pressed={hour === from} onClick={() => setFrom(hour)}>
               {hour}:00
             </button>
           ))}
