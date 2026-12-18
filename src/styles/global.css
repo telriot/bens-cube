@@ -1,34 +1,21 @@
+/* Material UI's default dark palette (the site is always dark). */
 :root {
-  --bg: #f7f5f0;
-  --fg: #1d1b18;
-  --muted: #6b665d;
-  --card: #ffffff;
-  --line: #e2ddd1;
-  --accent: #8a3b12;
-  --accent-soft: #f3e4d8;
-  --chip: #ece7dc;
-  --chip-on: #1d1b18;
-  --chip-on-fg: #f7f5f0;
-  --shadow: 0 1px 2px rgb(40 30 10 / 0.06), 0 4px 14px rgb(40 30 10 / 0.06);
+  --bg: #121212;
+  --fg: #ffffff;
+  --muted: rgb(255 255 255 / 0.7);
+  --card: #1e1e1e;
+  --line: rgb(255 255 255 / 0.12);
+  --accent: #90caf9;
+  --on-accent: rgb(0 0 0 / 0.87);
+  --accent-soft: rgb(144 202 249 / 0.16);
+  --chip: rgb(255 255 255 / 0.08);
+  --chip-on: #90caf9;
+  --chip-on-fg: rgb(0 0 0 / 0.87);
+  --shadow: 0 2px 1px -1px rgb(0 0 0 / 0.2), 0 1px 1px 0 rgb(0 0 0 / 0.14), 0 1px 3px 0 rgb(0 0 0 / 0.12);
   --header-h: 52px;
   --tabs-h: calc(58px + env(safe-area-inset-bottom));
   --radius: 12px;
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #16150f;
-    --fg: #ece8df;
-    --muted: #a39d91;
-    --card: #22201a;
-    --line: #36332a;
-    --accent: #e09a62;
-    --accent-soft: #3a2a1d;
-    --chip: #2c2a23;
-    --chip-on: #ece8df;
-    --chip-on-fg: #16150f;
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 14px rgb(0 0 0 / 0.25);
-  }
+  color-scheme: dark;
 }
 html[data-lang='ja'] .l-en,
 html[data-lang='en'] .l-ja {
@@ -154,7 +141,7 @@ h3 { line-height: 1.4; }
 .empty { color: var(--muted); text-align: center; padding: 48px 0; }
 
 .group-heading { display: flex; align-items: center; gap: 8px; font-size: 1.1rem; margin: 24px 0 10px; }
-.group-heading::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: var(--dot, var(--muted)); box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.15); }
+.group-heading::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: var(--dot, var(--muted)); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.25); }
 .group-heading .count { font-size: 0.85rem; font-weight: 500; }
 .group-white { --dot: #f4efd6; }
 .group-blue { --dot: #4d8fd1; }
@@ -334,7 +321,7 @@ h3 { line-height: 1.4; }
 }
 .primary-button {
   flex: none; height: 44px; padding: 0 18px; border: none; border-radius: 10px;
-  background: var(--accent); color: var(--card); font-weight: 700; cursor: pointer;
+  background: var(--accent); color: var(--on-accent); font-weight: 700; cursor: pointer;
 }
 .primary-button:disabled { opacity: 0.5; cursor: default; }
 .notice { margin: 8px 0; padding: 10px 14px; border-radius: 10px; background: var(--chip); }
