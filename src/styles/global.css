@@ -252,6 +252,7 @@ h3 { line-height: 1.4; }
 .tile-about { color: var(--muted); font-size: 0.88rem; }
 .chevron { flex: none; width: 20px; height: 20px; color: var(--muted); }
 .footer-link { text-align: center; font-size: 0.9rem; }
+.footer-link a { display: inline-block; padding: 12px 20px; } /* a 44 px tap target */
 
 /* Primer */
 .pair-nav, .jump-nav {

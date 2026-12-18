@@ -67,8 +67,9 @@ const description = "「Ben's Cube」の日本語ガイド。全カードの日�
           </a>
         ))}
       </nav>
-      <button id="lang-toggle" type="button" aria-label="Language / 言語">
-        <span class="l-ja">EN</span><span class="l-en">日本語</span>
+      <!-- No aria-label: the name is the visible text, so voice control finds it ("tap EN"). -->
+      <button id="lang-toggle" type="button">
+        <span class="l-ja" lang="en">EN</span><span class="l-en" lang="ja">日本語</span>
       </button>
     </header>
     <main class:list={[{ wide }]}>

@@ -197,6 +197,8 @@ export default function Meetups() {
     return <p className="empty">{ja ? '準備中です。' : 'Coming soon.'}</p>;
   }
 
+  // Owner mode: how many requests still need Ben.
+  const waiting = list?.filter((meetup) => meetup.status === 'pending').length;
   const sameDay = (list ?? []).filter((meetup) => meetup.date === date && meetup.status !== 'declined');
 
   const join = (event: FormEvent, meetup: Meetup) => {
@@ -257,6 +259,14 @@ export default function Meetups() {
     <div className="meetups">
       {admin && (
         <p className="notice owner">
+          {waiting !== undefined && (
+            <>
+              <strong>
+                {ja ? (waiting ? `承認待ち ${waiting}件` : '承認待ちはありません') : waiting ? `${waiting} waiting for you` : 'Nothing waiting'}
+              </strong>
+              <br />
+            </>
+          )}
           {ja ? 'オーナーモード：募集を承認・見送り・削除できます。' : 'Owner mode: you can approve, decline and remove requests.'}{' '}
           <button type="button" className="clear" onClick={() => { setAdmin(null); save(ADMIN_KEY, null); }}>
             {ja ? '解除' : 'Turn off'}
