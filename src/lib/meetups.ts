@@ -23,6 +23,8 @@ export interface Meetup {
   names: string[];
   /** The request's id, then each join's. */
   ids: string[];
+  /** Shown before Google confirms it (see predict). */
+  sending?: boolean;
 }
 
 export type Action =
@@ -36,6 +38,8 @@ export interface Reply {
   id?: string;
   key?: string;
   error?: string;
+  /** The list after the change (also after a refused one). */
+  meetups?: Meetup[];
 }
 
 export async function fetchMeetups(): Promise<Meetup[]> {
@@ -71,6 +75,49 @@ export function alertBen(note: Note): Promise<unknown> {
     [fields.with]: note.with ?? '',
   });
   return fetch(CONFIG.form, { method: 'POST', mode: 'no-cors', body }).catch(() => undefined);
+}
+
+/** Id of an entry the page shows before Google has given it one. */
+export const SENDING = 'sending';
+
+/**
+ * The list as it will look once `action` goes through, shown at once while Google takes its
+ * second or two; the reply's own list then replaces it. Changed meetups are marked `sending`.
+ */
+export function predict(list: Meetup[], action: Action): Meetup[] {
+  const touch = (id: string, change: (meetup: Meetup) => Meetup | null) =>
+    list.flatMap((meetup) => {
+      if (meetup.id !== id) return [meetup];
+      const changed = change(meetup);
+      return changed ? [{ ...changed, sending: true }] : [];
+    });
+  switch (action.action) {
+    case 'request': {
+      const added: Meetup = {
+        id: SENDING, date: action.date, from: action.from, status: 'pending', names: [action.name], ids: [SENDING], sending: true,
+      };
+      return [...list, added].sort((a, b) => a.date.localeCompare(b.date) || a.from - b.from);
+    }
+    case 'join':
+      return touch(action.id, (meetup) => ({ ...meetup, names: [...meetup.names, action.name], ids: [...meetup.ids, SENDING] }));
+    case 'cancel': {
+      const meetup = list.find((item) => item.ids.includes(action.id));
+      if (!meetup) return list;
+      if (meetup.id === action.id) return touch(action.id, () => null);
+      const at = meetup.ids.indexOf(action.id);
+      return touch(meetup.id, (item) => ({
+        ...item,
+        names: item.names.filter((_, i) => i !== at),
+        ids: item.ids.filter((_, i) => i !== at),
+      }));
+    }
+    case 'approve':
+      return touch(action.id, (meetup) => ({ ...meetup, status: 'ok' }));
+    case 'decline':
+      return touch(action.id, (meetup) => ({ ...meetup, status: 'declined' }));
+    case 'remove':
+      return touch(action.id, () => null);
+  }
 }
 
 export function isConfigured(): boolean {

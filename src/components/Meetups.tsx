@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLang } from '../lib/lang';
 import {
-  alertBen, dateLabel, fetchMeetups, FIRST_HOUR, isConfigured, LAST_HOUR, post, timeLabel, todayInJapan, weekendDays,
+  alertBen, dateLabel, fetchMeetups, FIRST_HOUR, isConfigured, LAST_HOUR, post, predict, timeLabel, todayInJapan, weekendDays,
   type Action, type Meetup, type Note, type Reply, type Status,
 } from '../lib/meetups';
 
@@ -10,6 +10,8 @@ const NAME_KEY = 'meetupName';
 const MINE_KEY = 'meetupMine';
 /** Ben's owner key, set by his owner link (#admin=…). */
 const ADMIN_KEY = 'meetupAdmin';
+/** The last list seen, shown at once on the next visit while the fresh one loads. */
+const LIST_KEY = 'meetupList';
 /** A list fetched while a send was still on its way may lack it: forget entries only once older. */
 const KEEP_NEW_FOR = 2 * 60 * 1000;
 const STARTS = Array.from({ length: LAST_HOUR - FIRST_HOUR + 1 }, (_, i) => FIRST_HOUR + i);
@@ -75,56 +77,70 @@ export default function Meetups() {
   const [joining, setJoining] = useState<string | null>(null);
   /** "action:id" of a cancel or remove waiting for its second tap. */
   const [confirming, setConfirming] = useState<string | null>(null);
-  const [busy, setBusy] = useState(false);
+  /** One change at a time: a tap while one is on its way is ignored. */
+  const busy = useRef(false);
   const [notice, setNotice] = useState<(Text & { ok: boolean }) | null>(null);
   /** Apps Script answers in seconds: only the latest list request may set the list. */
   const latest = useRef(0);
+
+  /** Shows a list from Google, keeps it for the next visit and forgets keys of entries gone from it. */
+  const show = (meetups: Meetup[]) => {
+    setList(meetups);
+    setFailed(false);
+    save(LIST_KEY, meetups);
+    const live = new Set(meetups.flatMap((meetup) => meetup.ids));
+    setMine((current) => {
+      const kept = Object.fromEntries(
+        Object.entries(current).filter(([id, entry]) => live.has(id) || Date.now() - entry.sent < KEEP_NEW_FOR),
+      );
+      save(MINE_KEY, kept);
+      return kept;
+    });
+  };
 
   const refresh = async () => {
     const call = ++latest.current;
     try {
       const meetups = await fetchMeetups();
-      if (call !== latest.current) return;
-      setList(meetups);
-      setFailed(false);
-      const live = new Set(meetups.flatMap((meetup) => meetup.ids));
-      setMine((current) => {
-        const kept = Object.fromEntries(
-          Object.entries(current).filter(([id, entry]) => live.has(id) || Date.now() - entry.sent < KEEP_NEW_FOR),
-        );
-        save(MINE_KEY, kept);
-        return kept;
-      });
+      if (call === latest.current) show(meetups);
     } catch {
       if (call === latest.current) setFailed(true);
     }
   };
 
-  /** Sends one action; on success alerts Ben (`note`), refreshes the list and shows `done`. */
+  /**
+   * Sends one action. The list changes at once (predict); Google's reply brings the real list, and
+   * on success Ben's alert (`note`) and the `done` notice.
+   */
   const send = async (body: Action, done: Text, note?: Note, onOk?: (reply: Reply) => void) => {
-    setBusy(true);
+    if (busy.current) return;
+    busy.current = true;
+    const before = list;
+    const call = ++latest.current; // a list fetched before this change must not overwrite it
     setNotice(null);
+    setJoining(null);
+    setConfirming(null);
+    if (list) setList(predict(list, body));
     try {
       const reply = await post(body);
-      if (!reply.ok) {
+      if (reply.ok) {
+        onOk?.(reply);
+        if (note) alertBen(note);
+        setNotice({ ok: true, ...done });
+      } else {
         setNotice({ ok: false, ...(ERRORS[reply.error ?? ''] ?? OFFLINE) });
         if (reply.error === 'admin') {
           setAdmin(null);
           save(ADMIN_KEY, null);
         }
-        await refresh();
-        return;
       }
-      onOk?.(reply);
-      if (note) alertBen(note);
-      await refresh();
-      setNotice({ ok: true, ...done });
-      setJoining(null);
-      setConfirming(null);
+      if (reply.meetups && call === latest.current) show(reply.meetups);
+      else if (!reply.meetups) await refresh();
     } catch {
+      if (call === latest.current) setList(before);
       setNotice({ ok: false, ...OFFLINE });
     } finally {
-      setBusy(false);
+      busy.current = false;
     }
   };
 
@@ -148,6 +164,13 @@ export default function Meetups() {
     return send({ action, id, admin: key }, done[action]);
   };
 
+  // A success toast goes after a few seconds; an error stays until tapped or the next action.
+  useEffect(() => {
+    if (!notice?.ok) return;
+    const timer = setTimeout(() => setNotice(null), 4000);
+    return () => clearTimeout(timer);
+  }, [notice]);
+
   useEffect(() => {
     setName(load(NAME_KEY, ''));
     setMine(load<Record<string, Mine>>(MINE_KEY, {}));
@@ -161,6 +184,8 @@ export default function Meetups() {
     }
     setAdmin(key);
     if (!isConfigured()) return;
+    const cached = load<Meetup[] | null>(LIST_KEY, null);
+    if (cached) setList(cached.filter((meetup) => meetup.date >= todayInJapan() && !meetup.sending));
     refresh();
     const onVisible = () => document.visibilityState === 'visible' && refresh();
     document.addEventListener('visibilitychange', onVisible);
@@ -202,7 +227,6 @@ export default function Meetups() {
     <button
       type="button"
       className={confirming === id ? 'chip danger' : 'chip'}
-      disabled={busy}
       onClick={() => (confirming === id ? run() : setConfirming(id))}
     >
       {confirming === id ? (ja ? 'もう一度タップで確定' : 'Tap again to confirm') : (ja ? label.ja : label.en)}
@@ -235,7 +259,7 @@ export default function Meetups() {
         </p>
       )}
       {notice && (
-        <p className={notice.ok ? 'notice ok' : 'notice'} role="status">
+        <p className={notice.ok ? 'toast ok' : 'toast'} role="status" onClick={() => setNotice(null)}>
           {ja ? notice.ja : notice.en}
         </p>
       )}
@@ -258,7 +282,7 @@ export default function Meetups() {
           const myJoin = meetup.ids.slice(1).find((id) => mine[id]);
           const open = meetup.status !== 'declined';
           return (
-            <li key={meetup.id} className={open ? 'meetup' : 'meetup declined'}>
+            <li key={meetup.id} className={['meetup', open ? '' : 'declined', meetup.sending ? 'sending' : ''].join(' ').trim()}>
               <div className="meetup-head">
                 <strong>{dateLabel(meetup.date, lang)}</strong>
                 <span className="meetup-time">{timeLabel(meetup.from, lang)}</span>
@@ -268,10 +292,12 @@ export default function Meetups() {
                 <span className="count">{ja ? `${meetup.names.length}人` : `${meetup.names.length} in`}</span>
                 {meetup.names.join(' · ')}
               </p>
-              {joining === meetup.id ? (
+              {meetup.sending ? (
+                <p className="sending-label">{ja ? '送信中…' : 'Sending…'}</p>
+              ) : joining === meetup.id ? (
                 <form className="inline-form" onSubmit={(event) => join(event, meetup)}>
                   {nameInput(`join-${meetup.id}`)}
-                  <button type="submit" className="primary-button" disabled={busy}>{ja ? '参加' : 'Join'}</button>
+                  <button type="submit" className="primary-button">{ja ? '参加' : 'Join'}</button>
                 </form>
               ) : (
                 <div className="meetup-actions">
@@ -293,12 +319,12 @@ export default function Meetups() {
                       { what: 'leave', date: meetup.date, from: meetup.from, name: meetup.names[meetup.ids.indexOf(myJoin)], with: meetup.names[0] },
                     ))}
                   {admin && meetup.status !== 'ok' && (
-                    <button type="button" className="chip owner" disabled={busy} onClick={() => ownerAction('approve', meetup.id, admin)}>
+                    <button type="button" className="chip owner" onClick={() => ownerAction('approve', meetup.id, admin)}>
                       {ja ? '承認' : 'Approve'}
                     </button>
                   )}
                   {admin && meetup.status !== 'declined' && (
-                    <button type="button" className="chip owner" disabled={busy} onClick={() => ownerAction('decline', meetup.id, admin)}>
+                    <button type="button" className="chip owner" onClick={() => ownerAction('decline', meetup.id, admin)}>
                       {ja ? '見送り' : 'Decline'}
                     </button>
                   )}
@@ -337,7 +363,7 @@ export default function Meetups() {
         <label className="chips-label" htmlFor="request-name">{ja ? 'ニックネーム（サイトに表示されます）' : 'Nickname (shown on this page)'}</label>
         <div className="inline-form">
           {nameInput('request-name')}
-          <button type="submit" className="primary-button" disabled={busy}>{busy ? '…' : ja ? '募集する' : 'Send'}</button>
+          <button type="submit" className="primary-button">{ja ? '募集する' : 'Send'}</button>
         </div>
       </form>
     </div>

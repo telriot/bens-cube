@@ -8,7 +8,8 @@
  * old Google Form, whose own response notifications are on.
  *
  * GET  → { meetups: [{ id, date, from, status, names, ids }] }, requests from today on.
- * POST (JSON as text/plain, so browsers skip the CORS preflight) with an `action`:
+ * POST (JSON as text/plain, so browsers skip the CORS preflight) with an `action`; every reply also
+ * carries `meetups`, the list after the change, so the page needs no second call:
  *   request { date, from, name } → { ok, id, key }
  *   join    { id, name }         → { ok, id, key }
  *   cancel  { id, key }          → { ok }   a request or join, by the key returned when it was sent
@@ -17,7 +18,7 @@
  *
  * Edit here, then paste into the Apps Script editor and deploy a new version of the web app
  * (Deploy → Manage deployments → edit → New version), which keeps its URL. The pure functions
- * (weekendDays, listMeetups, handle) are tested in site/src/lib/meetups-api.test.ts; the
+ * (weekendDays, listMeetups, handle, applyOutcome) are tested in site/src/lib/meetups-api.test.ts; the
  * constants and dates match site/src/lib/meetups.ts.
  */
 const TAB = 'Meetups';
@@ -122,6 +123,12 @@ function handle(rows, body, ctx) {
   return fail('action');
 }
 
+/** The rows after a handle() outcome. */
+function applyOutcome(rows, outcome) {
+  const next = outcome.update ? rows.map((row) => (row.id === outcome.update.id ? outcome.update : row)) : rows;
+  return outcome.append ? [...next, outcome.append] : next;
+}
+
 // Apps Script services ---------------------------------------------------------------------------
 
 function sheet() {
@@ -175,13 +182,14 @@ function doPost(e) {
       hash: sha256,
       isAdmin: (key) => Boolean(key) && key === adminKey(),
     };
-    const outcome = handle(readRows(), body, ctx);
+    const rows = readRows();
+    const outcome = handle(rows, body, ctx);
     if (outcome.append) {
       sheet().appendRow(toValues(outcome.append));
       writeRow(sheet().getLastRow(), outcome.append);
     }
-    if (outcome.update) writeRow(readRows().findIndex((row) => row.id === outcome.update.id) + 2, outcome.update);
-    return json(outcome.result);
+    if (outcome.update) writeRow(rows.findIndex((row) => row.id === outcome.update.id) + 2, outcome.update);
+    return json({ ...outcome.result, meetups: listMeetups(applyOutcome(rows, outcome), ctx.today, ctx.now) });
   } finally {
     lock.releaseLock();
   }

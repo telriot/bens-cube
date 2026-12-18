@@ -4,7 +4,10 @@ import { beforeEach, describe, expect, it } from 'vitest';
 
 // The Apps Script web app (apps-script/Code.js): its pure functions, run outside Apps Script.
 const source = readFileSync(new URL('../../apps-script/Code.js', import.meta.url), 'utf8');
-const { handle, listMeetups, weekendDays } = runInContext(`${source}\n;({ handle, listMeetups, weekendDays })`, createContext({}));
+const { applyOutcome, handle, listMeetups, weekendDays } = runInContext(
+  `${source}\n;({ applyOutcome, handle, listMeetups, weekendDays })`,
+  createContext({}),
+);
 
 type Row = Record<string, string | number>;
 const TODAY = '2027-03-02'; // a Tuesday
@@ -25,8 +28,7 @@ function run(rows: Row[], ...bodies: object[]) {
   const results = [];
   for (const body of bodies) {
     const outcome = handle(rows, body, ctx);
-    if (outcome.append) rows.push(outcome.append);
-    if (outcome.update) rows[rows.findIndex((row) => row.id === outcome.update.id)] = outcome.update;
+    rows.splice(0, rows.length, ...applyOutcome(rows, outcome));
     results.push(outcome);
   }
   return results;
