@@ -1,11 +1,11 @@
 {
+  "api": "https://script.google.com/macros/s/AKfycbweqdcl0wwQkqfo61xThfpOcaK_h3gIBKVeN6CIB_ZbCBbUa_rawCrGiQMcuKSaLnArQA/exec",
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSfW3YNEav-3hqi_t9Bo6FQOKyx2VbT9gdppwWmIE8FjYgPTEw/formResponse",
   "fields": {
-    "id": "entry.953995522",
+    "what": "entry.953995522",
     "date": "entry.1947727472",
     "from": "entry.1917773265",
     "name": "entry.1157507602",
-    "joins": "entry.989740147"
-  },
-  "sheet": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSOHogV-9sIhF9z6mpPZqED0btfhQOBvjWHHe-1k5WSewV37idol6hMxKTa66f2YxZAexcaIeOaELjr/pub?gid=1087201065&single=true&output=csv"
+    "with": "entry.989740147"
+  }
 }

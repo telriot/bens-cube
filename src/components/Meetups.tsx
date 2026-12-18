@@ -1,20 +1,45 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLang } from '../lib/lang';
 import {
-  CONFIG, dateLabel, FIRST_HOUR, formBody, isConfigured, LAST_HOUR, meetups, readSheet, timeLabel,
-  todayInJapan, weekendDays, type Entry,
+  alertBen, dateLabel, fetchMeetups, FIRST_HOUR, isConfigured, LAST_HOUR, post, timeLabel, todayInJapan, weekendDays,
+  type Action, type Meetup, type Note, type Reply, type Status,
 } from '../lib/meetups';
 
 const NAME_KEY = 'meetupName';
-const PENDING_KEY = 'meetupPending';
-/** Sent entries show from local storage until the published sheet has them (it lags ~5 minutes). */
-const PENDING_FOR = 30 * 60 * 1000;
+/** Requests and joins sent from this browser, by entry id, with the key that cancels them. */
+const MINE_KEY = 'meetupMine';
+/** Ben's owner key, set by his owner link (#admin=…). */
+const ADMIN_KEY = 'meetupAdmin';
+/** A list fetched while a send was still on its way may lack it: forget entries only once older. */
+const KEEP_NEW_FOR = 2 * 60 * 1000;
 const STARTS = Array.from({ length: LAST_HOUR - FIRST_HOUR + 1 }, (_, i) => FIRST_HOUR + i);
 
-interface Pending {
-  entry: Entry;
+interface Mine {
+  key: string;
   sent: number;
 }
+
+interface Text {
+  ja: string;
+  en: string;
+}
+
+const STATUS: Record<Status, Text & { className: string }> = {
+  pending: { ja: '承認待ち', en: 'Waiting for Ben', className: 'meta-chip' },
+  ok: { ja: '確定', en: 'Confirmed', className: 'meta-chip hot' },
+  declined: { ja: '見送り', en: 'Declined', className: 'meta-chip declined' },
+};
+
+const ERRORS: Record<string, Text> = {
+  name: { ja: 'ニックネームを入れてください。', en: 'Enter a nickname.' },
+  joined: { ja: 'その名前はすでに参加しています。', en: 'That name is already in.' },
+  gone: { ja: 'この募集はもうありません。', en: 'That request is no longer open.' },
+  date: { ja: 'その日は選べません。', en: "That day can't be picked." },
+  full: { ja: 'いまは募集が多すぎます。しばらくしてからお試しください。', en: 'Too many open requests right now. Try again later.' },
+  admin: { ja: 'オーナーリンクが無効です。', en: "The owner link isn't valid." },
+  key: { ja: 'この端末からは取り消せません。', en: "This phone can't cancel that." },
+};
+const OFFLINE: Text = { ja: '送信できませんでした。電波を確認して、もう一度お試しください。', en: "Couldn't send. Check your connection and try again." };
 
 function load<T>(key: string, fallback: T): T {
   try {
@@ -27,15 +52,11 @@ function load<T>(key: string, fallback: T): T {
 
 function save(key: string, value: unknown) {
   try {
-    localStorage.setItem(key, JSON.stringify(value));
+    if (value === null) localStorage.removeItem(key);
+    else localStorage.setItem(key, JSON.stringify(value));
   } catch {
     // storage unavailable: the page just forgets
   }
-}
-
-async function send(entry: Entry) {
-  // Google Forms sends no CORS headers: the reply can't be read, only a network failure seen.
-  await fetch(CONFIG.form, { method: 'POST', mode: 'no-cors', body: formBody(entry) });
 }
 
 export default function Meetups() {
@@ -44,30 +65,101 @@ export default function Meetups() {
   const today = todayInJapan();
   const days = weekendDays(today);
 
-  const [sheet, setSheet] = useState<ReturnType<typeof readSheet> | null>(null);
+  const [list, setList] = useState<Meetup[] | null>(null);
   const [failed, setFailed] = useState(false);
-  const [pending, setPending] = useState<Pending[]>([]);
+  const [mine, setMine] = useState<Record<string, Mine>>({});
+  const [admin, setAdmin] = useState<string | null>(null);
   const [name, setName] = useState('');
   const [date, setDate] = useState(days[0]);
   const [from, setFrom] = useState(FIRST_HOUR);
   const [joining, setJoining] = useState<string | null>(null);
-  const [sending, setSending] = useState(false);
-  const [notice, setNotice] = useState<{ ok: boolean; ja: string; en: string } | null>(null);
+  /** "action:id" of a cancel or remove waiting for its second tap. */
+  const [confirming, setConfirming] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [notice, setNotice] = useState<(Text & { ok: boolean }) | null>(null);
+  /** Apps Script answers in seconds: only the latest list request may set the list. */
+  const latest = useRef(0);
 
   const refresh = async () => {
+    const call = ++latest.current;
     try {
-      const response = await fetch(CONFIG.sheet, { cache: 'no-store' });
-      if (!response.ok) throw new Error(String(response.status));
-      setSheet(readSheet(await response.text()));
+      const meetups = await fetchMeetups();
+      if (call !== latest.current) return;
+      setList(meetups);
       setFailed(false);
+      const live = new Set(meetups.flatMap((meetup) => meetup.ids));
+      setMine((current) => {
+        const kept = Object.fromEntries(
+          Object.entries(current).filter(([id, entry]) => live.has(id) || Date.now() - entry.sent < KEEP_NEW_FOR),
+        );
+        save(MINE_KEY, kept);
+        return kept;
+      });
     } catch {
-      setFailed(true);
+      if (call === latest.current) setFailed(true);
     }
+  };
+
+  /** Sends one action; on success alerts Ben (`note`), refreshes the list and shows `done`. */
+  const send = async (body: Action, done: Text, note?: Note, onOk?: (reply: Reply) => void) => {
+    setBusy(true);
+    setNotice(null);
+    try {
+      const reply = await post(body);
+      if (!reply.ok) {
+        setNotice({ ok: false, ...(ERRORS[reply.error ?? ''] ?? OFFLINE) });
+        if (reply.error === 'admin') {
+          setAdmin(null);
+          save(ADMIN_KEY, null);
+        }
+        await refresh();
+        return;
+      }
+      onOk?.(reply);
+      if (note) alertBen(note);
+      await refresh();
+      setNotice({ ok: true, ...done });
+      setJoining(null);
+      setConfirming(null);
+    } catch {
+      setNotice({ ok: false, ...OFFLINE });
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const remember = (reply: Reply, nickname: string) => {
+    save(NAME_KEY, nickname);
+    if (!reply.id || !reply.key) return;
+    const entry = { key: reply.key, sent: Date.now() };
+    setMine((current) => {
+      const next = { ...current, [reply.id as string]: entry };
+      save(MINE_KEY, next);
+      return next;
+    });
+  };
+
+  const ownerAction = (action: 'approve' | 'decline' | 'remove', id: string, key: string) => {
+    const done: Record<typeof action, Text> = {
+      approve: { ja: '承認しました。', en: 'Approved.' },
+      decline: { ja: '見送りにしました。', en: 'Declined.' },
+      remove: { ja: '削除しました。', en: 'Removed.' },
+    };
+    return send({ action, id, admin: key }, done[action]);
   };
 
   useEffect(() => {
     setName(load(NAME_KEY, ''));
-    setPending(load<Pending[]>(PENDING_KEY, []).filter((item) => Date.now() - item.sent < PENDING_FOR));
+    setMine(load<Record<string, Mine>>(MINE_KEY, {}));
+    let key = load<string | null>(ADMIN_KEY, null);
+    // Ben's owner link: #admin=KEY.
+    const link = new URLSearchParams(location.hash.slice(1));
+    if (link.get('admin')) {
+      key = link.get('admin');
+      save(ADMIN_KEY, key);
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+    setAdmin(key);
     if (!isConfigured()) return;
     refresh();
     const onVisible = () => document.visibilityState === 'visible' && refresh();
@@ -79,42 +171,17 @@ export default function Meetups() {
     return <p className="empty">{ja ? '準備中です。' : 'Coming soon.'}</p>;
   }
 
-  const seen = new Set(sheet?.entries.map((entry) => entry.id));
-  const waiting = pending.filter((item) => !seen.has(item.entry.id));
-  const list = meetups([...(sheet?.entries ?? []), ...waiting.map((item) => item.entry)], sheet?.confirmed ?? new Set(), today);
-  const sameDay = list.filter((meetup) => meetup.date === date);
+  const sameDay = (list ?? []).filter((meetup) => meetup.date === date && meetup.status !== 'declined');
 
-  const submit = async (entry: Entry, sent: { ja: string; en: string }) => {
-    setSending(true);
-    setNotice(null);
-    try {
-      await send(entry);
-      const next = [...waiting, { entry, sent: Date.now() }];
-      setPending(next);
-      save(PENDING_KEY, next);
-      save(NAME_KEY, entry.name);
-      setJoining(null);
-      setNotice({ ok: true, ...sent });
-    } catch {
-      setNotice({ ok: false, ja: '送信できませんでした。電波を確認して、もう一度お試しください。', en: "Couldn't send. Check your connection and try again." });
-    } finally {
-      setSending(false);
-    }
-  };
-
-  const join = (event: FormEvent, id: string) => {
+  const join = (event: FormEvent, meetup: Meetup) => {
     event.preventDefault();
-    const meetup = list.find((item) => item.id === id);
     const nickname = name.trim();
-    if (!meetup || !nickname) return;
-    if (meetup.names.includes(nickname)) {
-      setNotice({ ok: false, ja: `${nickname}さんはすでに参加しています。`, en: `${nickname} is already in.` });
-      return;
-    }
-    const { date: day, from: start } = meetup;
-    submit(
-      { id: crypto.randomUUID(), date: day, from: start, name: nickname, joins: id },
-      { ja: '参加しました。ほかの人には数分後に表示されます。', en: "You're in. Others will see it within a few minutes." },
+    if (!nickname) return;
+    send(
+      { action: 'join', id: meetup.id, name: nickname },
+      { ja: '参加しました。', en: "You're in." },
+      { what: 'join', date: meetup.date, from: meetup.from, name: nickname, with: meetup.names[0] },
+      (reply) => remember(reply, nickname),
     );
   };
 
@@ -122,11 +189,25 @@ export default function Meetups() {
     event.preventDefault();
     const nickname = name.trim();
     if (!nickname) return;
-    submit(
-      { id: crypto.randomUUID(), date, from, name: nickname, joins: '' },
-      { ja: '募集しました。ほかの人には数分後に表示されます。', en: 'Request sent. Others will see it within a few minutes.' },
+    send(
+      { action: 'request', date, from, name: nickname },
+      { ja: '募集しました。Benが確認すると「確定」になります。', en: 'Request sent. It shows as Confirmed once Ben approves it.' },
+      { what: 'request', date, from, name: nickname },
+      (reply) => remember(reply, nickname),
     );
   };
+
+  /** A button that needs a second tap, for cancelling and removing. */
+  const twoTap = (id: string, label: Text, run: () => void) => (
+    <button
+      type="button"
+      className={confirming === id ? 'chip danger' : 'chip'}
+      disabled={busy}
+      onClick={() => (confirming === id ? run() : setConfirming(id))}
+    >
+      {confirming === id ? (ja ? 'もう一度タップで確定' : 'Tap again to confirm') : (ja ? label.ja : label.en)}
+    </button>
+  );
 
   const nameInput = (id: string) => (
     <input
@@ -145,49 +226,88 @@ export default function Meetups() {
 
   return (
     <div className="meetups">
+      {admin && (
+        <p className="notice owner">
+          {ja ? 'オーナーモード：募集を承認・見送り・削除できます。' : 'Owner mode: you can approve, decline and remove requests.'}{' '}
+          <button type="button" className="clear" onClick={() => { setAdmin(null); save(ADMIN_KEY, null); }}>
+            {ja ? '解除' : 'Turn off'}
+          </button>
+        </p>
+      )}
       {notice && (
         <p className={notice.ok ? 'notice ok' : 'notice'} role="status">
           {ja ? notice.ja : notice.en}
         </p>
       )}
 
-      <h2>{ja ? '募集中' : 'Open requests'}</h2>
-      {!sheet && !failed && <p className="count">{ja ? '読み込み中…' : 'Loading…'}</p>}
+      <h2>{ja ? '募集中' : 'Requests'}</h2>
+      {!list && !failed && <p className="count">{ja ? '読み込み中…' : 'Loading…'}</p>}
       {failed && (
         <p className="count">
           {ja ? '読み込めませんでした。' : "Couldn't load the list."}{' '}
           <button type="button" className="clear" onClick={refresh}>{ja ? '再読み込み' : 'Retry'}</button>
         </p>
       )}
-      {sheet && list.length === 0 && (
+      {list && list.length === 0 && (
         <p className="count">{ja ? 'まだ募集はありません。下から最初の募集をどうぞ。' : 'No requests yet. Be the first, below.'}</p>
       )}
       <ul className="meetup-list">
-        {list.map((meetup) => (
-          <li key={meetup.id} className="meetup">
-            <div className="meetup-head">
-              <strong>{dateLabel(meetup.date, lang)}</strong>
-              <span className="meetup-time">{timeLabel(meetup.from, lang)}</span>
-              <span className={meetup.confirmed ? 'meta-chip hot' : 'meta-chip'}>
-                {meetup.confirmed ? (ja ? '確定' : 'Confirmed') : (ja ? '募集中' : 'Open')}
-              </span>
-            </div>
-            <p className="meetup-names">
-              <span className="count">{ja ? `${meetup.names.length}人` : `${meetup.names.length} in`}</span>
-              {meetup.names.join(' · ')}
-            </p>
-            {joining === meetup.id ? (
-              <form className="inline-form" onSubmit={(event) => join(event, meetup.id)}>
-                {nameInput(`join-${meetup.id}`)}
-                <button type="submit" className="primary-button" disabled={sending}>{ja ? '参加' : 'Join'}</button>
-              </form>
-            ) : (
-              <button type="button" className="chip" onClick={() => { setJoining(meetup.id); setNotice(null); }}>
-                {ja ? '参加する' : 'Join'}
-              </button>
-            )}
-          </li>
-        ))}
+        {(list ?? []).map((meetup) => {
+          const status = STATUS[meetup.status];
+          const myRequest = Boolean(mine[meetup.id]);
+          const myJoin = meetup.ids.slice(1).find((id) => mine[id]);
+          const open = meetup.status !== 'declined';
+          return (
+            <li key={meetup.id} className={open ? 'meetup' : 'meetup declined'}>
+              <div className="meetup-head">
+                <strong>{dateLabel(meetup.date, lang)}</strong>
+                <span className="meetup-time">{timeLabel(meetup.from, lang)}</span>
+                <span className={status.className}>{ja ? status.ja : status.en}</span>
+              </div>
+              <p className="meetup-names">
+                <span className="count">{ja ? `${meetup.names.length}人` : `${meetup.names.length} in`}</span>
+                {meetup.names.join(' · ')}
+              </p>
+              {joining === meetup.id ? (
+                <form className="inline-form" onSubmit={(event) => join(event, meetup)}>
+                  {nameInput(`join-${meetup.id}`)}
+                  <button type="submit" className="primary-button" disabled={busy}>{ja ? '参加' : 'Join'}</button>
+                </form>
+              ) : (
+                <div className="meetup-actions">
+                  {open && !myRequest && !myJoin && (
+                    <button type="button" className="chip" onClick={() => { setJoining(meetup.id); setNotice(null); }}>
+                      {ja ? '参加する' : 'Join'}
+                    </button>
+                  )}
+                  {myRequest && open && twoTap(`cancel:${meetup.id}`, { ja: '募集を取り消す', en: 'Cancel request' }, () =>
+                    send(
+                      { action: 'cancel', id: meetup.id, key: mine[meetup.id].key },
+                      { ja: '募集を取り消しました。', en: 'Request cancelled.' },
+                      { what: 'cancel', date: meetup.date, from: meetup.from, name: meetup.names[0] },
+                    ))}
+                  {myJoin && open && twoTap(`leave:${myJoin}`, { ja: '参加をやめる', en: 'Leave' }, () =>
+                    send(
+                      { action: 'cancel', id: myJoin, key: mine[myJoin].key },
+                      { ja: '参加をやめました。', en: "You've left." },
+                      { what: 'leave', date: meetup.date, from: meetup.from, name: meetup.names[meetup.ids.indexOf(myJoin)], with: meetup.names[0] },
+                    ))}
+                  {admin && meetup.status !== 'ok' && (
+                    <button type="button" className="chip owner" disabled={busy} onClick={() => ownerAction('approve', meetup.id, admin)}>
+                      {ja ? '承認' : 'Approve'}
+                    </button>
+                  )}
+                  {admin && meetup.status !== 'declined' && (
+                    <button type="button" className="chip owner" disabled={busy} onClick={() => ownerAction('decline', meetup.id, admin)}>
+                      {ja ? '見送り' : 'Decline'}
+                    </button>
+                  )}
+                  {admin && twoTap(`remove:${meetup.id}`, { ja: '削除', en: 'Remove' }, () => ownerAction('remove', meetup.id, admin))}
+                </div>
+              )}
+            </li>
+          );
+        })}
       </ul>
 
       <h2>{ja ? '新しく募集' : 'New request'}</h2>
@@ -217,7 +337,7 @@ export default function Meetups() {
         <label className="chips-label" htmlFor="request-name">{ja ? 'ニックネーム（サイトに表示されます）' : 'Nickname (shown on this page)'}</label>
         <div className="inline-form">
           {nameInput('request-name')}
-          <button type="submit" className="primary-button" disabled={sending}>{ja ? '募集する' : 'Send'}</button>
+          <button type="submit" className="primary-button" disabled={busy}>{busy ? '…' : ja ? '募集する' : 'Send'}</button>
         </div>
       </form>
     </div>

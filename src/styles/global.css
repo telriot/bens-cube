@@ -11,6 +11,8 @@
   --chip: rgb(255 255 255 / 0.08);
   --chip-on: #90caf9;
   --chip-on-fg: rgb(0 0 0 / 0.87);
+  --error: #e57373;
+  --error-soft: rgb(229 115 115 / 0.16);
   --shadow: 0 2px 1px -1px rgb(0 0 0 / 0.2), 0 1px 1px 0 rgb(0 0 0 / 0.14), 0 1px 3px 0 rgb(0 0 0 / 0.12);
   --header-h: 52px;
   --tabs-h: calc(58px + env(safe-area-inset-bottom));
@@ -288,6 +290,7 @@ h3 { line-height: 1.4; }
 .meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
 .meta-chip { padding: 2px 10px; border-radius: 999px; background: var(--chip); color: var(--muted); font-size: 0.78rem; font-weight: 600; white-space: nowrap; }
 .meta-chip.hot { background: var(--accent-soft); color: var(--accent); }
+.meta-chip.declined { background: var(--error-soft); color: var(--error); }
 .mode ol, .mode ul { padding-left: 1.4em; margin: 8px 0; }
 .mode li { margin: 4px 0; }
 .mode li::marker { color: var(--muted); font-weight: 600; }
@@ -302,7 +305,9 @@ h3 { line-height: 1.4; }
   display: grid; gap: 6px; padding: 12px 16px 14px;
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
 }
-.meetup > .chip { justify-self: start; }
+.meetup.declined { opacity: 0.6; }
+.meetup-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.meetup-actions:empty { display: none; }
 .meetup-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
 .meetup-head strong { font-size: 1.1rem; }
 .meetup-time { font-variant-numeric: tabular-nums; }
@@ -311,6 +316,8 @@ h3 { line-height: 1.4; }
 .request-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 12px 16px 16px; }
 .request-form .chips-label { margin: 6px 0 0; }
 .chip:disabled { opacity: 0.35; cursor: default; }
+.chip.owner { border-color: var(--accent); color: var(--accent); }
+.chip.danger { background: var(--error-soft); border-color: var(--error); color: var(--error); }
 .hint { margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--accent-soft); font-size: 0.9rem; }
 .inline-form { display: flex; gap: 8px; }
 .text-input {
@@ -326,6 +333,7 @@ h3 { line-height: 1.4; }
 .primary-button:disabled { opacity: 0.5; cursor: default; }
 .notice { margin: 8px 0; padding: 10px 14px; border-radius: 10px; background: var(--chip); }
 .notice.ok { background: var(--accent-soft); color: var(--fg); }
+.notice.owner { border: 1px solid var(--accent); background: none; font-size: 0.9rem; }
 
 /* Combos */
 .combos { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; counter-reset: combo; }
