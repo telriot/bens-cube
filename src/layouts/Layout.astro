@@ -18,6 +18,8 @@ const nav = [
   { href: `${base}/`, ja: 'ホーム', en: 'Home', icon: ICONS.home },
   { href: `${base}/cards/`, ja: 'カード', en: 'Cards', icon: ICONS.cards },
   { href: `${base}/primer/`, ja: '入門', en: 'Primer', icon: ICONS.primer },
+  // Not in the phone tab bar (full at six): reached from the home page and the primer.
+  { href: `${base}/decks/`, ja: 'デッキ例', en: 'Decks', icon: ICONS.decks, tab: false },
   { href: `${base}/combos/`, ja: 'コンボ', en: 'Combos', icon: ICONS.combos },
   { href: `${base}/play/`, ja: '遊び方', en: 'Play', icon: ICONS.play },
   { href: `${base}/meetups/`, ja: '募集', en: 'Meetups', icon: ICONS.meetups },
@@ -77,7 +79,7 @@ const description = "「Ben's Cube」の日本語ガイド。全カードの日�
       <slot />
     </main>
     <nav class="tab-bar" aria-label="Main">
-      {nav.map((item) => (
+      {nav.filter((item) => item.tab !== false).map((item) => (
         <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true" set:html={item.icon} />
           <span class="l-ja">{item.ja}</span><span class="l-en">{item.en}</span>

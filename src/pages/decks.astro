@@ -1,0 +1,12 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Decks from '../components/Decks.tsx';
+---
+
+<Layout titleJa="デッキ例" titleEn="Example decks" wide>
+  <p class="guide-lead">
+    <span class="l-ja">全カードから自由に選べた場合の40枚デッキの例です。実際のドラフトでは一部しか取れないので、形の参考にしてください。まだ対戦では試していません。</span>
+    <span class="l-en">Example 40-card decks, as if you could pick from the whole cube. In a real draft you'll get only some of these cards, so use them as a guide to the shape of a deck. They haven't been tested in play yet.</span>
+  </p>
+  <Decks client:load />
+</Layout>

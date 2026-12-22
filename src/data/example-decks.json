@@ -1,0 +1,379 @@
+[
+  {
+    "pair": "WU",
+    "id": "tempo",
+    "plan": { "ja": "フラッシュ・テンポ", "en": "Flash tempo" },
+    "lands": ["Hallowed Fountain", "Seachrome Coast", "Flooded Strand", "Prismatic Vista"],
+    "basics": { "Plains": 5, "Island": 7 },
+    "spells": {
+      "creature": ["Phelia, Exuberant Shepherd", "Snapcaster Mage", "Brazen Borrower", "Glen Elendra Guardian", "Tishana's Tidebinder", "Vendilion Clique", "Palace Jailer", "Restoration Angel", "Mulldrifter", "Solitude"],
+      "counter": ["Stern Scolding", "Counterspell", "Mana Leak", "Remand"],
+      "removal": ["Path to Exile", "Swords to Plowshares", "The Wandering Emperor", "Fractured Identity"],
+      "draw": ["Ponder", "Preordain", "Reprieve", "Stock Up"],
+      "other": ["Ephemerate", "Jace, the Mind Sculptor"]
+    },
+    "backups": {
+      "creature": ["Tamiyo, Inquisitive Student", "Jace, Vryn's Prodigy", "Malcolm, Alluring Scoundrel", "Ajani, Nacatl Pariah"],
+      "counter": ["Spell Pierce", "Miscalculation"],
+      "removal": ["Dismember", "Balance", "Supreme Verdict", "Erode"],
+      "draw": ["Brainstorm", "Occult Epiphany", "Skullclamp", "Smuggler's Copter"]
+    }
+  },
+  {
+    "pair": "WU",
+    "id": "control",
+    "plan": { "ja": "コントロール", "en": "Control" },
+    "lands": ["Hallowed Fountain", "Seachrome Coast", "Flooded Strand", "Prismatic Vista"],
+    "basics": { "Plains": 5, "Island": 8 },
+    "spells": {
+      "creature": ["Snapcaster Mage", "Brazen Borrower", "Palace Jailer", "Mulldrifter", "Solitude"],
+      "counter": ["Spell Pierce", "Counterspell", "Mana Leak", "Remand"],
+      "removal": ["Path to Exile", "Swords to Plowshares", "Balance", "Supreme Verdict", "The Wandering Emperor", "Fractured Identity"],
+      "draw": ["Brainstorm", "Occult Epiphany", "Ponder", "Preordain", "Reprieve", "Stock Up"],
+      "other": ["Lingering Souls", "Jace, the Mind Sculptor"]
+    },
+    "backups": {
+      "creature": ["Tamiyo, Inquisitive Student", "Ajani, Nacatl Pariah", "Vendilion Clique", "Tishana's Tidebinder"],
+      "counter": ["Miscalculation", "Stern Scolding"],
+      "removal": ["Erode", "Sheltered by Ghosts"],
+      "draw": ["Skullclamp"]
+    }
+  },
+  {
+    "pair": "UB",
+    "id": "tempo",
+    "plan": { "ja": "墓地テンポ", "en": "Graveyard tempo" },
+    "lands": ["Darkslick Shores", "Watery Grave", "Polluted Delta", "Prismatic Vista"],
+    "basics": { "Island": 7, "Swamp": 5 },
+    "spells": {
+      "creature": ["Tamiyo, Inquisitive Student", "Deep-Cavern Bat", "Psychic Frog", "Snapcaster Mage", "Tenacious Underdog", "Barrowgoyf", "Brazen Borrower", "Ertai Resurrected", "Sphinx of False Conclusions", "Shriekmaw"],
+      "counter": ["Stern Scolding", "Counterspell", "Mana Leak", "Remand"],
+      "removal": ["Fatal Push", "Bitter Triumph", "Dismember"],
+      "draw": ["Brainstorm", "Ponder", "Preordain", "Stock Up"],
+      "other": ["Inquisition of Kozilek", "Thoughtseize", "Jace, the Mind Sculptor"]
+    },
+    "backups": {
+      "creature": ["Emperor of Bones", "Metamorphosis Fanatic", "Jace, Vryn's Prodigy", "Malcolm, Alluring Scoundrel"],
+      "counter": ["Spell Pierce", "Miscalculation"],
+      "removal": ["Cut Down", "Count Dracula", "Bloodchief's Thirst"],
+      "draw": ["Occult Epiphany", "Skullclamp"]
+    }
+  },
+  {
+    "pair": "UB",
+    "id": "control",
+    "plan": { "ja": "ドロー・ゴー", "en": "Draw-go control" },
+    "lands": ["Darkslick Shores", "Watery Grave", "Polluted Delta", "Prismatic Vista"],
+    "basics": { "Island": 7, "Swamp": 6 },
+    "spells": {
+      "creature": ["Psychic Frog", "Snapcaster Mage", "Murderous Rider", "Ertai Resurrected", "Sphinx of False Conclusions", "Shriekmaw"],
+      "counter": ["Spell Pierce", "Counterspell", "Mana Leak", "Remand"],
+      "removal": ["Cut Down", "Fatal Push", "Bitter Triumph", "Dismember", "Count Dracula"],
+      "draw": ["Brainstorm", "Occult Epiphany", "Ponder", "Preordain", "Stock Up"],
+      "other": ["Inquisition of Kozilek", "Thoughtseize", "Jace, the Mind Sculptor"]
+    },
+    "backups": {
+      "creature": ["Tamiyo, Inquisitive Student", "Barrowgoyf", "Malcolm, Alluring Scoundrel", "Brazen Borrower"],
+      "counter": ["Miscalculation", "Stern Scolding"],
+      "removal": ["Bloodchief's Thirst"]
+    }
+  },
+  {
+    "pair": "BR",
+    "id": "aggro",
+    "plan": { "ja": "アグロ", "en": "Aggro" },
+    "lands": ["Blackcleave Cliffs", "Blood Crypt", "Bloodstained Mire", "Prismatic Vista"],
+    "basics": { "Swamp": 4, "Mountain": 8 },
+    "spells": {
+      "creature": ["Dragon's Rage Channeler", "Kellan, Planar Trailblazer", "Knight of the Ebon Legion", "Zidane Tribal", "Caustic Bronco", "Deep-Cavern Bat", "Emperor of Bones", "Inti, Seneschal of the Sun", "Kari Zev, Skyship Raider", "Barrowgoyf", "Bonecrusher Giant", "Seasoned Pyromancer", "Headliner Scarlett", "Pyrogoyf", "Fury"],
+      "removal": ["Burst Lightning", "Chain Lightning", "Fatal Push", "Lightning Bolt", "Bitter Triumph", "Kolaghan's Command", "Chandra, Torch of Defiance"],
+      "draw": ["Fable of the Mirror-Breaker"],
+      "other": ["Thoughtseize"]
+    },
+    "backups": {
+      "creature": ["Fear of Missing Out", "Laelia, the Blade Reforged", "Dark Confidant", "Shriekmaw"],
+      "removal": ["Cut Down", "Flame Slash", "Dreadbore"],
+      "draw": ["Smuggler's Copter", "Skullclamp"],
+      "other": ["Monstrous Rage"]
+    }
+  },
+  {
+    "pair": "BR",
+    "id": "midrange",
+    "plan": { "ja": "除去ミッドレンジ", "en": "Removal midrange" },
+    "lands": ["Blackcleave Cliffs", "Blood Crypt", "Bloodstained Mire", "Prismatic Vista"],
+    "basics": { "Swamp": 7, "Mountain": 6 },
+    "spells": {
+      "creature": ["Zidane Tribal", "Deep-Cavern Bat", "Inti, Seneschal of the Sun", "Barrowgoyf", "Bonecrusher Giant", "Murderous Rider", "Seasoned Pyromancer", "Pyrogoyf", "Ravenous Chupacabra", "Fury", "Shriekmaw"],
+      "removal": ["Fatal Push", "Lightning Bolt", "Bitter Triumph", "Dreadbore", "Kolaghan's Command", "Chandra, Torch of Defiance"],
+      "draw": ["Skullclamp", "Smuggler's Copter", "Fable of the Mirror-Breaker"],
+      "other": ["Inquisition of Kozilek", "Reanimate", "Thoughtseize"]
+    },
+    "backups": {
+      "creature": ["Fear of Missing Out", "Caustic Bronco", "Headliner Scarlett", "Dragon's Rage Channeler"],
+      "removal": ["Chain Lightning", "Cut Down", "Flame Slash", "Burst Lightning"]
+    }
+  },
+  {
+    "pair": "RG",
+    "id": "green",
+    "plan": { "ja": "モンスターズ", "en": "Monsters" },
+    "lands": ["Copperline Gorge", "Stomping Ground", "Wooded Foothills", "Prismatic Vista"],
+    "basics": { "Mountain": 4, "Forest": 8 },
+    "spells": {
+      "creature": ["Birds of Paradise", "Noble Hierarch", "Zidane Tribal", "Fanatic of Rhonas", "Leonard McCoy, Country Doctor", "Springheart Nantuko", "Tifa Lockhart", "Sentinel of the Nameless City", "Ursine Monstrosity", "Icetill Explorer", "Pyrogoyf", "Questing Beast", "Agonasaur Rex", "Fury", "Nova Hellkite", "Titania, Protector of Argoth"],
+      "removal": ["Chain Lightning", "Lightning Bolt", "Primal Might", "Minsc & Boo, Timeless Heroes"],
+      "draw": ["Skullclamp", "Once Upon a Time"],
+      "other": ["Court of Garenbrig", "Nissa, Ascended Animist"]
+    },
+    "backups": {
+      "creature": ["Baloth Prime", "Headliner Scarlett", "Laelia, the Blade Reforged", "Sylvan Safekeeper"],
+      "removal": ["Wrenn and Six", "Flame Slash", "Burst Lightning"],
+      "draw": ["Fable of the Mirror-Breaker", "Smuggler's Copter"]
+    }
+  },
+  {
+    "pair": "RG",
+    "id": "aggro",
+    "plan": { "ja": "強化＋トランプル", "en": "Pump and trample" },
+    "lands": ["Copperline Gorge", "Stomping Ground", "Wooded Foothills", "Prismatic Vista"],
+    "basics": { "Mountain": 7, "Forest": 5 },
+    "spells": {
+      "creature": ["Noble Hierarch", "Zidane Tribal", "Fear of Missing Out", "Inti, Seneschal of the Sun", "Leonard McCoy, Country Doctor", "Tifa Lockhart", "Bonecrusher Giant", "Laelia, the Blade Reforged", "Sentinel of the Nameless City", "Tireless Tracker", "Ursine Monstrosity", "Headliner Scarlett", "Pyrogoyf", "Questing Beast", "Fury"],
+      "removal": ["Chain Lightning", "Lightning Bolt", "Primal Might", "Wrenn and Six", "Chandra, Torch of Defiance", "Minsc & Boo, Timeless Heroes"],
+      "draw": ["Smuggler's Copter"],
+      "other": ["Monstrous Rage", "Court of Garenbrig"]
+    },
+    "backups": {
+      "creature": ["Birds of Paradise", "Sylvan Safekeeper", "Baloth Prime", "Nova Hellkite"],
+      "removal": ["Flame Slash", "Burst Lightning", "Chainsaw"],
+      "draw": ["Fable of the Mirror-Breaker", "Skullclamp", "Once Upon a Time"]
+    }
+  },
+  {
+    "pair": "GW",
+    "id": "aggro",
+    "plan": { "ja": "+1/+1カウンター", "en": "+1/+1 counters" },
+    "lands": ["Razorverge Thicket", "Temple Garden", "Windswept Heath", "Prismatic Vista"],
+    "basics": { "Forest": 4, "Plains": 8 },
+    "spells": {
+      "creature": ["Figure of Fable", "Guide of Souls", "Mother of Runes", "Ajani, Nacatl Pariah", "Leonard McCoy, Country Doctor", "Lion Sash", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Sentinel of the Nameless City", "Skyclave Apparition", "Okoye, Mighty and Adored", "Palace Jailer", "Questing Beast", "Solitude", "Steel Seraph"],
+      "removal": ["Erode", "Path to Exile", "Swords to Plowshares", "Sheltered by Ghosts", "The Wandering Emperor"],
+      "draw": ["Reprieve"],
+      "other": ["Ephemerate", "Court of Garenbrig", "Lingering Souls"]
+    },
+    "backups": {
+      "creature": ["Sylvan Safekeeper", "Noble Hierarch", "Elite Spellbinder", "Tireless Tracker"],
+      "removal": ["Primal Might"],
+      "draw": ["Smuggler's Copter", "Skullclamp", "Once Upon a Time"],
+      "other": ["Nissa, Ascended Animist"]
+    }
+  },
+  {
+    "pair": "GW",
+    "id": "green",
+    "plan": { "ja": "土地の生け贄", "en": "Land sacrifice" },
+    "lands": ["Razorverge Thicket", "Temple Garden", "Windswept Heath", "Prismatic Vista", "Strip Mine"],
+    "basics": { "Forest": 7, "Plains": 4 },
+    "spells": {
+      "creature": ["Birds of Paradise", "Mother of Runes", "Noble Hierarch", "Sylvan Safekeeper", "Leonard McCoy, Country Doctor", "Springheart Nantuko", "Courser of Kruphix", "Elite Spellbinder", "Eternal Witness", "Sentinel of the Nameless City", "Tireless Tracker", "Baloth Prime", "Icetill Explorer", "Okoye, Mighty and Adored", "Palace Jailer", "Questing Beast", "Solitude", "Titania, Protector of Argoth"],
+      "removal": ["Path to Exile", "Swords to Plowshares", "Balance"],
+      "draw": ["Once Upon a Time"],
+      "other": ["Ephemerate", "Court of Garenbrig"]
+    },
+    "backups": {
+      "creature": ["Fanatic of Rhonas", "Luminarch Aspirant", "Ajani, Nacatl Pariah", "Figure of Fable"],
+      "removal": ["The Wandering Emperor", "Erode", "Sheltered by Ghosts", "Primal Might"],
+      "draw": ["Skullclamp", "Smuggler's Copter", "Reprieve"],
+      "other": ["Nissa, Ascended Animist"]
+    }
+  },
+  {
+    "pair": "WB",
+    "id": "aggro",
+    "plan": { "ja": "小型アグロ", "en": "Small aggro" },
+    "lands": ["Concealed Courtyard", "Godless Shrine", "Marsh Flats", "Prismatic Vista"],
+    "basics": { "Plains": 8, "Swamp": 4 },
+    "spells": {
+      "creature": ["Guide of Souls", "Knight of the Ebon Legion", "Mother of Runes", "Adanto Vanguard", "Ajani, Nacatl Pariah", "Deep-Cavern Bat", "Emperor of Bones", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Barrowgoyf", "Elite Spellbinder", "Skyclave Apparition", "Palace Jailer", "Shriekmaw", "Solitude"],
+      "removal": ["Cut Down", "Fatal Push", "Path to Exile", "Swords to Plowshares", "Bitter Triumph", "The Wandering Emperor"],
+      "draw": ["Reprieve"],
+      "other": ["Thoughtseize", "Lingering Souls"]
+    },
+    "backups": {
+      "creature": ["Caustic Bronco", "Dark Confidant", "Blade Splicer", "Overlord of the Mistmoors"],
+      "removal": ["Balance", "Erode", "Sheltered by Ghosts"],
+      "draw": ["Skullclamp", "Smuggler's Copter"],
+      "other": ["Reanimate", "Ephemerate"]
+    }
+  },
+  {
+    "pair": "WB",
+    "id": "midrange",
+    "plan": { "ja": "ハンデス・ミッドレンジ", "en": "Hand attack midrange" },
+    "lands": ["Concealed Courtyard", "Godless Shrine", "Marsh Flats", "Prismatic Vista"],
+    "basics": { "Plains": 7, "Swamp": 6 },
+    "spells": {
+      "creature": ["Ajani, Nacatl Pariah", "Deep-Cavern Bat", "Luminarch Aspirant", "Barrowgoyf", "Blade Splicer", "Cloak and Dagger, Entwined", "Elite Spellbinder", "Murderous Rider", "Palace Jailer", "Ravenous Chupacabra", "Solitude", "Overlord of the Mistmoors"],
+      "removal": ["Fatal Push", "Swords to Plowshares", "Bitter Triumph", "Count Dracula", "The Wandering Emperor"],
+      "draw": ["Skullclamp", "Reprieve", "Smuggler's Copter"],
+      "other": ["Inquisition of Kozilek", "Thoughtseize", "Lingering Souls"]
+    },
+    "backups": {
+      "creature": ["Mother of Runes", "Phelia, Exuberant Shepherd", "Dark Confidant", "Emperor of Bones"],
+      "removal": ["Cut Down", "Path to Exile", "Erode"],
+      "other": ["Ephemerate"]
+    }
+  },
+  {
+    "pair": "UR",
+    "id": "tempo",
+    "plan": { "ja": "呪文テンポ", "en": "Spells tempo" },
+    "lands": ["Spirebluff Canal", "Steam Vents", "Scalding Tarn", "Prismatic Vista"],
+    "basics": { "Island": 6, "Mountain": 6 },
+    "spells": {
+      "creature": ["Dragon's Rage Channeler", "Tamiyo, Inquisitive Student", "Zidane Tribal", "Snapcaster Mage", "Brazen Borrower", "Laelia, the Blade Reforged", "Seasoned Pyromancer", "Headliner Scarlett", "Pyrogoyf", "Fury"],
+      "counter": ["Stern Scolding", "Counterspell", "Mana Leak", "Remand"],
+      "removal": ["Burst Lightning", "Chain Lightning", "Lightning Bolt", "Chandra, Torch of Defiance"],
+      "draw": ["Ponder", "Preordain", "Expressive Iteration", "Fable of the Mirror-Breaker", "Stock Up"],
+      "other": ["Jace, the Mind Sculptor"]
+    },
+    "backups": {
+      "creature": ["Jace, Vryn's Prodigy", "Malcolm, Alluring Scoundrel", "Inti, Seneschal of the Sun", "Tishana's Tidebinder"],
+      "counter": ["Spell Pierce", "Miscalculation"],
+      "removal": ["Flame Slash", "Dismember", "Flame of Anor", "Firebolt"],
+      "draw": ["Brainstorm", "Occult Epiphany", "Skullclamp", "Smuggler's Copter"]
+    }
+  },
+  {
+    "pair": "UR",
+    "id": "control",
+    "plan": { "ja": "火力コントロール", "en": "Burn control" },
+    "lands": ["Spirebluff Canal", "Steam Vents", "Scalding Tarn", "Prismatic Vista"],
+    "basics": { "Island": 7, "Mountain": 6 },
+    "spells": {
+      "creature": ["Tamiyo, Inquisitive Student", "Snapcaster Mage", "Bonecrusher Giant", "Brazen Borrower", "Pyrogoyf", "Fury"],
+      "counter": ["Spell Pierce", "Counterspell", "Mana Leak", "Remand"],
+      "removal": ["Burst Lightning", "Chain Lightning", "Flame Slash", "Lightning Bolt", "Flame of Anor", "Chandra, Torch of Defiance"],
+      "draw": ["Brainstorm", "Occult Epiphany", "Preordain", "Expressive Iteration", "Fable of the Mirror-Breaker", "Stock Up"],
+      "other": ["Jace, the Mind Sculptor"]
+    },
+    "backups": {
+      "creature": ["Dragon's Rage Channeler", "Jace, Vryn's Prodigy", "Laelia, the Blade Reforged", "Inti, Seneschal of the Sun"],
+      "counter": ["Miscalculation", "Stern Scolding"],
+      "removal": ["Firebolt", "Chainsaw"],
+      "draw": ["Skullclamp", "Ponder", "Smuggler's Copter"]
+    }
+  },
+  {
+    "pair": "BG",
+    "id": "midrange",
+    "plan": { "ja": "ゴイフ・ミッドレンジ", "en": "Goyf midrange" },
+    "lands": ["Blooming Marsh", "Overgrown Tomb", "Verdant Catacombs", "Prismatic Vista"],
+    "basics": { "Swamp": 8, "Forest": 5 },
+    "spells": {
+      "creature": ["Deathrite Shaman", "Deep-Cavern Bat", "Emperor of Bones", "Scavenging Ooze", "Tarmogoyf", "Barrowgoyf", "Eternal Witness", "Murderous Rider", "Tireless Tracker", "Questing Beast", "Ravenous Chupacabra", "Shriekmaw"],
+      "removal": ["Cut Down", "Fatal Push", "Assassin's Trophy", "Bitter Triumph", "Dismember", "Count Dracula"],
+      "draw": ["Skullclamp", "Once Upon a Time", "Smuggler's Copter"],
+      "other": ["Inquisition of Kozilek", "Thoughtseize"]
+    },
+    "backups": {
+      "creature": ["Noble Hierarch", "Leonard McCoy, Country Doctor", "Birds of Paradise"],
+      "removal": ["Bloodchief's Thirst", "Primal Might"],
+      "other": ["Nissa, Ascended Animist"]
+    }
+  },
+  {
+    "pair": "BG",
+    "id": "green",
+    "plan": { "ja": "土地バリュー", "en": "Lands value" },
+    "lands": ["Blooming Marsh", "Overgrown Tomb", "Verdant Catacombs", "Prismatic Vista", "Strip Mine"],
+    "basics": { "Swamp": 4, "Forest": 7 },
+    "spells": {
+      "creature": ["Birds of Paradise", "Deathrite Shaman", "Noble Hierarch", "Fanatic of Rhonas", "Leonard McCoy, Country Doctor", "Scavenging Ooze", "Barrowgoyf", "Courser of Kruphix", "Eternal Witness", "Sentinel of the Nameless City", "Six", "Tireless Tracker", "Ursine Monstrosity", "Icetill Explorer", "Questing Beast", "Titania, Protector of Argoth"],
+      "removal": ["Cut Down", "Fatal Push", "Assassin's Trophy", "Bitter Triumph"],
+      "draw": ["Skullclamp", "Once Upon a Time"],
+      "other": ["Inquisition of Kozilek", "Court of Garenbrig"]
+    },
+    "backups": {
+      "creature": ["Springheart Nantuko", "Deep-Cavern Bat", "Shriekmaw", "Sylvan Safekeeper"],
+      "removal": ["Count Dracula", "Bloodchief's Thirst", "Primal Might"],
+      "draw": ["Smuggler's Copter"],
+      "other": ["Thoughtseize", "Nissa, Ascended Animist"]
+    }
+  },
+  {
+    "pair": "RW",
+    "id": "aggro",
+    "plan": { "ja": "火力アグロ", "en": "Burn aggro" },
+    "lands": ["Inspiring Vantage", "Sacred Foundry", "Arid Mesa", "Prismatic Vista"],
+    "basics": { "Mountain": 6, "Plains": 6 },
+    "spells": {
+      "creature": ["Figure of Destiny", "Mother of Runes", "Zidane Tribal", "Adanto Vanguard", "Ajani, Nacatl Pariah", "Kari Zev, Skyship Raider", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Bonecrusher Giant", "Laelia, the Blade Reforged", "Phlage, Titan of Fire's Fury", "Seasoned Pyromancer", "Skyclave Apparition", "Pyrogoyf", "Fury", "Solitude"],
+      "removal": ["Burst Lightning", "Chain Lightning", "Lightning Bolt", "Path to Exile", "Swords to Plowshares", "The Wandering Emperor"],
+      "draw": ["Reprieve"],
+      "other": ["Monstrous Rage"]
+    },
+    "backups": {
+      "creature": ["Guide of Souls", "Inti, Seneschal of the Sun", "Palace Jailer", "Headliner Scarlett"],
+      "removal": ["Balance", "Flame Slash", "Erode"],
+      "draw": ["Fable of the Mirror-Breaker", "Smuggler's Copter", "Skullclamp"]
+    }
+  },
+  {
+    "pair": "RW",
+    "id": "midrange",
+    "plan": { "ja": "ミッドレンジ・バリュー", "en": "Midrange value" },
+    "lands": ["Inspiring Vantage", "Sacred Foundry", "Arid Mesa", "Prismatic Vista"],
+    "basics": { "Mountain": 6, "Plains": 7 },
+    "spells": {
+      "creature": ["Zidane Tribal", "Ajani, Nacatl Pariah", "Bonecrusher Giant", "Elite Spellbinder", "Phlage, Titan of Fire's Fury", "Seasoned Pyromancer", "Skyclave Apparition", "Palace Jailer", "Pyrogoyf", "Fury", "Solitude"],
+      "removal": ["Burst Lightning", "Chain Lightning", "Lightning Bolt", "Path to Exile", "Swords to Plowshares", "Chandra, Torch of Defiance", "The Wandering Emperor"],
+      "draw": ["Skullclamp", "Reprieve", "Fable of the Mirror-Breaker"],
+      "other": ["Ephemerate", "Lingering Souls"]
+    },
+    "backups": {
+      "creature": ["Inti, Seneschal of the Sun", "Phelia, Exuberant Shepherd", "Guide of Souls", "Headliner Scarlett"],
+      "removal": ["Flame Slash", "Erode", "Sheltered by Ghosts"],
+      "draw": ["Smuggler's Copter"]
+    }
+  },
+  {
+    "pair": "GU",
+    "id": "tempo",
+    "plan": { "ja": "フラッシュ・テンポ", "en": "Flash tempo" },
+    "lands": ["Botanical Sanctum", "Breeding Pool", "Misty Rainforest", "Prismatic Vista"],
+    "basics": { "Forest": 4, "Island": 8 },
+    "spells": {
+      "creature": ["Noble Hierarch", "Tamiyo, Inquisitive Student", "Jace, Vryn's Prodigy", "Snapcaster Mage", "Brazen Borrower", "Glen Elendra Guardian", "Nadu, Winged Wisdom", "Tishana's Tidebinder", "Uro, Titan of Nature's Wrath", "Vendilion Clique", "Phyrexian Metamorph", "Questing Beast", "Mulldrifter"],
+      "counter": ["Stern Scolding", "Counterspell", "Mana Leak", "Remand"],
+      "removal": ["Primal Might", "Dismember"],
+      "draw": ["Ponder", "Preordain", "Once Upon a Time", "Stock Up"],
+      "other": ["Jace, the Mind Sculptor"]
+    },
+    "backups": {
+      "creature": ["Malcolm, Alluring Scoundrel", "Leonard McCoy, Country Doctor", "Springheart Nantuko", "Sylvan Safekeeper"],
+      "counter": ["Spell Pierce", "Miscalculation"],
+      "draw": ["Brainstorm", "Occult Epiphany", "Skullclamp", "Smuggler's Copter"]
+    }
+  },
+  {
+    "pair": "GU",
+    "id": "green",
+    "plan": { "ja": "ナドゥ・エンジン", "en": "Nadu engine" },
+    "lands": ["Botanical Sanctum", "Breeding Pool", "Misty Rainforest", "Prismatic Vista"],
+    "basics": { "Forest": 8, "Island": 4 },
+    "spells": {
+      "creature": ["Birds of Paradise", "Noble Hierarch", "Sylvan Safekeeper", "Tamiyo, Inquisitive Student", "Fanatic of Rhonas", "Leonard McCoy, Country Doctor", "Springheart Nantuko", "Brazen Borrower", "Eternal Witness", "Nadu, Winged Wisdom", "Tireless Tracker", "Uro, Titan of Nature's Wrath", "Vendilion Clique", "Baloth Prime", "Phyrexian Metamorph", "Mulldrifter", "Titania, Protector of Argoth"],
+      "counter": ["Mana Leak"],
+      "removal": ["Primal Might", "Dismember"],
+      "draw": ["Skullclamp", "Once Upon a Time"],
+      "other": ["Court of Garenbrig", "Jace, the Mind Sculptor"]
+    },
+    "backups": {
+      "creature": ["Questing Beast", "Sentinel of the Nameless City", "Snapcaster Mage", "Phantasmal Image"],
+      "counter": ["Remand", "Counterspell", "Miscalculation", "Spell Pierce"],
+      "draw": ["Stock Up", "Ponder", "Occult Epiphany", "Smuggler's Copter"]
+    }
+  }
+]

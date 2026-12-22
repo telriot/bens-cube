@@ -5,6 +5,7 @@ import { renderMarkdown, splitPairs, splitPrimer } from '../lib/primer';
 import ja from '../primer/primer-ja.md?raw';
 import en from '../primer/primer-en.md?raw';
 
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const versions = (
   [
     ['ja', ja, 'primer-ja.md'],
@@ -51,6 +52,9 @@ const icons = (key: string) => [...key].map((symbol) => `<img class="ms" src="${
               <div set:html={text.html} />
             </div>
           ))}
+          <p class="deck-link">
+            <a href={`${base}/decks/#${section.key.toLowerCase()}`}><span class="l-ja">デッキ例を見る</span><span class="l-en">See example decks</span></a>
+          </p>
         </section>
       ))}
       {versions.map((version) => <div class={`l-${version.lang}`} set:html={version.outro} />)}
