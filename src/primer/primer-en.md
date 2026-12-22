@@ -47,7 +47,7 @@
 *Gold cards: [[Lingering Souls]], [[Cloak and Dagger, Entwined]]*
 
 - **Tokens + [[Skullclamp]]**: [[Lingering Souls]], [[Woe Strider]], [[Blade Splicer]], [[Overlord of the Mistmoors]].
-- **Hand attack midrange**: [[Thoughtseize]], [[Inquisition of Kozilek]], [[Cloak and Dagger, Entwined]], [[Elite Spellbinder]], cheap removal.
+- **Hand attack midrange**: [[Thoughtseize]], [[Inquisition of Kozilek]], [[Grief]], [[Cloak and Dagger, Entwined]], [[Elite Spellbinder]], cheap removal.
 - **Small aggro**: [[Adanto Vanguard]], [[Mother of Runes]], [[Luminarch Aspirant]], [[Knight of the Ebon Legion]], [[Deep-Cavern Bat]], [[Guide of Souls]].
 
 ### {U}{R} Blue-red
@@ -90,11 +90,10 @@
 | [[Nadu, Winged Wisdom]] + repeatable targeting | Each creature you target gives a card or a land, twice per creature per turn. Free or cheap sources: [[Sylvan Safekeeper]], [[Skullclamp]]'s equip, [[Mother of Runes]], [[Rhys, the Evermore]], [[Luminarch Aspirant]], [[Okoye, Mighty and Adored]], [[Court of Garenbrig]], [[Lion Sash]], [[Minsc & Boo, Timeless Heroes]]'s +1, [[Sentinel of the Nameless City]]'s Map. |
 | [[Nadu, Winged Wisdom]] + [[Leonard McCoy, Country Doctor]] | A land from [[Nadu, Winged Wisdom]] triggers [[Leonard McCoy, Country Doctor]]'s landfall, which targets a creature, which triggers [[Nadu, Winged Wisdom]] again. |
 | [[Nadu, Winged Wisdom]] + [[Sylvan Safekeeper]] + [[Titania, Protector of Argoth]] or [[Baloth Prime]] | Each sacrificed land targets a creature (a card or land from [[Nadu, Winged Wisdom]]) and makes a token, which is another creature to target. |
-| [[Yawgmoth, Thran Physician]] + [[Forsaken Miner]] | Sacrifice [[Forsaken Miner]] to draw and put a -1/-1 counter on an opposing creature. That is a crime, so pay {B} and [[Forsaken Miner]] returns. Repeat while you have black mana. |
-| [[Ephemerate]] or [[Restoration Angel]] + evoked [[Solitude]], [[Fury]], [[Shriekmaw]] or [[Mulldrifter]] | Blink in response to the evoke sacrifice: the creature stays and its enter trigger happens twice. |
+| [[Ephemerate]] or [[Restoration Angel]] + evoked [[Solitude]], [[Grief]], [[Fury]], [[Shriekmaw]] or [[Mulldrifter]] | Blink in response to the evoke sacrifice: the creature stays and its enter trigger happens twice. |
 | [[Phelia, Exuberant Shepherd]] + [[Overlord of the Mistmoors]] or [[Overlord of the Boilerbilges]] cast for its impending cost | [[Phelia, Exuberant Shepherd]]'s attack exiles your impending Overlord. It returns at end of turn as a full creature, with its enter trigger again. ([[Ephemerate]] and [[Restoration Angel]] can't: an impending Overlord isn't a creature.) |
-| [[Reanimate]] + [[Solitude]], [[Fury]], [[Shriekmaw]], [[Mulldrifter]], [[Harvester of Misery]] or [[Agonasaur Rex]] | Evoke, discard ([[Bitter Triumph]], [[Psychic Frog]], [[Harvester of Misery]]'s own ability) or cycle them on turns 1–2, then [[Reanimate]] for a second trigger and a body. |
-| [[Emperor of Bones]] + any +1/+1 counter source | Every counter from [[Luminarch Aspirant]], [[Okoye, Mighty and Adored]], [[Court of Garenbrig]], [[Leonard McCoy, Country Doctor]], [[Minsc & Boo, Timeless Heroes]] or [[Yawgmoth, Thran Physician]]'s proliferate brings back the creature it exiled. [[Rhys, the Evermore]] removes its counters so it can adapt again. |
+| [[Reanimate]] + [[Solitude]], [[Grief]], [[Fury]], [[Shriekmaw]], [[Mulldrifter]], [[Harvester of Misery]] or [[Agonasaur Rex]] | Evoke, discard ([[Bitter Triumph]], [[Psychic Frog]], [[Harvester of Misery]]'s own ability) or cycle them on turns 1–2, then [[Reanimate]] for a second trigger and a body. |
+| [[Emperor of Bones]] + any +1/+1 counter source | Every counter from [[Luminarch Aspirant]], [[Okoye, Mighty and Adored]], [[Court of Garenbrig]], [[Leonard McCoy, Country Doctor]] or [[Minsc & Boo, Timeless Heroes]] brings back the creature it exiled. [[Rhys, the Evermore]] removes its counters so it can adapt again. |
 | [[Fable of the Mirror-Breaker]] (flipped) + [[Ravenous Chupacabra]], [[Fury]], [[Shriekmaw]] or [[Mulldrifter]] | A hasty copy every turn: a kill, 4 damage or two cards each turn. |
 | [[Eternal Witness]] + [[Ephemerate]] | The rebound blinks [[Eternal Witness]], which returns [[Ephemerate]] to hand. One mana every two turns for a blink and a card back. |
 | [[Brainstorm]], [[Ponder]] or [[Jace, the Mind Sculptor]] + [[Metamorphosis Fanatic]] | Put [[Metamorphosis Fanatic]] on top and draw it next turn: a 2-mana miracle that returns a creature with lifelink. |

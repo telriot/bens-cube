@@ -2839,9 +2839,9 @@
  },
  {
   "index": 103,
-  "nameEn": "Yawgmoth, Thran Physician",
+  "nameEn": "Grief",
   "aliases": [],
-  "nameJa": "スランの医師、ヨーグモス",
+  "nameJa": "悲嘆",
   "colorGroup": "Black",
   "mv": 4,
   "manaCost": [
@@ -2850,19 +2850,21 @@
    "B"
   ],
   "type": "Creature",
-  "typeEn": "Legendary Creature — Human Cleric",
-  "typeJa": "伝説のクリーチャー — 人間・クレリック",
-  "textEn": "Protection from Humans\nPay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.\n{B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
-  "textJa": "プロテクション（人間）\n１点のライフを支払う, これでないクリーチャー１体を生け贄に捧げる：クリーチャー最大１体を対象とする。それの上に－１/－１カウンター１個を置き、カード１枚を引く。\n{B}{B}, カード１枚を捨てる：増殖を行う。（望む数のパーマネントやプレイヤーを選び、その後、すでにそこにあるカウンター１種類につき、そのカウンターをもう１個与える。）",
+  "typeEn": "Creature — Elemental Incarnation",
+  "typeJa": "クリーチャー — エレメンタル・インカーネーション",
+  "textEn": "Menace\nWhen this creature enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.\nEvoke—Exile a black card from your hand.",
+  "textJa": "威迫\n悲嘆が戦場に出たとき、対戦相手１人を対象とする。そのプレイヤーは自分の手札を公開する。あなたはその中から土地でないカード１枚を選ぶ。そのプレイヤーはそのカードを捨てる。\n想起―あなたの手札から黒のカード１枚を追放する。",
   "imagesJa": [
-   "https://cards.scryfall.io/normal/front/8/2/822f0173-47e7-442e-af8f-645bf8704e6e.jpg?1782832900"
+   "https://cards.scryfall.io/normal/front/7/8/7852b9dc-71e1-4465-89b5-8eb1074c58c5.jpg?1782879985"
   ],
-  "smallJa": "https://cards.scryfall.io/small/front/8/2/822f0173-47e7-442e-af8f-645bf8704e6e.jpg?1782832900",
+  "smallJa": "https://cards.scryfall.io/small/front/7/8/7852b9dc-71e1-4465-89b5-8eb1074c58c5.jpg?1782879985",
   "imagesEn": [
-   "https://cards.scryfall.io/normal/front/8/6/8690cbcc-f8fd-41f7-9e28-e61c12b04014.jpg?1783933118"
+   "https://cards.scryfall.io/normal/front/e/a/ea859431-c1bf-4d07-9845-430bc217cb91.jpg?1783926771"
   ],
-  "smallEn": "https://cards.scryfall.io/small/front/8/6/8690cbcc-f8fd-41f7-9e28-e61c12b04014.jpg?1783933118",
-  "pairs": []
+  "smallEn": "https://cards.scryfall.io/small/front/e/a/ea859431-c1bf-4d07-9845-430bc217cb91.jpg?1783926771",
+  "pairs": [
+   "WB"
+  ]
  },
  {
   "index": 104,

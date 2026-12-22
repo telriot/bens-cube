@@ -47,7 +47,7 @@
 *多色カード：[[Lingering Souls]]、[[Cloak and Dagger, Entwined]]*
 
 - **トークン＋[[Skullclamp]]**：[[Lingering Souls]]、[[Woe Strider]]、[[Blade Splicer]]、[[Overlord of the Mistmoors]]。
-- **ハンデス・ミッドレンジ**：[[Thoughtseize]]、[[Inquisition of Kozilek]]、[[Cloak and Dagger, Entwined]]、[[Elite Spellbinder]]、軽い除去。
+- **ハンデス・ミッドレンジ**：[[Thoughtseize]]、[[Inquisition of Kozilek]]、[[Grief]]、[[Cloak and Dagger, Entwined]]、[[Elite Spellbinder]]、軽い除去。
 - **小型アグロ**：[[Adanto Vanguard]]、[[Mother of Runes]]、[[Luminarch Aspirant]]、[[Knight of the Ebon Legion]]、[[Deep-Cavern Bat]]、[[Guide of Souls]]。
 
 ### {U}{R} 青赤
@@ -90,11 +90,10 @@
 | [[Nadu, Winged Wisdom]] + 繰り返し対象を取る手段 | 対象になったクリーチャーごとにカードか土地が1枚、各クリーチャー1ターン2回まで。無料・安い手段：[[Sylvan Safekeeper]]、[[Skullclamp]]の装備、[[Mother of Runes]]、[[Rhys, the Evermore]]、[[Luminarch Aspirant]]、[[Okoye, Mighty and Adored]]、[[Court of Garenbrig]]、[[Lion Sash]]、[[Minsc & Boo, Timeless Heroes]]の+1、[[Sentinel of the Nameless City]]のMap。 |
 | [[Nadu, Winged Wisdom]] + [[Leonard McCoy, Country Doctor]] | [[Nadu, Winged Wisdom]]で出た土地が[[Leonard McCoy, Country Doctor]]の上陸を誘発し、それがクリーチャーを対象にして、また[[Nadu, Winged Wisdom]]が誘発します。 |
 | [[Nadu, Winged Wisdom]] + [[Sylvan Safekeeper]] + [[Titania, Protector of Argoth]]／[[Baloth Prime]] | 生け贄にした土地1枚ごとに、クリーチャーを対象にして（[[Nadu, Winged Wisdom]]でカードか土地）、トークンも出ます。そのトークンがまた次の対象になります。 |
-| [[Yawgmoth, Thran Physician]] + [[Forsaken Miner]] | [[Forsaken Miner]]を生け贄にして1枚引き、相手のクリーチャーに-1/-1カウンター。これは「罪」なので、{B}を払えば[[Forsaken Miner]]が戻ります。黒マナがある限り繰り返せます。 |
-| [[Ephemerate]]／[[Restoration Angel]] + 想起した[[Solitude]]、[[Fury]]、[[Shriekmaw]]、[[Mulldrifter]] | 想起の生け贄に対応して明滅させると、クリーチャーが残り、ETBが2回起きます。 |
+| [[Ephemerate]]／[[Restoration Angel]] + 想起した[[Solitude]]、[[Grief]]、[[Fury]]、[[Shriekmaw]]、[[Mulldrifter]] | 想起の生け贄に対応して明滅させると、クリーチャーが残り、ETBが2回起きます。 |
 | [[Phelia, Exuberant Shepherd]] + impendingコストで唱えた[[Overlord of the Mistmoors]]／[[Overlord of the Boilerbilges]] | [[Phelia, Exuberant Shepherd]]の攻撃で自分のOverlordを追放すると、ターン終了時に完全なクリーチャーとして戻り、ETBももう一度起きます（impending中のOverlordはクリーチャーではないので、[[Ephemerate]]と[[Restoration Angel]]では対象にできません）。 |
-| [[Reanimate]] + [[Solitude]]、[[Fury]]、[[Shriekmaw]]、[[Mulldrifter]]、[[Harvester of Misery]]、[[Agonasaur Rex]] | 1〜2ターン目に想起する、捨てる（[[Bitter Triumph]]、[[Psychic Frog]]、[[Harvester of Misery]]自身の能力）、またはサイクリングしてから、[[Reanimate]]で2回目の誘発と本体を得ます。 |
-| [[Emperor of Bones]] + +1/+1カウンターを置く手段 | [[Luminarch Aspirant]]、[[Okoye, Mighty and Adored]]、[[Court of Garenbrig]]、[[Leonard McCoy, Country Doctor]]、[[Minsc & Boo, Timeless Heroes]]、[[Yawgmoth, Thran Physician]]の増殖でカウンターが置かれるたびに、追放したクリーチャーが戻ってきます。[[Rhys, the Evermore]]でカウンターを取り除けば、もう一度適応できます。 |
+| [[Reanimate]] + [[Solitude]]、[[Grief]]、[[Fury]]、[[Shriekmaw]]、[[Mulldrifter]]、[[Harvester of Misery]]、[[Agonasaur Rex]] | 1〜2ターン目に想起する、捨てる（[[Bitter Triumph]]、[[Psychic Frog]]、[[Harvester of Misery]]自身の能力）、またはサイクリングしてから、[[Reanimate]]で2回目の誘発と本体を得ます。 |
+| [[Emperor of Bones]] + +1/+1カウンターを置く手段 | [[Luminarch Aspirant]]、[[Okoye, Mighty and Adored]]、[[Court of Garenbrig]]、[[Leonard McCoy, Country Doctor]]、[[Minsc & Boo, Timeless Heroes]]でカウンターが置かれるたびに、追放したクリーチャーが戻ってきます。[[Rhys, the Evermore]]でカウンターを取り除けば、もう一度適応できます。 |
 | [[Fable of the Mirror-Breaker]]（裏面）+ [[Ravenous Chupacabra]]、[[Fury]]、[[Shriekmaw]]、[[Mulldrifter]] | 毎ターン速攻付きのコピー：毎ターン除去、4点、または2枚ドロー。 |
 | [[Eternal Witness]] + [[Ephemerate]] | 反復で[[Eternal Witness]]を明滅させ、[[Ephemerate]]を手札に戻します。2ターンに1マナで、明滅とカード1枚の回収。 |
 | [[Brainstorm]]、[[Ponder]]、[[Jace, the Mind Sculptor]] + [[Metamorphosis Fanatic]] | [[Metamorphosis Fanatic]]を一番上に置いて次のターンに引けば、2マナの奇跡でクリーチャーを絆魂付きで戻せます。 |
