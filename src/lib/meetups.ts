@@ -7,7 +7,8 @@ import type { Lang } from './cards';
  * in his Sheet; he approves on this page in owner mode. The script can't send email, so each
  * request, join and cancel is also posted to his old Google Form, whose response emails tell him.
  */
-export const CONFIG = config;
+/** PUBLIC_API points the pages at the local stand-in (apps-script/dev-server.mjs). */
+export const CONFIG = { ...config, api: import.meta.env.PUBLIC_API ?? config.api };
 export const FIRST_HOUR = 14;
 export const LAST_HOUR = 18;
 /** How far ahead requests can go. */

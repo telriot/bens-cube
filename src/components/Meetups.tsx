@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
+import Toast, { type Notice } from './Toast';
 import { useLang } from '../lib/lang';
 import {
   alertBen, cachedMeetups, cacheMeetups, dateLabel, fetchMeetups, FIRST_HOUR, isConfigured, LAST_HOUR, PLACE_MAX, post, predict,
   timeLabel, todayInJapan, USUAL_PLACE, weekendDays,
   type Action, type Meetup, type Note, type Reply, type Status,
 } from '../lib/meetups';
+import { load, save } from '../lib/storage';
 
 const NAME_KEY = 'meetupName';
 /** Requests and joins sent from this browser, by entry id, with the key that cancels them. */
@@ -43,24 +45,6 @@ const ERRORS: Record<string, Text> = {
 };
 const OFFLINE: Text = { ja: '送信できませんでした。電波を確認して、もう一度お試しください。', en: "Couldn't send. Check your connection and try again." };
 
-function load<T>(key: string, fallback: T): T {
-  try {
-    const value = localStorage.getItem(key);
-    return value === null ? fallback : (JSON.parse(value) as T);
-  } catch {
-    return fallback;
-  }
-}
-
-function save(key: string, value: unknown) {
-  try {
-    if (value === null) localStorage.removeItem(key);
-    else localStorage.setItem(key, JSON.stringify(value));
-  } catch {
-    // storage unavailable: the page just forgets
-  }
-}
-
 export default function Meetups() {
   const lang = useLang();
   const ja = lang === 'ja';
@@ -80,7 +64,7 @@ export default function Meetups() {
   const [confirming, setConfirming] = useState<string | null>(null);
   /** One change at a time: a tap while one is on its way is ignored. */
   const busy = useRef(false);
-  const [notice, setNotice] = useState<(Text & { ok: boolean }) | null>(null);
+  const [notice, setNotice] = useState<Notice | null>(null);
   /** Apps Script answers in seconds: only the latest list request may set the list. */
   const latest = useRef(0);
 
@@ -164,13 +148,6 @@ export default function Meetups() {
     };
     return send({ action, id, admin: key }, done[action]);
   };
-
-  // A success toast goes after a few seconds; an error stays until tapped or the next action.
-  useEffect(() => {
-    if (!notice?.ok) return;
-    const timer = setTimeout(() => setNotice(null), 4000);
-    return () => clearTimeout(timer);
-  }, [notice]);
 
   useEffect(() => {
     setName(load(NAME_KEY, ''));
@@ -273,11 +250,7 @@ export default function Meetups() {
           </button>
         </p>
       )}
-      {notice && (
-        <p className={notice.ok ? 'toast ok' : 'toast'} role="status" onClick={() => setNotice(null)}>
-          {ja ? notice.ja : notice.en}
-        </p>
-      )}
+      <Toast notice={notice} onClose={() => setNotice(null)} />
 
       <h2>{ja ? '募集中' : 'Requests'}</h2>
       {!list && !failed && (

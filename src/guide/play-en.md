@@ -102,7 +102,7 @@ After building, you can also play [Two-Headed Giant](#matches).
 2. Take one card each in turn. The order snakes: 1→2→3→4→4→3→2→1→1→2…
 3. Continue until everyone has 45 cards.
 
-It takes a while, but with every card to choose from it's the easiest way to build the archetype you want. You can also draft slowly in a group chat and hand out the real cards afterwards.
+It takes a while, but with every card to choose from it's the easiest way to build the archetype you want. You can also draft slowly from your phones over several days: ask Ben to start an [online draft](../draft/), then hand out the real cards afterwards.
 
 ### Sealed
 

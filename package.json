@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "draft-api": "node apps-script/dev-server.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
