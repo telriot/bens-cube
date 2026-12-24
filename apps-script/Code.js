@@ -28,7 +28,8 @@
  *                both → { ok, queue, lost }: `lost` are cards others took out of the queue, kept until
  *                draft-queue comes with `seen: true`. Whenever a turn comes to someone with a queue, the first card
  *                still there is picked for them at once.
- *   draft-undo | draft-skip { id, admin, since }   Ben only; `since` as he saw it, so a pick made
+ *   draft-undo | draft-skip | draft-rewind { id, admin, since }   Ben only; rewind keeps the first
+ *                          `keep` picks, and undo right after it brings the rest back; `since` as he saw it, so a pick made
  *                          meanwhile isn't undone or the wrong player skipped ('changed')
  *   draft-links | draft-remove { id, admin }       Ben only
  *
@@ -296,6 +297,13 @@ function pickQueued(state) {
   return { ...next, players: next.players.map((player, seat) => ({ ...player, ...queueInfo(next, seat) })) };
 }
 
+/** The players once `freed` cards are back in the pool: at the front of any queue they were taken out of. */
+const requeue = (state, freed) => state.players.map((player) => {
+  const back = (player.lost || []).filter((card) => freed.includes(card));
+  if (!back.length) return player;
+  return { ...player, queue: [...back, ...(player.queue || [])], lost: player.lost.filter((card) => !freed.includes(card)) };
+});
+
 function setQueue(state, body, ctx) {
   const seat = body.key ? state.players.findIndex((player) => player.key === String(body.key)) : -1;
   if (seat < 0) return fail('key');
@@ -321,22 +329,33 @@ function handleDraft(state, body, ctx) {
   if (action === 'draft-queue') return setQueue(state, body, ctx);
   if (action === 'draft-links') return { result: { ok: true, links: linksOf(state) } };
   if (action === 'draft-remove') return { result: { ok: true }, remove: true };
-  if (['draft-skip', 'draft-undo'].includes(action) && body.since !== state.updated) return fail('changed');
+  if (['draft-skip', 'draft-undo', 'draft-rewind'].includes(action) && body.since !== state.updated) return fail('changed');
   if (action === 'draft-skip') {
     if (state.picks.length >= orderOf(state).length) return fail('empty');
     const change = { picks: [...state.picks, SKIPPED], log: [...state.log, state.picks.length] };
     return { result: { ok: true }, state: { ...pickQueued({ ...state, ...change }), updated: ctx.now } };
+  }
+  if (action === 'draft-rewind') {
+    const { keep } = body;
+    if (!Number.isInteger(keep) || keep < 0 || keep >= state.picks.length) return fail('empty');
+    const change = {
+      picks: state.picks.slice(0, keep),
+      log: state.log.filter((entry) => (entry < 0 ? -entry - 1 : entry) < keep),
+      players: requeue(state, state.picks.slice(keep)),
+      rewound: { picks: state.picks, log: state.log, at: ctx.now },
+    };
+    return { result: { ok: true }, state: { ...state, ...change, updated: ctx.now } };
+  }
+  if (action === 'draft-undo' && state.rewound && state.rewound.at === state.updated) {
+    const { picks, log } = state.rewound;
+    return { result: { ok: true }, state: { ...state, picks, log, rewound: null, updated: ctx.now } };
   }
   if (action === 'draft-undo') {
     if (!state.log.length) return fail('empty');
     const last = state.log[state.log.length - 1];
     // No pickQueued here: it would pick for the player whose pick was just taken back.
     const picks = last < 0 ? state.picks.map((card, slot) => (slot === -last - 1 ? SKIPPED : card)) : state.picks.slice(0, last);
-    // The card is free again: back to the front of any queue it was taken out of.
-    const freed = state.picks[last < 0 ? -last - 1 : last];
-    const players = state.players.map((player) => ((player.lost || []).includes(freed)
-      ? { ...player, queue: [freed, ...(player.queue || [])], lost: player.lost.filter((card) => card !== freed) }
-      : player));
+    const players = requeue(state, [state.picks[last < 0 ? -last - 1 : last]]);
     return { result: { ok: true }, state: { ...state, players, picks, log: state.log.slice(0, -1), updated: ctx.now } };
   }
   return fail('action');

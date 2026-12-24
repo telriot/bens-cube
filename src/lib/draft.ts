@@ -68,6 +68,7 @@ export type DraftAction =
   | { action: 'draft-pick'; id: string; key: string; card: number; slot: number }
   | { action: 'draft-queue'; id: string; key: string; queue?: number[]; seen?: true }
   | { action: 'draft-undo' | 'draft-skip'; id: string; admin: string; since: number }
+  | { action: 'draft-rewind'; id: string; admin: string; since: number; keep: number }
   | { action: 'draft-links' | 'draft-remove'; id: string; admin: string };
 
 export interface DraftReply {

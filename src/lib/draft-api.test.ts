@@ -155,6 +155,77 @@ describe('skip and undo', () => {
   });
 });
 
+describe('draft-rewind', () => {
+  beforeEach(() => act(create));
+  let clock = 1000;
+  /** Each change at its own time, as `since` and undo-after-reset tell changes apart by it. */
+  const at = (body: object) => act(body, { now: ++clock });
+  const pickAt = (key: string, card: number, slot = state.picks.length) => at({ action: 'draft-pick', key, card, slot });
+  const rewind = (keep: unknown, admin = BOSS, since = state.updated) => at({ action: 'draft-rewind', admin, keep, since });
+  const undo = () => at({ action: 'draft-undo', admin: BOSS, since: state.updated });
+  const start = () => [['key1', 0], ['key2', 1], ['key3', 2], ['key3', 3], ['key3', 4]].forEach(([key, card]) => pickAt(key as string, card as number));
+
+  it('keeps the first picks and goes on from there', () => {
+    start();
+    expect(rewind(2)).toMatchObject({ ok: true });
+    expect(plain(state.picks)).toEqual([0, 1]);
+    expect(plain(draftView(state).next)[0]).toBe(2);
+    expect(pickAt('key3', 4)).toMatchObject({ ok: true });
+  });
+  it('can start the draft over', () => {
+    start();
+    rewind(0);
+    expect(plain(state.picks)).toEqual([]);
+    expect(undo()).toMatchObject({ ok: true });
+    expect(plain(state.picks)).toEqual([0, 1, 2, 3, 4]);
+  });
+  it('is brought back by undo, but only until the next pick', () => {
+    start();
+    rewind(3);
+    undo();
+    expect(plain(state.picks)).toEqual([0, 1, 2, 3, 4]);
+    rewind(3);
+    pickAt('key3', 9);
+    undo();
+    expect(plain(state.picks)).toEqual([0, 1, 2]);
+    undo();
+    expect(plain(state.picks)).toEqual([0, 1]);
+  });
+  it('keeps skipped picks owed, and undo still works on what is left', () => {
+    pickAt('key1', 0);
+    at({ action: 'draft-skip', admin: BOSS, since: state.updated });
+    pickAt('key3', 2);
+    pickAt('key2', 7, 1);
+    rewind(2);
+    expect(plain(state.picks)).toEqual([0, 7]);
+    pickAt('key3', 5);
+    undo();
+    undo();
+    expect(plain(state.picks)).toEqual([0, -1]);
+    expect(plain(draftView(state).owed)).toEqual([1]);
+  });
+  it('puts cards back in the queues they were taken out of, without picking from them', () => {
+    at({ action: 'draft-queue', key: 'key2', queue: [0, 9] });
+    pickAt('key1', 0);
+    expect(plain(state.picks)).toEqual([0, 9]);
+    rewind(0);
+    expect(plain(state.picks)).toEqual([]);
+    expect(plain(at({ action: 'draft-queue', key: 'key2' }))).toMatchObject({ queue: [0], lost: [] });
+  });
+  it('is for the owner, on the draft as they saw it, to a pick that exists', () => {
+    start();
+    expect(rewind(2, 'key1')).toMatchObject({ ok: false, error: 'admin' });
+    expect(rewind(2, BOSS, 1)).toMatchObject({ ok: false, error: 'changed' });
+    for (const keep of [5, 6, -1, 1.5, '2', null]) expect(rewind(keep)).toMatchObject({ ok: false, error: 'empty' });
+    expect(state.picks).toHaveLength(5);
+  });
+  it('shows nobody the removed picks', () => {
+    start();
+    rewind(1);
+    expect(JSON.stringify(draftView(state))).not.toContain('rewound');
+  });
+});
+
 describe('draft-queue', () => {
   beforeEach(() => act(create));
   const queue = (key: string, cards?: unknown) => act({ action: 'draft-queue', key, ...(cards === undefined ? {} : { queue: cards }) });

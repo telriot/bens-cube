@@ -430,7 +430,11 @@ body:has(.turn-bar) .toast { bottom: calc(var(--tabs-h) + 56px); }
 .owner-panel summary { min-height: 44px; display: flex; align-items: center; color: var(--accent); font-weight: 600; cursor: pointer; }
 .owner-panel summary::after { content: '▾'; margin-left: auto; }
 .owner-panel[open] { padding-bottom: 14px; }
-.owner-panel .chips-label { margin: 6px 0; }
+.owner-panel .chips-label { display: block; margin: 10px 0 6px; }
+.rewind { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.rewind select { flex: 1 1 230px; max-width: 420px; padding-right: 8px; -webkit-appearance: auto; appearance: auto; }
+.rewind .chip { height: 44px; border-radius: 10px; }
+.rewind-note { margin: 8px 0 0; }
 .draft-tabs { display: flex; width: fit-content; max-width: 100%; margin: 10px 0 0; }
 .draft-tabs + :not(.pool-bar, .pool-shade) { margin-top: 12px; }
 /* Card search and filters: the search stays under the header; the filters open over the cards. */

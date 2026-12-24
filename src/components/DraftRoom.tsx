@@ -34,6 +34,8 @@ const COLOR_SYMBOLS: Record<string, string> = { White: 'W', Blue: 'U', Black: 'B
 const REFRESH_BUSY = 5 * 1000;
 /** …and this often once nothing has happened for a while. */
 const REFRESH_IDLE = 20 * 1000;
+/** A finished draft hardly changes, but Ben may undo or go back. */
+const REFRESH_DONE = 60 * 1000;
 const BUSY_FOR = 3 * 60 * 1000;
 /** A queue is saved this long after its last change, so adding five cards is one save. */
 const SAVE_QUEUE_AFTER = 700;
@@ -168,8 +170,8 @@ export default function DraftRoom({ id, mine, admin, links: madeLinks, onBadAdmi
     window.addEventListener('popstate', onPop);
     const visible = () => document.visibilityState === 'visible';
     const timer = setInterval(() => {
-      const every = Date.now() - lively.current < BUSY_FOR ? REFRESH_BUSY : REFRESH_IDLE;
-      if (visible() && !done.current && Date.now() - asked.current >= every) refresh();
+      const every = done.current ? REFRESH_DONE : Date.now() - lively.current < BUSY_FOR ? REFRESH_BUSY : REFRESH_IDLE;
+      if (visible() && Date.now() - asked.current >= every) refresh();
     }, 1000);
     const onTouch = () => {
       lively.current = Date.now();
@@ -293,7 +295,7 @@ export default function DraftRoom({ id, mine, admin, links: madeLinks, onBadAdmi
         {seat >= 0 && <p>{draft.name}</p>}
       </header>
       <TurnCard draft={draft} seat={seat} slot={slot} now={now} failed={failed} visitor={seat < 0 && !admin} onTell={seat >= 0 || admin ? tellNext : undefined} />
-      {admin && <OwnerPanel key={id} draft={draft} admin={admin} links={madeLinks} sending={sending} send={send} onNotice={(text) => setNotice({ ok: true, ...text })} />}
+      {admin && <OwnerPanel key={id} draft={draft} cards={cards} admin={admin} links={madeLinks} sending={sending} send={send} onNotice={(text) => setNotice({ ok: true, ...text })} />}
       <div className="segmented draft-tabs" role="group" aria-label={ja ? '表示' : 'View'}>
         <button type="button" aria-pressed={tab === 'cards'} onClick={() => setTab('cards')}>{ja ? 'カード' : 'Cards'}</button>
         <button type="button" aria-pressed={tab === 'board'} onClick={() => setTab('board')}>{ja ? '全員のピック' : 'All picks'}</button>
@@ -882,8 +884,9 @@ function CardSheet({ card, owner, canPick, isPlayer, done, turnName, sending, qu
   );
 }
 
-function OwnerPanel({ draft, admin, links: madeLinks, sending, send, onNotice }: {
+function OwnerPanel({ draft, cards, admin, links: madeLinks, sending, send, onNotice }: {
   draft: Draft;
+  cards: DraftCard[];
   admin: string;
   links: PlayerLink[] | null;
   sending: boolean;
@@ -893,9 +896,29 @@ function OwnerPanel({ draft, admin, links: madeLinks, sending, send, onNotice }:
   const ja = useLang() === 'ja';
   const [links, setLinks] = useState(madeLinks);
   const [confirming, setConfirming] = useState<string | null>(null);
+  /** How many picks to keep when going back, as chosen in the list; '' for none chosen. */
+  const [keep, setKeep] = useState('');
   const { id, since } = draft;
   // The question was about the draft as it was.
   useEffect(() => setConfirming(null), [since]);
+
+  const made = draft.picks.length;
+  const going = keep !== '' && Number(keep) < made ? Number(keep) : null;
+  /** "Taro: Lightning Bolt" for the pick in a slot. */
+  const pickLabel = (slot: number) => {
+    const [seat, card] = draft.picks[slot];
+    return `${draft.players[seat]}: ${card === SKIPPED ? (ja ? '（とばした）' : '(skipped)') : draftCardName(cards[card], ja ? 'ja' : 'en')}`;
+  };
+  const goBack = async () => {
+    if (going === null) return;
+    if (confirming !== 'draft-rewind') return setConfirming('draft-rewind');
+    setConfirming(null);
+    const reply = await send({ action: 'draft-rewind', id, admin, since, keep: going }, {
+      ja: `${going ? `${going}番目` : '最初'}まで戻しました。「1つ戻す」で取り消せます。`,
+      en: `Back to ${going ? `pick ${going}` : 'the start'}. Undo last reverses it.`,
+    });
+    if (reply?.ok) setKeep('');
+  };
 
   const showLinks = async () => {
     const reply = await send({ action: 'draft-links', id, admin });
@@ -935,6 +958,34 @@ function OwnerPanel({ draft, admin, links: madeLinks, sending, send, onNotice }:
         )}
         {twice('draft-remove', { ja: 'ドラフトを削除', en: 'Delete the draft' }, { ja: '本当に削除？元に戻せません', en: "Delete? It can't be undone" }, { ja: '削除しました。', en: 'Deleted.' })}
       </div>
+      {made > 0 && (
+        <>
+          <label className="chips-label" htmlFor="draft-rewind">{ja ? '途中のピックまで戻す' : 'Go back to an earlier pick'}</label>
+          <div className="rewind">
+            <select id="draft-rewind" className="text-input" value={going === null ? '' : keep} onChange={(event) => { setKeep(event.target.value); setConfirming(null); }}>
+              <option value="">{ja ? '残す最後のピックを選ぶ' : 'Choose the last pick to keep'}</option>
+              {Array.from({ length: made - 1 }, (_, i) => made - 1 - i).map((count) => (
+                <option key={count} value={count}>{count}. {pickLabel(count - 1)}</option>
+              ))}
+              <option value="0">{ja ? '最初からやり直す' : 'Start the draft over'}</option>
+            </select>
+            {going !== null && (
+              <button type="button" disabled={sending} className={confirming === 'draft-rewind' ? 'chip danger' : 'chip'} onClick={goBack}>
+                {confirming === 'draft-rewind'
+                  ? (ja ? `本当に${made - going}枚取り消す？` : `Remove ${made - going} ${made - going === 1 ? 'pick' : 'picks'}?`)
+                  : ja ? 'ここまで戻す' : 'Go back to here'}
+              </button>
+            )}
+          </div>
+          {going !== null && (
+            <p className="tile-about rewind-note">
+              {ja
+                ? `${going + 1}番目からの${made - going}枚を取り消し、${draft.players[draft.picks[going][0]]}さんの番に戻ります。`
+                : `Removes the ${made - going === 1 ? 'pick' : `${made - going} picks`} from no. ${going + 1} on. It will be ${draft.players[draft.picks[going][0]]}'s turn.`}
+            </p>
+          )}
+        </>
+      )}
     </details>
   );
 }
