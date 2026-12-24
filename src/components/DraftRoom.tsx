@@ -452,6 +452,38 @@ function useQueue(id: string, mine: Mine | undefined, onSaved: (reply: DraftRepl
   return { queue, lost, seeLost, changeQueue, takeQueue, readQueue: () => read.current(), needQueue: () => known.current || read.current(), queueState };
 }
 
+/** The browser tab's title while the page has something to say (null: the page's own title). */
+function useTabTitle(title: string | null) {
+  useEffect(() => {
+    const own = () => {
+      const { lang, titleJa, titleEn } = document.documentElement.dataset;
+      return (lang === 'en' ? titleEn : titleJa) ?? '';
+    };
+    const set = () => {
+      document.title = title ?? own();
+    };
+    // Chrome keeps a title per history step and shows the old one again after going back, as closing a
+    // card does, while the page still has the new one. Only a change gets through: an invisible one.
+    let timer = 0;
+    const onBack = () => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        document.title = `${title ?? own()}\u200b`;
+        timer = window.setTimeout(set, 60);
+      }, 60);
+    };
+    set();
+    window.addEventListener('popstate', onBack);
+    document.addEventListener('langchange', set);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener('popstate', onBack);
+      document.removeEventListener('langchange', set);
+      document.title = own();
+    };
+  }, [title]);
+}
+
 /** Whose turn it is, in a few words. */
 function turnTitle(draft: Draft, seat: number, slot: number | null, lang: Lang): string {
   const ja = lang === 'ja';
@@ -548,14 +580,7 @@ function TurnCard({ draft, seat, slot, now, failed, visitor, onTell }: { draft: 
   const made = draft.picks.length - draft.owed.length;
   const card = useRef<HTMLElement>(null);
   // Also in the browser tab, for someone waiting on another one.
-  useEffect(() => {
-    if (slot === null) return;
-    document.title = ja ? '● あなたの番です' : '● Your turn';
-    return () => {
-      const { titleJa, titleEn } = document.documentElement.dataset;
-      document.title = (document.documentElement.dataset.lang === 'en' ? titleEn : titleJa) ?? '';
-    };
-  }, [slot !== null, ja]);
+  useTabTitle(slot === null ? null : ja ? '● あなたの番です' : '● Your turn');
   const current = draft.players[draft.next[0]];
   const until = untilLabel(draft, seat, slot, lang);
   const ago = agoLabel(draft.since, now, lang);
