@@ -393,7 +393,21 @@ textarea.text-input { height: auto; padding: 10px 12px; line-height: 1.5; resize
 .check input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); }
 main:has(.draft) > h1 { display: none; }
 .draft-head { display: flex; align-items: center; gap: 4px 10px; margin: -6px 0 8px -10px; }
-.draft-head button { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: none; border-radius: 50%; background: none; color: var(--accent); cursor: pointer; }
+.draft-head > button:first-child { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: none; border-radius: 50%; background: none; color: var(--accent); cursor: pointer; }
+.draft-head .howto-toggle { margin-left: auto; }
+.howto-toggle[aria-expanded='true'] { border-color: var(--accent); color: var(--accent); }
+.howto { margin: 0 0 12px; padding: 0 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.howto summary { min-height: 48px; display: flex; align-items: center; font-weight: 600; cursor: pointer; list-style: none; }
+.howto summary::-webkit-details-marker { display: none; }
+.howto summary::after { content: '▾'; margin-left: auto; color: var(--muted); }
+.howto[open] summary::after { transform: rotate(180deg); }
+.howto > .chip { margin: 4px 0 16px; }
+.howto-body { padding-bottom: 8px; }
+.howto-body h3 { margin: 16px 0 6px; font-size: 1.02rem; }
+.howto-body ol, .howto-body ul { margin: 0 0 6px; padding-left: 1.4em; }
+.howto-body li { margin: 5px 0; }
+.howto-body li::marker { color: var(--accent); font-weight: 700; }
+.howto-body ul li::marker { color: var(--muted); }
 .draft-head svg { width: 24px; height: 24px; stroke-width: 2.4; }
 .draft-head h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; overflow-wrap: anywhere; }
 .draft-head p { margin: 0; min-width: 0; padding-top: 6px; color: var(--muted); font-size: 0.9rem; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

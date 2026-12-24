@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type RefObject } from 'react';
 import type { Mine } from './Draft';
+import DraftHowTo from './DraftHowTo';
 import ManaCost from './ManaCost';
 import Toast, { type Notice } from './Toast';
 import {
@@ -73,6 +74,7 @@ export default function DraftRoom({ id, mine, admin, links: madeLinks, onBadAdmi
   const [gone, setGone] = useState(false);
   const [failed, setFailed] = useState(false);
   const [tab, setTab] = useState<Tab>('cards');
+  const [howTo, setHowTo] = useState(false);
   const [size, setSizeNow] = useState<Size>(() => load<Size>('draftCardSize', 'm'));
   const setSize = (next: Size) => {
     setSizeNow(next);
@@ -293,7 +295,14 @@ export default function DraftRoom({ id, mine, admin, links: madeLinks, onBadAdmi
         </button>
         <h1>{seat >= 0 ? draft.players[seat] : draft.name}</h1>
         {seat >= 0 && <p>{draft.name}</p>}
+        <button type="button" className="chip howto-toggle" aria-expanded={howTo} aria-controls="draft-howto" onClick={() => setHowTo(!howTo)}>{ja ? '使い方' : 'How to'}</button>
       </header>
+      {howTo && (
+        <div id="draft-howto" className="howto">
+          <DraftHowTo draft={draft} owner={Boolean(admin)} />
+          <button type="button" className="chip" onClick={() => { setHowTo(false); window.scrollTo({ top: 0 }); }}>{ja ? '使い方を閉じる' : 'Close'}</button>
+        </div>
+      )}
       <TurnCard draft={draft} seat={seat} slot={slot} now={now} failed={failed} visitor={seat < 0 && !admin} onTell={seat >= 0 || admin ? tellNext : undefined} />
       {admin && <OwnerPanel key={id} draft={draft} cards={cards} admin={admin} links={madeLinks} sending={sending} send={send} onNotice={(text) => setNotice({ ok: true, ...text })} />}
       <div className="segmented draft-tabs" role="group" aria-label={ja ? '表示' : 'View'}>

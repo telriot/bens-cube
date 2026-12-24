@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
+import DraftHowTo from './DraftHowTo';
 import DraftRoom from './DraftRoom';
 import {
   BENS_CUBE, cubeIdOf, fetchDrafts, hashFor, loadCube, mostRounds, NAME_MAX, parsePlayers, postDraft, readHash, SEATS_MAX, shuffled, suggestedRounds,
@@ -88,6 +89,10 @@ function DraftHome({ admin, onMade }: { admin: string | null; onMade: (id: strin
           ? '全員が同じカードリストから、順番に1枚ずつピックするドラフトです。自分の番に、好きなときにスマホからピックできます。参加する人には、Benが自分専用のリンクを送ります。'
           : 'Everyone picks in turn from the same list of cards, from their phone, whenever they have a moment. Ben sends each player their own private link.'}
       </p>
+      <details className="howto">
+        <summary>{ja ? '使い方' : 'How to'}</summary>
+        <DraftHowTo owner={Boolean(admin)} />
+      </details>
       <h2>{ja ? 'ドラフト一覧' : 'Drafts'}</h2>
       {failed && <p className="notice">{ja ? '読み込めませんでした。通信を確認して、もう一度開いてください。' : "Couldn't load the drafts. Check your connection and open the page again."}</p>}
       {!failed && !drafts && <div className="meetup skeleton" aria-label={ja ? '読み込み中' : 'Loading'} />}
