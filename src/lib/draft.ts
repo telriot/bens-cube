@@ -1,12 +1,19 @@
 import { COLOR_GROUPS, findCard, fold, matches, TYPES, type Card, type Lang } from './cards';
-import { CONFIG } from './meetups';
+import config from '../data/draft.json';
 
 /**
- * Rotisserie drafts: everyone picks in turn from a whole cube laid face up. The drafts live in
- * Ben's Sheet behind the same Apps Script web app as the meetups (apps-script/Code.js, which owns
- * the rules: turn order, taken cards, skips). Players have no accounts: a private link carries the
- * key that picks for them. Ben makes and runs drafts in owner mode.
+ * Rotisserie drafts: everyone picks in turn from a whole cube laid face up. The drafts live on a small
+ * Cloudflare server (draft-server/, which owns the rules: turn order, taken cards, skips). Players have
+ * no accounts: a private link carries the key that picks for them. Ben makes and runs drafts in owner
+ * mode.
+ *
+ * Fallback: the Meetups script answers the same requests (its address is `api` in data/meetups.json);
+ * with that as `api` in data/draft.json the page works as before, asking for news instead of hearing it.
  */
+/** PUBLIC_DRAFT_API points the page at a server on this computer (draft-server/README.md). */
+export const DRAFT_API: string = import.meta.env.PUBLIC_DRAFT_API ?? config.api;
+export const liveUrl = (id: string) => `${DRAFT_API.replace(/^http/, 'ws')}/live?draft=${encodeURIComponent(id)}`;
+
 export const SEATS_MAX = 12;
 export const NAME_MAX = 20;
 export const SKIPPED = -1;
@@ -84,8 +91,13 @@ export interface DraftReply {
   draft?: Draft | null;
 }
 
+/** No answer within this long counts as a failure, so the page never waits for good. */
+const within = (ms: number) => AbortSignal.timeout?.(ms);
+const ASK_WITHIN = 10_000;
+const SEND_WITHIN = 15_000;
+
 async function getJson<T>(query: string): Promise<T> {
-  const response = await fetch(`${CONFIG.api}?${query}`, { cache: 'no-store' });
+  const response = await fetch(`${DRAFT_API}?${query}`, { cache: 'no-store', signal: within(ASK_WITHIN) });
   if (!response.ok) throw new Error(String(response.status));
   return (await response.json()) as T;
 }
@@ -95,11 +107,11 @@ export const fetchDraft = async (id: string) => (await getJson<{ draft: Draft | 
 export const fetchDraftWithCards = (id: string) =>
   getJson<{ draft: Draft | null; cards?: RawCard[] }>(`draft=${encodeURIComponent(id)}&cards=1`);
 
-/** Sent as text/plain so the browser makes no CORS preflight (Apps Script can't answer one). */
+/** Sent as text/plain so the browser makes no CORS preflight. */
 export async function postDraft(body: DraftAction): Promise<DraftReply> {
   // keepalive: a queue saved while leaving the page still arrives. Browsers allow it up to 64 kB.
   const text = JSON.stringify(body);
-  const response = await fetch(CONFIG.api, { method: 'POST', body: text, keepalive: text.length < 10000 });
+  const response = await fetch(DRAFT_API, { method: 'POST', body: text, keepalive: text.length < 10000, signal: within(SEND_WITHIN) });
   if (!response.ok) throw new Error(String(response.status));
   return (await response.json()) as DraftReply;
 }

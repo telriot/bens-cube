@@ -4,12 +4,13 @@ import DraftHowTo from './DraftHowTo';
 import ManaCost from './ManaCost';
 import Toast, { type Notice } from './Toast';
 import {
-  agoLabel, byColor, comingTurns, draftCardName, draftCards, draftMatches, fetchDraft, fetchDraftWithCards, hashFor, largeImages, moved, openSlot,
+  agoLabel, byColor, comingTurns, draftCardName, draftCards, draftMatches, fetchDraft, fetchDraftWithCards, hashFor, largeImages, liveUrl, moved, openSlot,
   picksBySeat, picksInARow, picksUntil, postDraft, SKIPPED, smallImage, takenBy,
   type Draft, type DraftAction, type DraftCard, type DraftReply, type PlayerLink, type RawCard,
 } from '../lib/draft';
 import { COLOR_GROUPS, symbolUrl, TYPES, type Lang } from '../lib/cards';
 import { useLang } from '../lib/lang';
+import { connectLive } from '../lib/live';
 import { load, save } from '../lib/storage';
 
 interface Text {
@@ -31,7 +32,9 @@ const ERRORS: Record<string, Text> = {
 };
 
 const COLOR_SYMBOLS: Record<string, string> = { White: 'W', Blue: 'U', Black: 'B', Red: 'R', Green: 'G' };
-/** Other people's picks show up this often while the page is on screen and the draft or this player busy… */
+/** Changes arrive by themselves (lib/live.ts); this is only a check that nothing was missed. */
+const REFRESH_LIVE = 60 * 1000;
+/** Without that line: how often to ask while the page is on screen and the draft or this player busy… */
 const REFRESH_BUSY = 5 * 1000;
 /** …and this often once nothing has happened for a while. */
 const REFRESH_IDLE = 20 * 1000;
@@ -106,6 +109,8 @@ export default function DraftRoom({ id, mine, admin, links: madeLinks, onBadAdmi
     if (next === undefined) return;
     setFailed(false);
     setNow(Date.now());
+    // Two ways in, so an older answer can come second.
+    if (next && next.since < sinceSeen.current) return;
     if (!next) {
       save(cardsKey(id), null);
       return setGone(true);
@@ -171,8 +176,21 @@ export default function DraftRoom({ id, mine, admin, links: madeLinks, onBadAdmi
     };
     window.addEventListener('popstate', onPop);
     const visible = () => document.visibilityState === 'visible';
+    let heard = false;
+    const live = connectLive<{ draft: Draft | null }>({
+      url: liveUrl(id),
+      onMessage: ({ draft: next }) => {
+        ++latest.current; // an answer still on its way is older
+        show(next);
+      },
+      onUp: (up) => {
+        heard = up;
+        if (!up && visible()) refresh();
+      },
+    });
     const timer = setInterval(() => {
-      const every = done.current ? REFRESH_DONE : Date.now() - lively.current < BUSY_FOR ? REFRESH_BUSY : REFRESH_IDLE;
+      // The line brings the draft but not its cards: keep asking until those are here.
+      const every = !hasCards.current ? REFRESH_BUSY : heard ? REFRESH_LIVE : done.current ? REFRESH_DONE : Date.now() - lively.current < BUSY_FOR ? REFRESH_BUSY : REFRESH_IDLE;
       if (visible() && Date.now() - asked.current >= every) refresh();
     }, 1000);
     const onTouch = () => {
@@ -181,12 +199,14 @@ export default function DraftRoom({ id, mine, admin, links: madeLinks, onBadAdmi
     const onVisible = () => {
       if (!visible()) return;
       onTouch();
+      live.wake();
       refresh();
       readQueue();
     };
     for (const event of ['pointerdown', 'keydown', 'scroll']) window.addEventListener(event, onTouch, { passive: true });
     document.addEventListener('visibilitychange', onVisible);
     return () => {
+      live.close();
       clearInterval(timer);
       window.removeEventListener('popstate', onPop);
       for (const event of ['pointerdown', 'keydown', 'scroll']) window.removeEventListener(event, onTouch);

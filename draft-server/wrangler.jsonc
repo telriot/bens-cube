@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bens-cube-drafts",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "send_metrics": false,
+  "durable_objects": { "bindings": [{ "name": "DRAFTS", "class_name": "Drafts" }] },
+  "exports": { "Drafts": { "type": "durable-object", "storage": "sqlite" } },
+  // The Meetups script, asked whether an owner key is the right one (see isOwner in index.js).
+  "vars": { "OWNER_CHECK": "https://script.google.com/macros/s/AKfycbweqdcl0wwQkqfo61xThfpOcaK_h3gIBKVeN6CIB_ZbCBbUa_rawCrGiQMcuKSaLnArQA/exec" }
+}

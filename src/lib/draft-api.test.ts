@@ -1,14 +1,15 @@
 import { readFileSync } from 'node:fs';
 import { createContext, runInContext } from 'node:vm';
 import { beforeEach, describe, expect, it } from 'vitest';
+import * as rules from '../../draft-server/rules.js';
 
-// The draft part of the Apps Script web app (apps-script/Code.js), run outside Apps Script.
-const source = readFileSync(new URL('../../apps-script/Code.js', import.meta.url), 'utf8');
-const { draftView, handleDraft, joinCells, pickOrder, splitCells } = runInContext(
-  `${source}\n;({ draftView, handleDraft, joinCells, pickOrder, splitCells })`,
-  createContext({}),
-);
-/** Arrays made inside the vm have another Array prototype: compare plain copies. */
+// The draft rules: the server's (draft-server/rules.js), and the Meetups script's copy, the fallback.
+const read = (path: string) => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
+const script = read('apps-script/Code.js');
+const { joinCells, splitCells } = runInContext(`${script}\n;({ joinCells, splitCells })`, createContext({}));
+/** Plain JavaScript shared with the server: its replies are checked here by value. */
+const { draftView, handleDraft, pickOrder } = rules as Record<string, (...args: any[]) => any>;
+/** Without what JSON leaves out, as the page gets it. */
 const plain = (value: unknown) => JSON.parse(JSON.stringify(value));
 
 const BOSS = 'boss';
@@ -31,6 +32,13 @@ beforeEach(() => {
   ids = 0;
   keys = 0;
   state = null;
+});
+
+it('are the same in the fallback, function by function', () => {
+  const source = read('draft-server/rules.js').replace(/^export /gm, '').split('*/\n').slice(1).join('*/\n').trim();
+  const parts = source.split(/\n(?=\/\*\*|function |const )/).map((part) => part.trim());
+  expect(parts.length).toBeGreaterThan(20);
+  for (const part of parts) expect(script).toContain(part);
 });
 
 describe('pickOrder', () => {

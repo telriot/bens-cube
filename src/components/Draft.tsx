@@ -2,11 +2,10 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import DraftHowTo from './DraftHowTo';
 import DraftRoom from './DraftRoom';
 import {
-  BENS_CUBE, cubeIdOf, fetchDrafts, hashFor, loadCube, mostRounds, NAME_MAX, parsePlayers, postDraft, readHash, SEATS_MAX, shuffled, suggestedRounds,
+  BENS_CUBE, cubeIdOf, DRAFT_API, fetchDrafts, hashFor, loadCube, mostRounds, NAME_MAX, parsePlayers, postDraft, readHash, SEATS_MAX, shuffled, suggestedRounds,
   type DraftSummary, type PlayerLink,
 } from '../lib/draft';
 import { useLang } from '../lib/lang';
-import { isConfigured } from '../lib/meetups';
 import { load, save } from '../lib/storage';
 
 /** Ben's owner key, set by his owner link here or on the meetups page (#admin=…). */
@@ -57,7 +56,7 @@ export default function Draft() {
     setAdmin(null);
   };
 
-  if (!isConfigured()) return <p className="empty">{ja ? '準備中です。' : 'Coming soon.'}</p>;
+  if (!DRAFT_API) return <p className="empty">{ja ? '準備中です。' : 'Coming soon.'}</p>;
   if (id === null) return null;
   if (id) {
     return <DraftRoom key={id} id={id} mine={seats[id]} admin={admin} links={made?.id === id ? made.links : null} onBadAdmin={forgetAdmin} />;
