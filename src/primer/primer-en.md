@@ -22,7 +22,7 @@
 *Gold cards: [[Kolaghan's Command]], [[Dreadbore]]*
 
 - **Aggro**: [[Kari Zev, Skyship Raider]], [[Dragon's Rage Channeler]], [[Knight of the Ebon Legion]], [[Deep-Cavern Bat]], [[Caustic Bronco]], [[Kellan, Planar Trailblazer]], [[Inti, Seneschal of the Sun]]. Burn finishes.
-- **Removal midrange**: [[Kolaghan's Command]], [[Dreadbore]], [[Bonecrusher Giant]], [[Ravenous Chupacabra]], [[Murderous Rider]]. Every card a 2-for-1.
+- **Removal midrange**: [[Kolaghan's Command]], [[Dreadbore]], [[Orcish Bowmasters]], [[Bonecrusher Giant]], [[Ravenous Chupacabra]], [[Murderous Rider]]. Every card a 2-for-1.
 - **Reanimator from aggro discard**: [[Inti, Seneschal of the Sun]], [[Fear of Missing Out]], [[Seasoned Pyromancer]], [[Fable of the Mirror-Breaker]], [[Bitter Triumph]] and [[Kolaghan's Command]] bin [[Fury]], [[Harvester of Misery]] or [[Shriekmaw]] for [[Reanimate]].
 
 ### {R}{G} Red-green
@@ -30,14 +30,14 @@
 *Gold cards: [[Wrenn and Six]], [[Minsc & Boo, Timeless Heroes]]*
 
 - **Lands / landfall**: fetch lands, [[Wrenn and Six]], [[Titania, Protector of Argoth]], [[Baloth Prime]], [[Leonard McCoy, Country Doctor]], [[Icetill Explorer]].
-- **Pump and trample**: [[Tifa Lockhart]], [[Minsc & Boo, Timeless Heroes]], [[Monstrous Rage]], [[Primal Might]], [[Ursine Monstrosity]].
+- **Pump and trample**: [[Tifa Lockhart]], [[Minsc & Boo, Timeless Heroes]], [[Monstrous Rage]], [[Primal Might]], [[Surrak, Elusive Hunter]].
 - **Monsters**: [[Birds of Paradise]] and [[Noble Hierarch]] into [[Questing Beast]], [[Minsc & Boo, Timeless Heroes]], [[Agonasaur Rex]], [[Nova Hellkite]].
 
 ### {G}{W} Green-white
 
-*Gold cards: [[Figure of Fable]], [[Okoye, Mighty and Adored]]*
+*Gold cards: [[Okoye, Mighty and Adored]]*
 
-- **+1/+1 counters**: [[Luminarch Aspirant]], [[Figure of Fable]], [[Okoye, Mighty and Adored]], [[Leonard McCoy, Country Doctor]], [[Court of Garenbrig]], [[Guide of Souls]], [[Lion Sash]].
+- **+1/+1 counters**: [[Luminarch Aspirant]], [[Scavenging Ooze]], [[Okoye, Mighty and Adored]], [[Leonard McCoy, Country Doctor]], [[Court of Garenbrig]], [[Guide of Souls]], [[Lion Sash]].
 - **[[Rhys, the Evermore]] counter tricks**: [[Rhys, the Evermore]] strips [[Baloth Prime]]'s six stun counters and [[Bristlebane Battler]]'s five -1/-1 counters.
 - **Land sacrifice**: [[Sylvan Safekeeper]] and fetch lands feed [[Baloth Prime]] and [[Titania, Protector of Argoth]]. [[Springheart Nantuko]] copies on landfall.
 - **Monarch beats**: [[Okoye, Mighty and Adored]] and [[Palace Jailer]] take the crown. [[Mother of Runes]], [[Phelia, Exuberant Shepherd]] and [[Steel Seraph]] keep it.
@@ -46,7 +46,7 @@
 
 *Gold cards: [[Lingering Souls]], [[Cloak and Dagger, Entwined]]*
 
-- **Tokens + [[Skullclamp]]**: [[Lingering Souls]], [[Woe Strider]], [[Blade Splicer]], [[Overlord of the Mistmoors]].
+- **Tokens + [[Skullclamp]]**: [[Lingering Souls]], [[Preacher of the Schism]], [[Blade Splicer]], [[Overlord of the Mistmoors]].
 - **Hand attack midrange**: [[Thoughtseize]], [[Inquisition of Kozilek]], [[Grief]], [[Cloak and Dagger, Entwined]], [[Elite Spellbinder]], cheap removal.
 - **Small aggro**: [[Adanto Vanguard]], [[Mother of Runes]], [[Luminarch Aspirant]], [[Knight of the Ebon Legion]], [[Deep-Cavern Bat]], [[Guide of Souls]].
 
@@ -54,7 +54,7 @@
 
 *Gold cards: [[Expressive Iteration]], [[Flame of Anor]]*
 
-- **Spells tempo**: [[Dragon's Rage Channeler]], [[Snapcaster Mage]], [[Expressive Iteration]], cheap burn and counterspells.
+- **Spells tempo**: [[Dragon's Rage Channeler]], [[Snapcaster Mage]], [[Cori-Steel Cutter]], [[Expressive Iteration]], cheap burn and counterspells.
 - **Burn control**: counterspells and burn, [[Chandra, Torch of Defiance]], [[Fable of the Mirror-Breaker]], [[Jace, the Mind Sculptor]]. Wins late.
 
 ### {B}{G} Black-green
@@ -67,9 +67,9 @@
 
 ### {R}{W} Red-white
 
-*Gold cards: [[Figure of Destiny]], [[Phlage, Titan of Fire's Fury]], [[Ajani, Nacatl Pariah]]*
+*Gold cards: [[Figure of Destiny]], [[Forth Eorlingas!]], [[Phlage, Titan of Fire's Fury]], [[Ajani, Nacatl Pariah]]*
 
-- **Burn aggro**: [[Figure of Destiny]], [[Ajani, Nacatl Pariah]], [[Kari Zev, Skyship Raider]], [[Zidane Tribal]], [[Adanto Vanguard]], [[Lightning Bolt]], [[Chain Lightning]], [[Burst Lightning]].
+- **Burn aggro**: [[Figure of Destiny]], [[Ajani, Nacatl Pariah]], [[Kari Zev, Skyship Raider]], [[Zidane Tribal]], [[Adanto Vanguard]], [[Forth Eorlingas!]], [[Lightning Bolt]], [[Chain Lightning]], [[Burst Lightning]].
 - **Midrange value**: [[Phlage, Titan of Fire's Fury]], [[Fable of the Mirror-Breaker]], [[Bonecrusher Giant]], [[Seasoned Pyromancer]], [[The Wandering Emperor]].
 
 ### {G}{U} Green-blue
@@ -91,14 +91,14 @@
 | [[Nadu, Winged Wisdom]] + [[Leonard McCoy, Country Doctor]] | A land from [[Nadu, Winged Wisdom]] triggers [[Leonard McCoy, Country Doctor]]'s landfall, which targets a creature, which triggers [[Nadu, Winged Wisdom]] again. |
 | [[Nadu, Winged Wisdom]] + [[Sylvan Safekeeper]] + [[Titania, Protector of Argoth]] or [[Baloth Prime]] | Each sacrificed land targets a creature (a card or land from [[Nadu, Winged Wisdom]]) and makes a token, which is another creature to target. |
 | [[Ephemerate]] or [[Restoration Angel]] + evoked [[Solitude]], [[Grief]], [[Fury]], [[Shriekmaw]] or [[Mulldrifter]] | Blink in response to the evoke sacrifice: the creature stays and its enter trigger happens twice. |
-| [[Phelia, Exuberant Shepherd]] + [[Overlord of the Mistmoors]] or [[Overlord of the Boilerbilges]] cast for its impending cost | [[Phelia, Exuberant Shepherd]]'s attack exiles your impending Overlord. It returns at end of turn as a full creature, with its enter trigger again. ([[Ephemerate]] and [[Restoration Angel]] can't: an impending Overlord isn't a creature.) |
+| [[Phelia, Exuberant Shepherd]] + [[Overlord of the Mistmoors]] cast for its impending cost | [[Phelia, Exuberant Shepherd]]'s attack exiles your impending Overlord. It returns at end of turn as a full creature, with its enter trigger again. ([[Ephemerate]] and [[Restoration Angel]] can't: an impending Overlord isn't a creature.) |
 | [[Reanimate]] + [[Solitude]], [[Grief]], [[Fury]], [[Shriekmaw]], [[Mulldrifter]], [[Harvester of Misery]] or [[Agonasaur Rex]] | Evoke, discard ([[Bitter Triumph]], [[Psychic Frog]], [[Harvester of Misery]]'s own ability) or cycle them on turns 1–2, then [[Reanimate]] for a second trigger and a body. |
 | [[Emperor of Bones]] + any +1/+1 counter source | Every counter from [[Luminarch Aspirant]], [[Okoye, Mighty and Adored]], [[Court of Garenbrig]], [[Leonard McCoy, Country Doctor]] or [[Minsc & Boo, Timeless Heroes]] brings back the creature it exiled. [[Rhys, the Evermore]] removes its counters so it can adapt again. |
 | [[Fable of the Mirror-Breaker]] (flipped) + [[Ravenous Chupacabra]], [[Fury]], [[Shriekmaw]] or [[Mulldrifter]] | A hasty copy every turn: a kill, 4 damage or two cards each turn. |
 | [[Eternal Witness]] + [[Ephemerate]] | The rebound blinks [[Eternal Witness]], which returns [[Ephemerate]] to hand. One mana every two turns for a blink and a card back. |
 | [[Brainstorm]], [[Ponder]] or [[Jace, the Mind Sculptor]] + [[Metamorphosis Fanatic]] | Put [[Metamorphosis Fanatic]] on top and draw it next turn: a 2-mana miracle that returns a creature with lifelink. |
 | [[Tamiyo, Inquisitive Student]] + [[Brainstorm]] | [[Brainstorm]] draws her third card in a turn: she flips at once and can return [[Brainstorm]] with her -3. |
-| [[Skullclamp]] + 1-toughness bodies | Two cards for {1} from [[Lingering Souls]], [[Woe Strider]], [[Seasoned Pyromancer]], [[Occult Epiphany]], [[Springheart Nantuko]] and [[Overlord of the Mistmoors]] tokens, [[Ajani, Nacatl Pariah]]'s Cat, mana creatures. [[Tenacious Underdog]], recast with blitz every turn, draws three. |
+| [[Skullclamp]] + 1-toughness bodies | Two cards for {1} from [[Lingering Souls]], [[Preacher of the Schism]], [[Orcish Bowmasters]], [[Cori-Steel Cutter]], [[Seasoned Pyromancer]], [[Occult Epiphany]], [[Springheart Nantuko]] and [[Overlord of the Mistmoors]] tokens, [[Ajani, Nacatl Pariah]]'s Cat, mana creatures. [[Tenacious Underdog]], recast with blitz every turn, draws three. |
 | [[Minsc & Boo, Timeless Heroes]] + [[Skullclamp]] | Boo comes back every upkeep: two cards a turn. Or +1 Boo to 4/4, then -2 it next turn: 4 damage and four cards. |
 | [[Springheart Nantuko]] bestowed on [[Ravenous Chupacabra]], [[Eternal Witness]] or [[Mulldrifter]] | Each landfall pays {1}{G} for a copy; a fetch land triggers landfall twice. |
 | [[Strip Mine]] + [[Wrenn and Six]] or [[Icetill Explorer]] | [[Wrenn and Six]]'s +1 returns [[Strip Mine]] to hand, or [[Icetill Explorer]] replays it from the graveyard: destroy a land every turn. |

@@ -916,30 +916,31 @@
  },
  {
   "index": 33,
-  "nameEn": "Overlord of the Boilerbilges",
+  "nameEn": "Cori-Steel Cutter",
   "aliases": [],
-  "nameJa": "ボイラービルジの大主",
+  "nameJa": "コーリ鋼の短刀",
   "colorGroup": "Red",
-  "mv": 6,
+  "mv": 2,
   "manaCost": [
-   "4",
-   "R",
+   "1",
    "R"
   ],
-  "type": "Creature",
-  "typeEn": "Enchantment Creature — Avatar Horror",
-  "typeJa": "クリーチャー・エンチャント — アバター・ホラー",
-  "textEn": "Impending 4—{2}{R}{R} (If you cast this spell for its impending cost, it enters with four time counters and isn't a creature until the last is removed. At the beginning of your end step, remove a time counter from it.)\nWhenever this permanent enters or attacks, it deals 4 damage to any target.",
-  "textJa": "兆候４ — {2}{R}{R}（これの兆候コストでこの呪文を唱えたなら、これは時間カウンター４個が置かれた状態で戦場に出て、最後の時間カウンターが取り除かれるまで、これはクリーチャーではない。あなたの終了ステップの開始時に、これの上から時間カウンター１個を取り除く。\nボイラービルジの大主が戦場に出るか攻撃するたび、１つを対象とする。これはそれに４点のダメージを与える。",
+  "type": "Artifact",
+  "typeEn": "Artifact — Equipment",
+  "typeJa": "アーティファクト — 装備品",
+  "textEn": "Equipped creature gets +1/+1 and has trample and haste.\nFlurry — Whenever you cast your second spell each turn, create a 1/1 white Monk creature token with prowess. You may attach this Equipment to it. (Whenever you cast a noncreature spell, the token gets +1/+1 until end of turn.)\nEquip {1}{R}",
+  "textJa": "装備しているクリーチャーは＋１/＋１の修整を受けトランプルと速攻を持つ。\n疾風 ― あなたが各ターン内のあなたの２つ目の呪文を唱えるたび、果敢を持つ白の１/１のモンク・クリーチャー・トークン１体を生成する。この装備品をそれにつけてもよい。（あなたがクリーチャーでない呪文１つを唱えるたび、ターン終了時まで、そのトークンは＋１/＋１の修整を受ける。）\n装備{1}{R}",
   "imagesJa": [
-   "https://cards.scryfall.io/normal/front/8/e/8ebc59ce-2f84-48f3-9051-5866bef6177f.jpg?1782784981"
+   "https://cards.scryfall.io/normal/front/0/9/09b23d79-15d5-4691-87ae-069cbf1e2257.jpg?1782775445"
   ],
-  "smallJa": "https://cards.scryfall.io/small/front/8/e/8ebc59ce-2f84-48f3-9051-5866bef6177f.jpg?1782784981",
+  "smallJa": "https://cards.scryfall.io/small/front/0/9/09b23d79-15d5-4691-87ae-069cbf1e2257.jpg?1782775445",
   "imagesEn": [
-   "https://cards.scryfall.io/normal/front/d/5/d58d3545-043a-457a-8324-facc3c2363ec.jpg?1783909466"
+   "https://cards.scryfall.io/normal/front/4/9/490eb213-9ae2-4b45-abec-6f1dfc83792a.jpg?1783907363"
   ],
-  "smallEn": "https://cards.scryfall.io/small/front/d/5/d58d3545-043a-457a-8324-facc3c2363ec.jpg?1783909466",
-  "pairs": []
+  "smallEn": "https://cards.scryfall.io/small/front/4/9/490eb213-9ae2-4b45-abec-6f1dfc83792a.jpg?1783907363",
+  "pairs": [
+   "UR"
+  ]
  },
  {
   "index": 34,
@@ -1047,6 +1048,7 @@
   ],
   "smallEn": "https://cards.scryfall.io/small/front/5/b/5b2198b7-ba8f-4097-89c9-d6644feb70bd.jpg?1787738918",
   "pairs": [
+   "GW",
    "BG"
   ]
  },
@@ -2393,54 +2395,59 @@
  },
  {
   "index": 87,
-  "nameEn": "Evolved Sleeper",
+  "nameEn": "Orcish Bowmasters",
   "aliases": [],
-  "nameJa": "進化した潜伏工作員",
+  "nameJa": "オークの弓使い",
   "colorGroup": "Black",
-  "mv": 1,
+  "mv": 2,
   "manaCost": [
+   "1",
    "B"
   ],
   "type": "Creature",
-  "typeEn": "Creature — Human",
-  "typeJa": "クリーチャー — 人間",
-  "textEn": "{B}: This creature becomes a Human Cleric with base power and toughness 2/2.\n{1}{B}: If this creature is a Cleric, put a deathtouch counter on it and it becomes a Phyrexian Human Cleric with base power and toughness 3/3.\n{1}{B}{B}: If this creature is a Phyrexian, put a +1/+1 counter on it, then you draw a card and you lose 1 life.",
-  "textJa": "{B}：進化した潜伏工作員は基本のパワーとタフネスが２/２の人間・クレリックになる。\n{1}{B}：進化した潜伏工作員がクレリックであるなら、これの上に接死カウンター１個を置く。これは基本のパワーとタフネスが３/３のファイレクシアン・人間・クレリックになる。\n{1}{B}{B}：進化した潜伏工作員がファイレクシアンであるなら、これの上に＋１/＋１カウンター１個を置く。その後、あなたはカード１枚を引き、１点のライフを失う。",
+  "typeEn": "Creature — Orc Archer",
+  "typeJa": "クリーチャー — オーク・射手",
+  "textEn": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+  "textJa": "瞬速\nオークの弓使いが戦場に出たとき、ならびに、対戦相手が自分の各ドロー・ステップ内で最初に引くカード以外のカード１枚を引くたび、クリーチャーやプレインズウォーカーやプレイヤーのうち１つを対象とする。オークの弓使いはそれに１点のダメージを与える。その後、オーク動員１を行う。",
   "imagesJa": [
-   "https://cards.scryfall.io/normal/front/d/f/dfe5d68f-529c-4ab7-ae98-773ec75e1092.jpg?1782844795"
+   "https://cards.scryfall.io/normal/front/0/4/04b0be49-e5bc-4499-9a9b-db8dbd090202.jpg?1782820004"
   ],
-  "smallJa": "https://cards.scryfall.io/small/front/d/f/dfe5d68f-529c-4ab7-ae98-773ec75e1092.jpg?1782844795",
+  "smallJa": "https://cards.scryfall.io/small/front/0/4/04b0be49-e5bc-4499-9a9b-db8dbd090202.jpg?1782820004",
   "imagesEn": [
-   "https://cards.scryfall.io/normal/front/5/7/57c7253c-eb58-4b89-b1ae-a025e8ad1c20.jpg?1783921190"
+   "https://cards.scryfall.io/normal/front/d/e/de2de055-5246-408b-80fe-cd01688c145e.jpg?1783916154"
   ],
-  "smallEn": "https://cards.scryfall.io/small/front/5/7/57c7253c-eb58-4b89-b1ae-a025e8ad1c20.jpg?1783921190",
-  "pairs": []
+  "smallEn": "https://cards.scryfall.io/small/front/d/e/de2de055-5246-408b-80fe-cd01688c145e.jpg?1783916154",
+  "pairs": [
+   "BR"
+  ]
  },
  {
   "index": 88,
-  "nameEn": "Figure of Fable",
+  "nameEn": "Forth Eorlingas!",
   "aliases": [],
-  "nameJa": "寓話の大立者",
+  "nameJa": "進め、エオルの家の子よ！",
   "colorGroup": "Multicolored",
-  "mv": 1,
+  "mv": 2,
   "manaCost": [
-   "GW"
+   "X",
+   "R",
+   "W"
   ],
-  "type": "Creature",
-  "typeEn": "Creature — Kithkin",
-  "typeJa": null,
-  "textEn": "{G/W}: This creature becomes a Kithkin Scout with base power and toughness 2/3.\n{1}{G/W}{G/W}: If this creature is a Scout, it becomes a Kithkin Soldier with base power and toughness 4/5.\n{3}{G/W}{G/W}{G/W}: If this creature is a Soldier, it becomes a Kithkin Avatar with base power and toughness 7/8 and protection from each of your opponents.",
-  "textJa": "{G/W}：このクリーチャーは基本のパワーとタフネスが２/３のキスキン・スカウトになる。\n{1}{G/W}{G/W}：このクリーチャーがスカウトであるなら、これは基本のパワーとタフネスが４/５のキスキン・兵士になる。\n{3}{G/W}{G/W}{G/W}：このクリーチャーが兵士であるなら、これはプロテクション（各対戦相手）を持ち基本のパワーとタフネスが７/８のキスキン・アバターになる。",
+  "type": "Sorcery",
+  "typeEn": "Sorcery",
+  "typeJa": "ソーサリー",
+  "textEn": "Create X 2/2 red Human Knight creature tokens with trample and haste.\nWhenever one or more creatures you control deal combat damage to one or more players this turn, you become the monarch.",
+  "textJa": "トランプルと速攻を持つ赤の２/２の人間・騎士・クリーチャー・トークンＸ体を生成する。\nこのターン、あなたがコントロールしている１体以上のクリーチャーが１人以上のプレイヤーに戦闘ダメージを与えるたび、あなたが統治者になる。",
   "imagesJa": [
-   "https://cards.scryfall.io/normal/front/1/4/14892800-7953-43bf-85ad-e7900d8e5a06.jpg?1791677625"
+   "https://cards.scryfall.io/normal/front/7/e/7eb19c56-8a2f-4bd8-be3d-b71b25a3c98b.jpg?1782819598"
   ],
-  "smallJa": "https://cards.scryfall.io/small/front/1/4/14892800-7953-43bf-85ad-e7900d8e5a06.jpg?1791677625",
+  "smallJa": "https://cards.scryfall.io/small/front/7/e/7eb19c56-8a2f-4bd8-be3d-b71b25a3c98b.jpg?1782819598",
   "imagesEn": [
-   "https://cards.scryfall.io/normal/front/e/0/e0ef33dd-5f6d-48fa-8ef6-a8092868d50f.jpg?1783904409"
+   "https://cards.scryfall.io/normal/front/0/6/06c053d3-028e-4961-93a5-5b7bb5a8601c.jpg?1783916020"
   ],
-  "smallEn": "https://cards.scryfall.io/small/front/e/0/e0ef33dd-5f6d-48fa-8ef6-a8092868d50f.jpg?1783904409",
+  "smallEn": "https://cards.scryfall.io/small/front/0/6/06c053d3-028e-4961-93a5-5b7bb5a8601c.jpg?1783916020",
   "pairs": [
-   "GW"
+   "RW"
   ]
  },
  {
@@ -3039,9 +3046,9 @@
  },
  {
   "index": 110,
-  "nameEn": "Woe Strider",
+  "nameEn": "Preacher of the Schism",
   "aliases": [],
-  "nameJa": "悲哀の徘徊者",
+  "nameJa": "分派の説教者",
   "colorGroup": "Black",
   "mv": 3,
   "manaCost": [
@@ -3049,18 +3056,18 @@
    "B"
   ],
   "type": "Creature",
-  "typeEn": "Creature — Horror",
-  "typeJa": "クリーチャー — ホラー",
-  "textEn": "When this creature enters, create a 0/1 white Goat creature token.\nSacrifice another creature: Scry 1.\nEscape—{3}{B}{B}, Exile four other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)\nThis creature escapes with two +1/+1 counters on it.",
-  "textJa": "このクリーチャーが戦場に出たとき、白の０/１のヤギ・クリーチャー・トークン１体を生成する。\nこれでないクリーチャー１体を生け贄に捧げる：占術１を行う。\n脱出―{3}{B}{B}, あなたの墓地にありこれでないカード４枚を追放する。（あなたの墓地にあるこのカードを脱出コストで唱えてもよい。）\nこのクリーチャーは＋１/＋１カウンター２個が置かれた状態で脱出する。",
+  "typeEn": "Creature — Vampire Cleric",
+  "typeJa": "クリーチャー — 吸血鬼・クレリック",
+  "textEn": "Deathtouch\nWhenever this creature attacks the player with the most life or tied for most life, create a 1/1 white Vampire creature token with lifelink.\nWhenever this creature attacks while you have the most life or are tied for most life, you draw a card and you lose 1 life.",
+  "textJa": "接死\n分派の説教者が最多あるいは最多と同点のライフを持っているプレイヤーを攻撃するたび、絆魂を持つ白の１/１の吸血鬼・クリーチャー・トークン１体を生成する。\nあなたが最多あるいは最多と同点のライフを持っている間に分派の説教者が攻撃するたび、あなたはカード１枚を引き、１点のライフを失う。",
   "imagesJa": [
-   "https://cards.scryfall.io/normal/front/a/a/aa776ea0-07d1-4ff1-af31-6a5e03eea01d.jpg?1782759186"
+   "https://cards.scryfall.io/normal/front/6/4/64b8a9b0-bf05-41dd-9569-7e53917003ea.jpg?1782808520"
   ],
-  "smallJa": "https://cards.scryfall.io/small/front/a/a/aa776ea0-07d1-4ff1-af31-6a5e03eea01d.jpg?1782759186",
+  "smallJa": "https://cards.scryfall.io/small/front/6/4/64b8a9b0-bf05-41dd-9569-7e53917003ea.jpg?1782808520",
   "imagesEn": [
-   "https://cards.scryfall.io/normal/front/3/4/3457b558-b35b-49fd-b499-b1ec755f86ce.jpg?1783931556"
+   "https://cards.scryfall.io/normal/front/a/e/ae85a6fd-0376-4416-b189-ced1599944ff.jpg?1783907483"
   ],
-  "smallEn": "https://cards.scryfall.io/small/front/3/4/3457b558-b35b-49fd-b499-b1ec755f86ce.jpg?1783931556",
+  "smallEn": "https://cards.scryfall.io/small/front/a/e/ae85a6fd-0376-4416-b189-ced1599944ff.jpg?1783907483",
   "pairs": [
    "WB"
   ]
@@ -4791,9 +4798,9 @@
  },
  {
   "index": 177,
-  "nameEn": "Ursine Monstrosity",
+  "nameEn": "Surrak, Elusive Hunter",
   "aliases": [],
-  "nameJa": "熊の怪物",
+  "nameJa": "神出鬼没の狩人、スーラク",
   "colorGroup": "Green",
   "mv": 3,
   "manaCost": [
@@ -4801,18 +4808,18 @@
    "G"
   ],
   "type": "Creature",
-  "typeEn": "Creature — Bear Mutant",
-  "typeJa": "クリーチャー — 熊・ミュータント",
-  "textEn": "Trample\nAt the beginning of combat on your turn, mill a card and choose an opponent at random. This creature attacks that player this combat if able. Until end of turn, this creature gains indestructible and gets +1/+1 for each card type among cards in your graveyard.",
-  "textJa": "トランプル\nあなたのターンの戦闘の開始時に、カード１枚を切削し対戦相手１人を無作為に選ぶ。この戦闘で、熊の怪物は可能ならそのプレイヤーを攻撃する。ターン終了時まで、熊の怪物は破壊不能を得、あなたの墓地にあるカードの中のカード・タイプ１種類につき＋１/＋１の修整を受ける。",
+  "typeEn": "Legendary Creature — Human Warrior",
+  "typeJa": "伝説のクリーチャー — 人間・戦士",
+  "textEn": "This spell can't be countered.\nTrample\nWhenever a creature you control or a creature spell you control becomes the target of a spell or ability an opponent controls, draw a card.",
+  "textJa": "この呪文は打ち消されない。\nトランプル\nあなたがコントロールしていて、クリーチャーかクリーチャー・呪文である１つが、対戦相手がコントロールしている呪文や能力の対象になるたび、カード１枚を引く。",
   "imagesJa": [
-   "https://cards.scryfall.io/normal/front/d/6/d62157f8-e23c-4095-bf55-0927a9e27031.jpg?1782787084"
+   "https://cards.scryfall.io/normal/front/0/d/0d333c3f-ffed-4f1b-87b9-4e969e4f206a.jpg?1782775208"
   ],
-  "smallJa": "https://cards.scryfall.io/small/front/d/6/d62157f8-e23c-4095-bf55-0927a9e27031.jpg?1782787084",
+  "smallJa": "https://cards.scryfall.io/small/front/0/d/0d333c3f-ffed-4f1b-87b9-4e969e4f206a.jpg?1782775208",
   "imagesEn": [
-   "https://cards.scryfall.io/normal/front/7/3/73cc6df4-3564-4ace-bf8a-eac3e62d725a.jpg?1783909653"
+   "https://cards.scryfall.io/normal/front/e/4/e4775a26-0b66-40e9-8f64-41d9308ca032.jpg?1783907332"
   ],
-  "smallEn": "https://cards.scryfall.io/small/front/7/3/73cc6df4-3564-4ace-bf8a-eac3e62d725a.jpg?1783909653",
+  "smallEn": "https://cards.scryfall.io/small/front/e/4/e4775a26-0b66-40e9-8f64-41d9308ca032.jpg?1783907332",
   "pairs": [
    "RG"
   ]

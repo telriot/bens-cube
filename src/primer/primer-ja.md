@@ -22,7 +22,7 @@
 *多色カード：[[Kolaghan's Command]]、[[Dreadbore]]*
 
 - **アグロ**：[[Kari Zev, Skyship Raider]]、[[Dragon's Rage Channeler]]、[[Knight of the Ebon Legion]]、[[Deep-Cavern Bat]]、[[Caustic Bronco]]、[[Kellan, Planar Trailblazer]]、[[Inti, Seneschal of the Sun]]。火力で締める。
-- **除去ミッドレンジ**：[[Kolaghan's Command]]、[[Dreadbore]]、[[Bonecrusher Giant]]、[[Ravenous Chupacabra]]、[[Murderous Rider]]。すべて2対1。
+- **除去ミッドレンジ**：[[Kolaghan's Command]]、[[Dreadbore]]、[[Orcish Bowmasters]]、[[Bonecrusher Giant]]、[[Ravenous Chupacabra]]、[[Murderous Rider]]。すべて2対1。
 - **アグロの手札捨てからリアニメイト**：[[Inti, Seneschal of the Sun]]、[[Fear of Missing Out]]、[[Seasoned Pyromancer]]、[[Fable of the Mirror-Breaker]]、[[Bitter Triumph]]、[[Kolaghan's Command]]で[[Fury]]、[[Harvester of Misery]]、[[Shriekmaw]]を捨て、[[Reanimate]]で戻す。
 
 ### {R}{G} 赤緑
@@ -30,14 +30,14 @@
 *多色カード：[[Wrenn and Six]]、[[Minsc & Boo, Timeless Heroes]]*
 
 - **土地／上陸**：フェッチランド、[[Wrenn and Six]]、[[Titania, Protector of Argoth]]、[[Baloth Prime]]、[[Leonard McCoy, Country Doctor]]、[[Icetill Explorer]]。
-- **強化＋トランプル**：[[Tifa Lockhart]]、[[Minsc & Boo, Timeless Heroes]]、[[Monstrous Rage]]、[[Primal Might]]、[[Ursine Monstrosity]]。
+- **強化＋トランプル**：[[Tifa Lockhart]]、[[Minsc & Boo, Timeless Heroes]]、[[Monstrous Rage]]、[[Primal Might]]、[[Surrak, Elusive Hunter]]。
 - **モンスターズ**：[[Birds of Paradise]]と[[Noble Hierarch]]から[[Questing Beast]]、[[Minsc & Boo, Timeless Heroes]]、[[Agonasaur Rex]]、[[Nova Hellkite]]へ。
 
 ### {G}{W} 緑白
 
-*多色カード：[[Figure of Fable]]、[[Okoye, Mighty and Adored]]*
+*多色カード：[[Okoye, Mighty and Adored]]*
 
-- **+1/+1カウンター**：[[Luminarch Aspirant]]、[[Figure of Fable]]、[[Okoye, Mighty and Adored]]、[[Leonard McCoy, Country Doctor]]、[[Court of Garenbrig]]、[[Guide of Souls]]、[[Lion Sash]]。
+- **+1/+1カウンター**：[[Luminarch Aspirant]]、[[Scavenging Ooze]]、[[Okoye, Mighty and Adored]]、[[Leonard McCoy, Country Doctor]]、[[Court of Garenbrig]]、[[Guide of Souls]]、[[Lion Sash]]。
 - **[[Rhys, the Evermore]]のカウンター除去**：[[Rhys, the Evermore]]が[[Baloth Prime]]の麻痺カウンター6個と[[Bristlebane Battler]]の-1/-1カウンター5個を取り除く。
 - **土地の生け贄**：[[Sylvan Safekeeper]]とフェッチランドで[[Baloth Prime]]と[[Titania, Protector of Argoth]]を動かす。[[Springheart Nantuko]]は上陸でコピー。
 - **統治者ビートダウン**：[[Okoye, Mighty and Adored]]と[[Palace Jailer]]で統治者になり、[[Mother of Runes]]、[[Phelia, Exuberant Shepherd]]、[[Steel Seraph]]で守る。
@@ -46,7 +46,7 @@
 
 *多色カード：[[Lingering Souls]]、[[Cloak and Dagger, Entwined]]*
 
-- **トークン＋[[Skullclamp]]**：[[Lingering Souls]]、[[Woe Strider]]、[[Blade Splicer]]、[[Overlord of the Mistmoors]]。
+- **トークン＋[[Skullclamp]]**：[[Lingering Souls]]、[[Preacher of the Schism]]、[[Blade Splicer]]、[[Overlord of the Mistmoors]]。
 - **ハンデス・ミッドレンジ**：[[Thoughtseize]]、[[Inquisition of Kozilek]]、[[Grief]]、[[Cloak and Dagger, Entwined]]、[[Elite Spellbinder]]、軽い除去。
 - **小型アグロ**：[[Adanto Vanguard]]、[[Mother of Runes]]、[[Luminarch Aspirant]]、[[Knight of the Ebon Legion]]、[[Deep-Cavern Bat]]、[[Guide of Souls]]。
 
@@ -54,7 +54,7 @@
 
 *多色カード：[[Expressive Iteration]]、[[Flame of Anor]]*
 
-- **呪文テンポ**：[[Dragon's Rage Channeler]]、[[Snapcaster Mage]]、[[Expressive Iteration]]、軽い火力と打ち消し。
+- **呪文テンポ**：[[Dragon's Rage Channeler]]、[[Snapcaster Mage]]、[[Cori-Steel Cutter]]、[[Expressive Iteration]]、軽い火力と打ち消し。
 - **火力コントロール**：打ち消しと火力、[[Chandra, Torch of Defiance]]、[[Fable of the Mirror-Breaker]]、[[Jace, the Mind Sculptor]]。終盤に勝つ。
 
 ### {B}{G} 黒緑
@@ -67,9 +67,9 @@
 
 ### {R}{W} 赤白
 
-*多色カード：[[Figure of Destiny]]、[[Phlage, Titan of Fire's Fury]]、[[Ajani, Nacatl Pariah]]*
+*多色カード：[[Figure of Destiny]]、[[Forth Eorlingas!]]、[[Phlage, Titan of Fire's Fury]]、[[Ajani, Nacatl Pariah]]*
 
-- **火力アグロ**：[[Figure of Destiny]]、[[Ajani, Nacatl Pariah]]、[[Kari Zev, Skyship Raider]]、[[Zidane Tribal]]、[[Adanto Vanguard]]、[[Lightning Bolt]]、[[Chain Lightning]]、[[Burst Lightning]]。
+- **火力アグロ**：[[Figure of Destiny]]、[[Ajani, Nacatl Pariah]]、[[Kari Zev, Skyship Raider]]、[[Zidane Tribal]]、[[Adanto Vanguard]]、[[Forth Eorlingas!]]、[[Lightning Bolt]]、[[Chain Lightning]]、[[Burst Lightning]]。
 - **ミッドレンジ・バリュー**：[[Phlage, Titan of Fire's Fury]]、[[Fable of the Mirror-Breaker]]、[[Bonecrusher Giant]]、[[Seasoned Pyromancer]]、[[The Wandering Emperor]]。
 
 ### {G}{U} 緑青
@@ -91,14 +91,14 @@
 | [[Nadu, Winged Wisdom]] + [[Leonard McCoy, Country Doctor]] | [[Nadu, Winged Wisdom]]で出た土地が[[Leonard McCoy, Country Doctor]]の上陸を誘発し、それがクリーチャーを対象にして、また[[Nadu, Winged Wisdom]]が誘発します。 |
 | [[Nadu, Winged Wisdom]] + [[Sylvan Safekeeper]] + [[Titania, Protector of Argoth]]／[[Baloth Prime]] | 生け贄にした土地1枚ごとに、クリーチャーを対象にして（[[Nadu, Winged Wisdom]]でカードか土地）、トークンも出ます。そのトークンがまた次の対象になります。 |
 | [[Ephemerate]]／[[Restoration Angel]] + 想起した[[Solitude]]、[[Grief]]、[[Fury]]、[[Shriekmaw]]、[[Mulldrifter]] | 想起の生け贄に対応して明滅させると、クリーチャーが残り、ETBが2回起きます。 |
-| [[Phelia, Exuberant Shepherd]] + impendingコストで唱えた[[Overlord of the Mistmoors]]／[[Overlord of the Boilerbilges]] | [[Phelia, Exuberant Shepherd]]の攻撃で自分のOverlordを追放すると、ターン終了時に完全なクリーチャーとして戻り、ETBももう一度起きます（impending中のOverlordはクリーチャーではないので、[[Ephemerate]]と[[Restoration Angel]]では対象にできません）。 |
+| [[Phelia, Exuberant Shepherd]] + impendingコストで唱えた[[Overlord of the Mistmoors]] | [[Phelia, Exuberant Shepherd]]の攻撃で自分のOverlordを追放すると、ターン終了時に完全なクリーチャーとして戻り、ETBももう一度起きます（impending中のOverlordはクリーチャーではないので、[[Ephemerate]]と[[Restoration Angel]]では対象にできません）。 |
 | [[Reanimate]] + [[Solitude]]、[[Grief]]、[[Fury]]、[[Shriekmaw]]、[[Mulldrifter]]、[[Harvester of Misery]]、[[Agonasaur Rex]] | 1〜2ターン目に想起する、捨てる（[[Bitter Triumph]]、[[Psychic Frog]]、[[Harvester of Misery]]自身の能力）、またはサイクリングしてから、[[Reanimate]]で2回目の誘発と本体を得ます。 |
 | [[Emperor of Bones]] + +1/+1カウンターを置く手段 | [[Luminarch Aspirant]]、[[Okoye, Mighty and Adored]]、[[Court of Garenbrig]]、[[Leonard McCoy, Country Doctor]]、[[Minsc & Boo, Timeless Heroes]]でカウンターが置かれるたびに、追放したクリーチャーが戻ってきます。[[Rhys, the Evermore]]でカウンターを取り除けば、もう一度適応できます。 |
 | [[Fable of the Mirror-Breaker]]（裏面）+ [[Ravenous Chupacabra]]、[[Fury]]、[[Shriekmaw]]、[[Mulldrifter]] | 毎ターン速攻付きのコピー：毎ターン除去、4点、または2枚ドロー。 |
 | [[Eternal Witness]] + [[Ephemerate]] | 反復で[[Eternal Witness]]を明滅させ、[[Ephemerate]]を手札に戻します。2ターンに1マナで、明滅とカード1枚の回収。 |
 | [[Brainstorm]]、[[Ponder]]、[[Jace, the Mind Sculptor]] + [[Metamorphosis Fanatic]] | [[Metamorphosis Fanatic]]を一番上に置いて次のターンに引けば、2マナの奇跡でクリーチャーを絆魂付きで戻せます。 |
 | [[Tamiyo, Inquisitive Student]] + [[Brainstorm]] | [[Brainstorm]]でそのターン3枚目を引くので、すぐに変身し、-3で[[Brainstorm]]を回収できます。 |
-| [[Skullclamp]] + タフネス1の体 | [[Lingering Souls]]、[[Woe Strider]]、[[Seasoned Pyromancer]]、[[Occult Epiphany]]、[[Springheart Nantuko]]、[[Overlord of the Mistmoors]]のトークン、[[Ajani, Nacatl Pariah]]のCat、マナ・クリーチャーで、{1}につき2枚。毎ターンblitzで唱え直す[[Tenacious Underdog]]なら3枚。 |
+| [[Skullclamp]] + タフネス1の体 | [[Lingering Souls]]、[[Preacher of the Schism]]、[[Orcish Bowmasters]]、[[Cori-Steel Cutter]]、[[Seasoned Pyromancer]]、[[Occult Epiphany]]、[[Springheart Nantuko]]、[[Overlord of the Mistmoors]]のトークン、[[Ajani, Nacatl Pariah]]のCat、マナ・クリーチャーで、{1}につき2枚。毎ターンblitzで唱え直す[[Tenacious Underdog]]なら3枚。 |
 | [[Minsc & Boo, Timeless Heroes]] + [[Skullclamp]] | Booは毎アップキープ戻ってくるので、毎ターン2枚。またはBooを+1で4/4にして、次のターンに-2：4点と4枚ドロー。 |
 | [[Springheart Nantuko]]（授与）+ [[Ravenous Chupacabra]]、[[Eternal Witness]]、[[Mulldrifter]] | 上陸のたびに{1}{G}でコピー。フェッチランドは上陸を2回誘発します。 |
 | [[Strip Mine]] + [[Wrenn and Six]]／[[Icetill Explorer]] | [[Wrenn and Six]]の+1で[[Strip Mine]]を手札に戻すか、[[Icetill Explorer]]で墓地からプレイし直せば、毎ターン土地を1枚破壊できます。 |

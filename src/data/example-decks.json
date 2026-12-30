@@ -85,7 +85,7 @@
     "lands": ["Blackcleave Cliffs", "Blood Crypt", "Bloodstained Mire", "Prismatic Vista"],
     "basics": { "Swamp": 4, "Mountain": 8 },
     "spells": {
-      "creature": ["Dragon's Rage Channeler", "Kellan, Planar Trailblazer", "Knight of the Ebon Legion", "Zidane Tribal", "Caustic Bronco", "Deep-Cavern Bat", "Emperor of Bones", "Inti, Seneschal of the Sun", "Kari Zev, Skyship Raider", "Barrowgoyf", "Bonecrusher Giant", "Seasoned Pyromancer", "Headliner Scarlett", "Pyrogoyf", "Fury"],
+      "creature": ["Dragon's Rage Channeler", "Kellan, Planar Trailblazer", "Knight of the Ebon Legion", "Zidane Tribal", "Caustic Bronco", "Deep-Cavern Bat", "Inti, Seneschal of the Sun", "Kari Zev, Skyship Raider", "Orcish Bowmasters", "Barrowgoyf", "Bonecrusher Giant", "Seasoned Pyromancer", "Headliner Scarlett", "Pyrogoyf", "Fury"],
       "removal": ["Burst Lightning", "Chain Lightning", "Fatal Push", "Lightning Bolt", "Bitter Triumph", "Kolaghan's Command", "Chandra, Torch of Defiance"],
       "draw": ["Fable of the Mirror-Breaker"],
       "other": ["Thoughtseize"]
@@ -104,7 +104,7 @@
     "lands": ["Blackcleave Cliffs", "Blood Crypt", "Bloodstained Mire", "Prismatic Vista"],
     "basics": { "Swamp": 7, "Mountain": 6 },
     "spells": {
-      "creature": ["Zidane Tribal", "Deep-Cavern Bat", "Inti, Seneschal of the Sun", "Barrowgoyf", "Bonecrusher Giant", "Murderous Rider", "Seasoned Pyromancer", "Pyrogoyf", "Ravenous Chupacabra", "Fury", "Shriekmaw"],
+      "creature": ["Zidane Tribal", "Deep-Cavern Bat", "Orcish Bowmasters", "Barrowgoyf", "Bonecrusher Giant", "Murderous Rider", "Seasoned Pyromancer", "Pyrogoyf", "Ravenous Chupacabra", "Fury", "Shriekmaw"],
       "removal": ["Fatal Push", "Lightning Bolt", "Bitter Triumph", "Dreadbore", "Kolaghan's Command", "Chandra, Torch of Defiance"],
       "draw": ["Skullclamp", "Smuggler's Copter", "Fable of the Mirror-Breaker"],
       "other": ["Inquisition of Kozilek", "Reanimate", "Thoughtseize"]
@@ -121,7 +121,7 @@
     "lands": ["Copperline Gorge", "Stomping Ground", "Wooded Foothills", "Prismatic Vista"],
     "basics": { "Mountain": 4, "Forest": 8 },
     "spells": {
-      "creature": ["Birds of Paradise", "Noble Hierarch", "Zidane Tribal", "Fanatic of Rhonas", "Leonard McCoy, Country Doctor", "Springheart Nantuko", "Tifa Lockhart", "Sentinel of the Nameless City", "Ursine Monstrosity", "Icetill Explorer", "Pyrogoyf", "Questing Beast", "Agonasaur Rex", "Fury", "Nova Hellkite", "Titania, Protector of Argoth"],
+      "creature": ["Birds of Paradise", "Noble Hierarch", "Zidane Tribal", "Fanatic of Rhonas", "Leonard McCoy, Country Doctor", "Springheart Nantuko", "Tifa Lockhart", "Sentinel of the Nameless City", "Surrak, Elusive Hunter", "Icetill Explorer", "Pyrogoyf", "Questing Beast", "Agonasaur Rex", "Fury", "Nova Hellkite", "Titania, Protector of Argoth"],
       "removal": ["Chain Lightning", "Lightning Bolt", "Primal Might", "Minsc & Boo, Timeless Heroes"],
       "draw": ["Skullclamp", "Once Upon a Time"],
       "other": ["Court of Garenbrig", "Nissa, Ascended Animist"]
@@ -139,7 +139,7 @@
     "lands": ["Copperline Gorge", "Stomping Ground", "Wooded Foothills", "Prismatic Vista"],
     "basics": { "Mountain": 7, "Forest": 5 },
     "spells": {
-      "creature": ["Noble Hierarch", "Zidane Tribal", "Fear of Missing Out", "Inti, Seneschal of the Sun", "Leonard McCoy, Country Doctor", "Tifa Lockhart", "Bonecrusher Giant", "Laelia, the Blade Reforged", "Sentinel of the Nameless City", "Tireless Tracker", "Ursine Monstrosity", "Headliner Scarlett", "Pyrogoyf", "Questing Beast", "Fury"],
+      "creature": ["Noble Hierarch", "Zidane Tribal", "Fear of Missing Out", "Inti, Seneschal of the Sun", "Leonard McCoy, Country Doctor", "Tifa Lockhart", "Bonecrusher Giant", "Laelia, the Blade Reforged", "Sentinel of the Nameless City", "Tireless Tracker", "Surrak, Elusive Hunter", "Headliner Scarlett", "Pyrogoyf", "Questing Beast", "Fury"],
       "removal": ["Chain Lightning", "Lightning Bolt", "Primal Might", "Wrenn and Six", "Chandra, Torch of Defiance", "Minsc & Boo, Timeless Heroes"],
       "draw": ["Smuggler's Copter"],
       "other": ["Monstrous Rage", "Court of Garenbrig"]
@@ -157,7 +157,7 @@
     "lands": ["Razorverge Thicket", "Temple Garden", "Windswept Heath", "Prismatic Vista"],
     "basics": { "Forest": 4, "Plains": 8 },
     "spells": {
-      "creature": ["Figure of Fable", "Guide of Souls", "Mother of Runes", "Ajani, Nacatl Pariah", "Leonard McCoy, Country Doctor", "Lion Sash", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Sentinel of the Nameless City", "Skyclave Apparition", "Okoye, Mighty and Adored", "Palace Jailer", "Questing Beast", "Solitude", "Steel Seraph"],
+      "creature": ["Guide of Souls", "Mother of Runes", "Ajani, Nacatl Pariah", "Leonard McCoy, Country Doctor", "Lion Sash", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Scavenging Ooze", "Sentinel of the Nameless City", "Skyclave Apparition", "Okoye, Mighty and Adored", "Palace Jailer", "Questing Beast", "Solitude", "Steel Seraph"],
       "removal": ["Erode", "Path to Exile", "Swords to Plowshares", "Sheltered by Ghosts", "The Wandering Emperor"],
       "draw": ["Reprieve"],
       "other": ["Ephemerate", "Court of Garenbrig", "Lingering Souls"]
@@ -182,7 +182,7 @@
       "other": ["Ephemerate", "Court of Garenbrig"]
     },
     "backups": {
-      "creature": ["Fanatic of Rhonas", "Luminarch Aspirant", "Ajani, Nacatl Pariah", "Figure of Fable"],
+      "creature": ["Fanatic of Rhonas", "Luminarch Aspirant", "Ajani, Nacatl Pariah", "Six"],
       "removal": ["The Wandering Emperor", "Erode", "Sheltered by Ghosts", "Primal Might"],
       "draw": ["Skullclamp", "Smuggler's Copter", "Reprieve"],
       "other": ["Nissa, Ascended Animist"]
@@ -195,7 +195,7 @@
     "lands": ["Concealed Courtyard", "Godless Shrine", "Marsh Flats", "Prismatic Vista"],
     "basics": { "Plains": 8, "Swamp": 4 },
     "spells": {
-      "creature": ["Guide of Souls", "Knight of the Ebon Legion", "Mother of Runes", "Adanto Vanguard", "Ajani, Nacatl Pariah", "Deep-Cavern Bat", "Emperor of Bones", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Barrowgoyf", "Elite Spellbinder", "Skyclave Apparition", "Palace Jailer", "Shriekmaw", "Solitude"],
+      "creature": ["Guide of Souls", "Knight of the Ebon Legion", "Mother of Runes", "Adanto Vanguard", "Ajani, Nacatl Pariah", "Deep-Cavern Bat", "Luminarch Aspirant", "Orcish Bowmasters", "Phelia, Exuberant Shepherd", "Barrowgoyf", "Elite Spellbinder", "Skyclave Apparition", "Palace Jailer", "Shriekmaw", "Solitude"],
       "removal": ["Cut Down", "Fatal Push", "Path to Exile", "Swords to Plowshares", "Bitter Triumph", "The Wandering Emperor"],
       "draw": ["Reprieve"],
       "other": ["Thoughtseize", "Lingering Souls"]
@@ -214,7 +214,7 @@
     "lands": ["Concealed Courtyard", "Godless Shrine", "Marsh Flats", "Prismatic Vista"],
     "basics": { "Plains": 7, "Swamp": 6 },
     "spells": {
-      "creature": ["Ajani, Nacatl Pariah", "Deep-Cavern Bat", "Luminarch Aspirant", "Barrowgoyf", "Blade Splicer", "Cloak and Dagger, Entwined", "Elite Spellbinder", "Murderous Rider", "Palace Jailer", "Ravenous Chupacabra", "Solitude", "Overlord of the Mistmoors"],
+      "creature": ["Ajani, Nacatl Pariah", "Deep-Cavern Bat", "Luminarch Aspirant", "Barrowgoyf", "Cloak and Dagger, Entwined", "Elite Spellbinder", "Murderous Rider", "Preacher of the Schism", "Palace Jailer", "Ravenous Chupacabra", "Solitude", "Overlord of the Mistmoors"],
       "removal": ["Fatal Push", "Swords to Plowshares", "Bitter Triumph", "Count Dracula", "The Wandering Emperor"],
       "draw": ["Skullclamp", "Reprieve", "Smuggler's Copter"],
       "other": ["Inquisition of Kozilek", "Thoughtseize", "Lingering Souls"]
@@ -232,11 +232,11 @@
     "lands": ["Spirebluff Canal", "Steam Vents", "Scalding Tarn", "Prismatic Vista"],
     "basics": { "Island": 6, "Mountain": 6 },
     "spells": {
-      "creature": ["Dragon's Rage Channeler", "Tamiyo, Inquisitive Student", "Zidane Tribal", "Snapcaster Mage", "Brazen Borrower", "Laelia, the Blade Reforged", "Seasoned Pyromancer", "Headliner Scarlett", "Pyrogoyf", "Fury"],
+      "creature": ["Dragon's Rage Channeler", "Tamiyo, Inquisitive Student", "Zidane Tribal", "Snapcaster Mage", "Brazen Borrower", "Laelia, the Blade Reforged", "Seasoned Pyromancer", "Pyrogoyf", "Fury"],
       "counter": ["Stern Scolding", "Counterspell", "Mana Leak", "Remand"],
       "removal": ["Burst Lightning", "Chain Lightning", "Lightning Bolt", "Chandra, Torch of Defiance"],
       "draw": ["Ponder", "Preordain", "Expressive Iteration", "Fable of the Mirror-Breaker", "Stock Up"],
-      "other": ["Jace, the Mind Sculptor"]
+      "other": ["Cori-Steel Cutter", "Jace, the Mind Sculptor"]
     },
     "backups": {
       "creature": ["Jace, Vryn's Prodigy", "Malcolm, Alluring Scoundrel", "Inti, Seneschal of the Sun", "Tishana's Tidebinder"],
@@ -290,7 +290,7 @@
     "lands": ["Blooming Marsh", "Overgrown Tomb", "Verdant Catacombs", "Prismatic Vista", "Strip Mine"],
     "basics": { "Swamp": 4, "Forest": 7 },
     "spells": {
-      "creature": ["Birds of Paradise", "Deathrite Shaman", "Noble Hierarch", "Fanatic of Rhonas", "Leonard McCoy, Country Doctor", "Scavenging Ooze", "Barrowgoyf", "Courser of Kruphix", "Eternal Witness", "Sentinel of the Nameless City", "Six", "Tireless Tracker", "Ursine Monstrosity", "Icetill Explorer", "Questing Beast", "Titania, Protector of Argoth"],
+      "creature": ["Birds of Paradise", "Deathrite Shaman", "Noble Hierarch", "Fanatic of Rhonas", "Leonard McCoy, Country Doctor", "Scavenging Ooze", "Barrowgoyf", "Courser of Kruphix", "Eternal Witness", "Sentinel of the Nameless City", "Six", "Tireless Tracker", "Surrak, Elusive Hunter", "Icetill Explorer", "Questing Beast", "Titania, Protector of Argoth"],
       "removal": ["Cut Down", "Fatal Push", "Assassin's Trophy", "Bitter Triumph"],
       "draw": ["Skullclamp", "Once Upon a Time"],
       "other": ["Inquisition of Kozilek", "Court of Garenbrig"]
@@ -312,12 +312,13 @@
       "creature": ["Figure of Destiny", "Mother of Runes", "Zidane Tribal", "Adanto Vanguard", "Ajani, Nacatl Pariah", "Kari Zev, Skyship Raider", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Bonecrusher Giant", "Laelia, the Blade Reforged", "Phlage, Titan of Fire's Fury", "Seasoned Pyromancer", "Skyclave Apparition", "Pyrogoyf", "Fury", "Solitude"],
       "removal": ["Burst Lightning", "Chain Lightning", "Lightning Bolt", "Path to Exile", "Swords to Plowshares", "The Wandering Emperor"],
       "draw": ["Reprieve"],
-      "other": ["Monstrous Rage"]
+      "other": ["Forth Eorlingas!"]
     },
     "backups": {
       "creature": ["Guide of Souls", "Inti, Seneschal of the Sun", "Palace Jailer", "Headliner Scarlett"],
       "removal": ["Balance", "Flame Slash", "Erode"],
-      "draw": ["Fable of the Mirror-Breaker", "Smuggler's Copter", "Skullclamp"]
+      "draw": ["Fable of the Mirror-Breaker", "Smuggler's Copter", "Skullclamp"],
+      "other": ["Monstrous Rage"]
     }
   },
   {
@@ -330,7 +331,7 @@
       "creature": ["Zidane Tribal", "Ajani, Nacatl Pariah", "Bonecrusher Giant", "Elite Spellbinder", "Phlage, Titan of Fire's Fury", "Seasoned Pyromancer", "Skyclave Apparition", "Palace Jailer", "Pyrogoyf", "Fury", "Solitude"],
       "removal": ["Burst Lightning", "Chain Lightning", "Lightning Bolt", "Path to Exile", "Swords to Plowshares", "Chandra, Torch of Defiance", "The Wandering Emperor"],
       "draw": ["Skullclamp", "Reprieve", "Fable of the Mirror-Breaker"],
-      "other": ["Ephemerate", "Lingering Souls"]
+      "other": ["Ephemerate", "Forth Eorlingas!"]
     },
     "backups": {
       "creature": ["Inti, Seneschal of the Sun", "Phelia, Exuberant Shepherd", "Guide of Souls", "Headliner Scarlett"],
