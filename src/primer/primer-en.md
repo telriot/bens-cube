@@ -35,9 +35,9 @@
 
 ### {G}{W} Green-white
 
-*Gold cards: [[Okoye, Mighty and Adored]]*
+*Gold cards: [[Figure of Fable]], [[Okoye, Mighty and Adored]]*
 
-- **+1/+1 counters**: [[Luminarch Aspirant]], [[Scavenging Ooze]], [[Okoye, Mighty and Adored]], [[Leonard McCoy, Country Doctor]], [[Court of Garenbrig]], [[Guide of Souls]], [[Lion Sash]].
+- **+1/+1 counters**: [[Luminarch Aspirant]], [[Figure of Fable]], [[Okoye, Mighty and Adored]], [[Leonard McCoy, Country Doctor]], [[Court of Garenbrig]], [[Guide of Souls]], [[Lion Sash]].
 - **[[Rhys, the Evermore]] counter tricks**: [[Rhys, the Evermore]] strips [[Baloth Prime]]'s six stun counters and [[Bristlebane Battler]]'s five -1/-1 counters.
 - **Land sacrifice**: [[Sylvan Safekeeper]] and fetch lands feed [[Baloth Prime]] and [[Titania, Protector of Argoth]]. [[Springheart Nantuko]] copies on landfall.
 - **Monarch beats**: [[Okoye, Mighty and Adored]] and [[Palace Jailer]] take the crown. [[Mother of Runes]], [[Phelia, Exuberant Shepherd]] and [[Steel Seraph]] keep it.
@@ -67,9 +67,9 @@
 
 ### {R}{W} Red-white
 
-*Gold cards: [[Figure of Destiny]], [[Forth Eorlingas!]], [[Phlage, Titan of Fire's Fury]], [[Ajani, Nacatl Pariah]]*
+*Gold cards: [[Forth Eorlingas!]], [[Phlage, Titan of Fire's Fury]], [[Ajani, Nacatl Pariah]]*
 
-- **Burn aggro**: [[Figure of Destiny]], [[Ajani, Nacatl Pariah]], [[Kari Zev, Skyship Raider]], [[Zidane Tribal]], [[Adanto Vanguard]], [[Forth Eorlingas!]], [[Lightning Bolt]], [[Chain Lightning]], [[Burst Lightning]].
+- **Burn aggro**: [[Ajani, Nacatl Pariah]], [[Kari Zev, Skyship Raider]], [[Zidane Tribal]], [[Adanto Vanguard]], [[Forth Eorlingas!]], [[Lightning Bolt]], [[Chain Lightning]], [[Burst Lightning]].
 - **Midrange value**: [[Phlage, Titan of Fire's Fury]], [[Fable of the Mirror-Breaker]], [[Bonecrusher Giant]], [[Seasoned Pyromancer]], [[The Wandering Emperor]].
 
 ### {G}{U} Green-blue

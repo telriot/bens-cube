@@ -1048,7 +1048,6 @@
   ],
   "smallEn": "https://cards.scryfall.io/small/front/5/b/5b2198b7-ba8f-4097-89c9-d6644feb70bd.jpg?1787738918",
   "pairs": [
-   "GW",
    "BG"
   ]
  },
@@ -1462,33 +1461,6 @@
  },
  {
   "index": 52,
-  "nameEn": "Figure of Destiny",
-  "aliases": [],
-  "nameJa": "運命の大立者",
-  "colorGroup": "Multicolored",
-  "mv": 1,
-  "manaCost": [
-   "RW"
-  ],
-  "type": "Creature",
-  "typeEn": "Creature — Kithkin",
-  "typeJa": "クリーチャー — キスキン",
-  "textEn": "{R/W}: This creature becomes a Kithkin Spirit with base power and toughness 2/2.\n{R/W}{R/W}{R/W}: If this creature is a Spirit, it becomes a Kithkin Spirit Warrior with base power and toughness 4/4.\n{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}: If this creature is a Warrior, it becomes a Kithkin Spirit Warrior Avatar with base power and toughness 8/8, flying, and first strike.",
-  "textJa": "{R/W}：運命の大立者は基本のパワーとタフネスが２/２のキスキン・スピリットになる。\n{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}{R/W}：運命の大立者が戦士であるなら、これは飛行と先制攻撃を持ち基本のパワーとタフネスが８/８のキスキン・スピリット・戦士・アバターになる。",
-  "imagesJa": [
-   "https://cards.scryfall.io/normal/front/1/f/1f043c9e-bc58-49fc-9a54-383280989bbb.jpg?1782847407"
-  ],
-  "smallJa": "https://cards.scryfall.io/small/front/1/f/1f043c9e-bc58-49fc-9a54-383280989bbb.jpg?1782847407",
-  "imagesEn": [
-   "https://cards.scryfall.io/normal/front/0/d/0da69523-cece-425a-b08a-fb27fac29374.jpg?1783942664"
-  ],
-  "smallEn": "https://cards.scryfall.io/small/front/0/d/0da69523-cece-425a-b08a-fb27fac29374.jpg?1783942664",
-  "pairs": [
-   "RW"
-  ]
- },
- {
-  "index": 53,
   "nameEn": "Smuggler's Copter",
   "aliases": [],
   "nameJa": "密輸人の回転翼機",
@@ -1513,7 +1485,7 @@
   "pairs": []
  },
  {
-  "index": 54,
+  "index": 53,
   "nameEn": "Walking Ballista",
   "aliases": [],
   "nameJa": "歩行バリスタ",
@@ -1539,7 +1511,7 @@
   "pairs": []
  },
  {
-  "index": 55,
+  "index": 54,
   "nameEn": "Blood Crypt",
   "aliases": [],
   "nameJa": "血の墓所",
@@ -1562,7 +1534,7 @@
   "pairs": []
  },
  {
-  "index": 56,
+  "index": 55,
   "nameEn": "Breeding Pool",
   "aliases": [],
   "nameJa": "繁殖池",
@@ -1585,7 +1557,7 @@
   "pairs": []
  },
  {
-  "index": 57,
+  "index": 56,
   "nameEn": "Godless Shrine",
   "aliases": [],
   "nameJa": "神無き祭殿",
@@ -1608,7 +1580,7 @@
   "pairs": []
  },
  {
-  "index": 58,
+  "index": 57,
   "nameEn": "Hallowed Fountain",
   "aliases": [],
   "nameJa": "神聖なる泉",
@@ -1631,7 +1603,7 @@
   "pairs": []
  },
  {
-  "index": 59,
+  "index": 58,
   "nameEn": "Overgrown Tomb",
   "aliases": [],
   "nameJa": "草むした墓",
@@ -1654,7 +1626,7 @@
   "pairs": []
  },
  {
-  "index": 60,
+  "index": 59,
   "nameEn": "Sacred Foundry",
   "aliases": [],
   "nameJa": "聖なる鋳造所",
@@ -1677,7 +1649,7 @@
   "pairs": []
  },
  {
-  "index": 61,
+  "index": 60,
   "nameEn": "Steam Vents",
   "aliases": [],
   "nameJa": "蒸気孔",
@@ -1700,7 +1672,7 @@
   "pairs": []
  },
  {
-  "index": 62,
+  "index": 61,
   "nameEn": "Stomping Ground",
   "aliases": [],
   "nameJa": "踏み鳴らされる地",
@@ -1723,7 +1695,7 @@
   "pairs": []
  },
  {
-  "index": 63,
+  "index": 62,
   "nameEn": "Temple Garden",
   "aliases": [],
   "nameJa": "寺院の庭",
@@ -1746,7 +1718,7 @@
   "pairs": []
  },
  {
-  "index": 64,
+  "index": 63,
   "nameEn": "Watery Grave",
   "aliases": [],
   "nameJa": "湿った墓",
@@ -1769,7 +1741,7 @@
   "pairs": []
  },
  {
-  "index": 65,
+  "index": 64,
   "nameEn": "Brazen Borrower",
   "aliases": [],
   "nameJa": "厚かましい借り手",
@@ -1802,7 +1774,7 @@
   ]
  },
  {
-  "index": 66,
+  "index": 65,
   "nameEn": "Murderous Rider",
   "aliases": [],
   "nameJa": "残忍な騎士",
@@ -1835,7 +1807,7 @@
   ]
  },
  {
-  "index": 67,
+  "index": 66,
   "nameEn": "Bonecrusher Giant",
   "aliases": [],
   "nameJa": "砕骨の巨人",
@@ -1867,7 +1839,7 @@
   ]
  },
  {
-  "index": 68,
+  "index": 67,
   "nameEn": "Sentinel of the Nameless City",
   "aliases": [],
   "nameJa": "名もなき都市の歩哨",
@@ -1893,7 +1865,7 @@
   "pairs": []
  },
  {
-  "index": 69,
+  "index": 68,
   "nameEn": "Skyclave Apparition",
   "aliases": [],
   "nameJa": "スカイクレイブの亡霊",
@@ -1922,7 +1894,7 @@
   ]
  },
  {
-  "index": 70,
+  "index": 69,
   "nameEn": "Nissa, Ascended Animist",
   "aliases": [],
   "nameJa": "向上した精霊信者、ニッサ",
@@ -1951,7 +1923,7 @@
   "pairs": []
  },
  {
-  "index": 71,
+  "index": 70,
   "nameEn": "Burst Lightning",
   "aliases": [],
   "nameJa": "噴出の稲妻",
@@ -1978,7 +1950,7 @@
   ]
  },
  {
-  "index": 72,
+  "index": 71,
   "nameEn": "Bloodchief's Thirst",
   "aliases": [],
   "nameJa": "血の長の渇き",
@@ -2003,7 +1975,7 @@
   "pairs": []
  },
  {
-  "index": 73,
+  "index": 72,
   "nameEn": "Phlage, Titan of Fire's Fury",
   "aliases": [],
   "nameJa": "火の怒りのタイタン、フレージ",
@@ -2032,7 +2004,7 @@
   ]
  },
  {
-  "index": 74,
+  "index": 73,
   "nameEn": "Tarmogoyf",
   "aliases": [],
   "nameJa": "タルモゴイフ",
@@ -2060,7 +2032,7 @@
   ]
  },
  {
-  "index": 75,
+  "index": 74,
   "nameEn": "Fatal Push",
   "aliases": [],
   "nameJa": "致命的な一押し",
@@ -2085,7 +2057,7 @@
   "pairs": []
  },
  {
-  "index": 76,
+  "index": 75,
   "nameEn": "Dark Confidant",
   "aliases": [],
   "nameJa": "闇の腹心",
@@ -2111,7 +2083,7 @@
   "pairs": []
  },
  {
-  "index": 77,
+  "index": 76,
   "nameEn": "Kari Zev, Skyship Raider",
   "aliases": [],
   "nameJa": "航空船を強襲する者、カーリ・ゼヴ",
@@ -2140,7 +2112,7 @@
   ]
  },
  {
-  "index": 78,
+  "index": 77,
   "nameEn": "Flame of Anor",
   "aliases": [],
   "nameJa": "アノールの焔",
@@ -2169,7 +2141,7 @@
   ]
  },
  {
-  "index": 79,
+  "index": 78,
   "nameEn": "Questing Beast",
   "aliases": [],
   "nameJa": "探索する獣",
@@ -2198,7 +2170,7 @@
   ]
  },
  {
-  "index": 80,
+  "index": 79,
   "nameEn": "Cloak and Dagger, Entwined",
   "aliases": [],
   "nameJa": "絡み合う絆、クロークとダガー",
@@ -2227,7 +2199,7 @@
   ]
  },
  {
-  "index": 81,
+  "index": 80,
   "nameEn": "Chain Lightning",
   "aliases": [],
   "nameJa": "稲妻の連鎖",
@@ -2254,7 +2226,7 @@
   ]
  },
  {
-  "index": 82,
+  "index": 81,
   "nameEn": "Kellan, Planar Trailblazer",
   "aliases": [],
   "nameJa": "次元の先駆者、ケラン",
@@ -2281,7 +2253,7 @@
   ]
  },
  {
-  "index": 83,
+  "index": 82,
   "nameEn": "Icetill Explorer",
   "aliases": [],
   "nameJa": "氷耕しの探検家",
@@ -2310,7 +2282,7 @@
   ]
  },
  {
-  "index": 84,
+  "index": 83,
   "nameEn": "Lion Sash",
   "aliases": [],
   "nameJa": "獅子の飾緒",
@@ -2338,7 +2310,7 @@
   ]
  },
  {
-  "index": 85,
+  "index": 84,
   "nameEn": "Inquisition of Kozilek",
   "aliases": [],
   "nameJa": "コジレックの審問",
@@ -2366,7 +2338,7 @@
   ]
  },
  {
-  "index": 86,
+  "index": 85,
   "nameEn": "Glen Elendra Guardian",
   "aliases": [],
   "nameJa": "エレンドラ谷の守護者",
@@ -2394,7 +2366,7 @@
   ]
  },
  {
-  "index": 87,
+  "index": 86,
   "nameEn": "Orcish Bowmasters",
   "aliases": [],
   "nameJa": "オークの弓使い",
@@ -2422,7 +2394,7 @@
   ]
  },
  {
-  "index": 88,
+  "index": 87,
   "nameEn": "Forth Eorlingas!",
   "aliases": [],
   "nameJa": "進め、エオルの家の子よ！",
@@ -2451,7 +2423,7 @@
   ]
  },
  {
-  "index": 89,
+  "index": 88,
   "nameEn": "Ertai Resurrected",
   "aliases": [],
   "nameJa": "復活したアーテイ",
@@ -2480,7 +2452,7 @@
   ]
  },
  {
-  "index": 90,
+  "index": 89,
   "nameEn": "Tenacious Underdog",
   "aliases": [],
   "nameJa": "しつこい負け犬",
@@ -2508,7 +2480,7 @@
   ]
  },
  {
-  "index": 91,
+  "index": 90,
   "nameEn": "Mother of Runes",
   "aliases": [],
   "nameJa": "ルーンの母",
@@ -2536,7 +2508,7 @@
   ]
  },
  {
-  "index": 92,
+  "index": 91,
   "nameEn": "Solitude",
   "aliases": [],
   "nameJa": "孤独",
@@ -2565,7 +2537,7 @@
   ]
  },
  {
-  "index": 93,
+  "index": 92,
   "nameEn": "Palace Jailer",
   "aliases": [],
   "nameJa": "宮殿の看守",
@@ -2595,7 +2567,7 @@
   ]
  },
  {
-  "index": 94,
+  "index": 93,
   "nameEn": "Elite Spellbinder",
   "aliases": [],
   "nameJa": "精鋭呪文縛り",
@@ -2623,7 +2595,7 @@
   ]
  },
  {
-  "index": 95,
+  "index": 94,
   "nameEn": "Ajani, Nacatl Pariah",
   "aliases": [],
   "nameJa": "ナカティルの最下層民、アジャニ",
@@ -2653,7 +2625,7 @@
   ]
  },
  {
-  "index": 96,
+  "index": 95,
   "nameEn": "Rhys, the Evermore",
   "aliases": [],
   "nameJa": "不朽不変、ライズ",
@@ -2681,7 +2653,7 @@
   ]
  },
  {
-  "index": 97,
+  "index": 96,
   "nameEn": "Guide of Souls",
   "aliases": [],
   "nameJa": "魂の導き手",
@@ -2709,7 +2681,7 @@
   ]
  },
  {
-  "index": 98,
+  "index": 97,
   "nameEn": "Phelia, Exuberant Shepherd",
   "aliases": [],
   "nameJa": "溌剌の牧羊犬、フィリア",
@@ -2738,7 +2710,7 @@
   ]
  },
  {
-  "index": 99,
+  "index": 98,
   "nameEn": "Overlord of the Mistmoors",
   "aliases": [],
   "nameJa": "ミストムーアの大主",
@@ -2767,7 +2739,7 @@
   ]
  },
  {
-  "index": 100,
+  "index": 99,
   "nameEn": "Sheltered by Ghosts",
   "aliases": [],
   "nameJa": "幽霊による庇護",
@@ -2793,7 +2765,7 @@
   "pairs": []
  },
  {
-  "index": 101,
+  "index": 100,
   "nameEn": "Reprieve",
   "aliases": [],
   "nameJa": "一時の猶予",
@@ -2819,7 +2791,7 @@
   "pairs": []
  },
  {
-  "index": 102,
+  "index": 101,
   "nameEn": "Balance",
   "aliases": [],
   "nameJa": "天秤",
@@ -2845,7 +2817,7 @@
   "pairs": []
  },
  {
-  "index": 103,
+  "index": 102,
   "nameEn": "Grief",
   "aliases": [],
   "nameJa": "悲嘆",
@@ -2874,7 +2846,7 @@
   ]
  },
  {
-  "index": 104,
+  "index": 103,
   "nameEn": "Bitter Triumph",
   "aliases": [],
   "nameJa": "苦々しい勝利",
@@ -2903,7 +2875,7 @@
   ]
  },
  {
-  "index": 105,
+  "index": 104,
   "nameEn": "Barrowgoyf",
   "aliases": [],
   "nameJa": "バロウゴイフ",
@@ -2932,7 +2904,7 @@
   ]
  },
  {
-  "index": 106,
+  "index": 105,
   "nameEn": "Caustic Bronco",
   "aliases": [],
   "nameJa": "腐食の荒馬",
@@ -2960,7 +2932,7 @@
   ]
  },
  {
-  "index": 107,
+  "index": 106,
   "nameEn": "Count Dracula",
   "aliases": [
    "Sorin the Mirthless"
@@ -2989,7 +2961,7 @@
   "pairs": []
  },
  {
-  "index": 108,
+  "index": 107,
   "nameEn": "Forsaken Miner",
   "aliases": [],
   "nameJa": "見捨てられた鉱夫",
@@ -3014,7 +2986,7 @@
   "pairs": []
  },
  {
-  "index": 109,
+  "index": 108,
   "nameEn": "Harvester of Misery",
   "aliases": [],
   "nameJa": "苦難の収穫者",
@@ -3045,7 +3017,7 @@
   ]
  },
  {
-  "index": 110,
+  "index": 109,
   "nameEn": "Preacher of the Schism",
   "aliases": [],
   "nameJa": "分派の説教者",
@@ -3073,7 +3045,7 @@
   ]
  },
  {
-  "index": 111,
+  "index": 110,
   "nameEn": "Reanimate",
   "aliases": [],
   "nameJa": "再活性",
@@ -3102,7 +3074,7 @@
   ]
  },
  {
-  "index": 112,
+  "index": 111,
   "nameEn": "Dismember",
   "aliases": [],
   "nameJa": "四肢切断",
@@ -3129,7 +3101,7 @@
   "pairs": []
  },
  {
-  "index": 113,
+  "index": 112,
   "nameEn": "Chainsaw",
   "aliases": [],
   "nameJa": "チェーンソー",
@@ -3155,7 +3127,7 @@
   "pairs": []
  },
  {
-  "index": 114,
+  "index": 113,
   "nameEn": "Fable of the Mirror-Breaker",
   "aliases": [],
   "nameJa": "鏡割りの寓話",
@@ -3186,7 +3158,7 @@
   ]
  },
  {
-  "index": 115,
+  "index": 114,
   "nameEn": "Monstrous Rage",
   "aliases": [],
   "nameJa": "巨怪の怒り",
@@ -3213,7 +3185,7 @@
   ]
  },
  {
-  "index": 116,
+  "index": 115,
   "nameEn": "Firebolt",
   "aliases": [],
   "nameJa": "炎の稲妻",
@@ -3238,7 +3210,7 @@
   "pairs": []
  },
  {
-  "index": 117,
+  "index": 116,
   "nameEn": "Headliner Scarlett",
   "aliases": [],
   "nameJa": null,
@@ -3262,7 +3234,7 @@
   "pairs": []
  },
  {
-  "index": 118,
+  "index": 117,
   "nameEn": "Nova Hellkite",
   "aliases": [],
   "nameJa": "新星のヘルカイト",
@@ -3291,7 +3263,7 @@
   ]
  },
  {
-  "index": 119,
+  "index": 118,
   "nameEn": "Inti, Seneschal of the Sun",
   "aliases": [],
   "nameJa": "太陽の執事長、インティ",
@@ -3319,7 +3291,7 @@
   ]
  },
  {
-  "index": 120,
+  "index": 119,
   "nameEn": "Dragon's Rage Channeler",
   "aliases": [],
   "nameJa": "ドラゴンの怒りの媒介者",
@@ -3347,7 +3319,7 @@
   ]
  },
  {
-  "index": 121,
+  "index": 120,
   "nameEn": "Malcolm, Alluring Scoundrel",
   "aliases": [],
   "nameJa": "魅惑の悪漢、マルコム",
@@ -3373,7 +3345,7 @@
   "pairs": []
  },
  {
-  "index": 122,
+  "index": 121,
   "nameEn": "Spell Pierce",
   "aliases": [],
   "nameJa": "呪文貫き",
@@ -3398,7 +3370,7 @@
   "pairs": []
  },
  {
-  "index": 123,
+  "index": 122,
   "nameEn": "Tamiyo, Inquisitive Student",
   "aliases": [],
   "nameJa": "知りたがりの学徒、タミヨウ",
@@ -3427,7 +3399,7 @@
   ]
  },
  {
-  "index": 124,
+  "index": 123,
   "nameEn": "Remand",
   "aliases": [],
   "nameJa": "差し戻し",
@@ -3453,7 +3425,7 @@
   "pairs": []
  },
  {
-  "index": 125,
+  "index": 124,
   "nameEn": "Brainstorm",
   "aliases": [],
   "nameJa": "渦まく知識",
@@ -3478,7 +3450,7 @@
   "pairs": []
  },
  {
-  "index": 126,
+  "index": 125,
   "nameEn": "Primal Might",
   "aliases": [],
   "nameJa": "原初の力",
@@ -3507,7 +3479,7 @@
   ]
  },
  {
-  "index": 127,
+  "index": 126,
   "nameEn": "Baloth Prime",
   "aliases": [],
   "nameJa": "最強のベイロス",
@@ -3537,7 +3509,7 @@
   ]
  },
  {
-  "index": 128,
+  "index": 127,
   "nameEn": "Tifa Lockhart",
   "aliases": [],
   "nameJa": "ティファ・ロックハート",
@@ -3565,7 +3537,7 @@
   ]
  },
  {
-  "index": 129,
+  "index": 128,
   "nameEn": "Once Upon a Time",
   "aliases": [],
   "nameJa": "むかしむかし",
@@ -3591,7 +3563,7 @@
   "pairs": []
  },
  {
-  "index": 130,
+  "index": 129,
   "nameEn": "Birds of Paradise",
   "aliases": [],
   "nameJa": "極楽鳥",
@@ -3618,7 +3590,7 @@
   ]
  },
  {
-  "index": 131,
+  "index": 130,
   "nameEn": "Sylvan Safekeeper",
   "aliases": [],
   "nameJa": "森を護る者",
@@ -3646,7 +3618,7 @@
   ]
  },
  {
-  "index": 132,
+  "index": 131,
   "nameEn": "Noble Hierarch",
   "aliases": [],
   "nameJa": "貴族の教主",
@@ -3674,7 +3646,7 @@
   ]
  },
  {
-  "index": 133,
+  "index": 132,
   "nameEn": "Seachrome Coast",
   "aliases": [],
   "nameJa": "金属海の沿岸",
@@ -3697,7 +3669,7 @@
   "pairs": []
  },
  {
-  "index": 134,
+  "index": 133,
   "nameEn": "Darkslick Shores",
   "aliases": [],
   "nameJa": "闇滑りの岸",
@@ -3720,7 +3692,7 @@
   "pairs": []
  },
  {
-  "index": 135,
+  "index": 134,
   "nameEn": "Blackcleave Cliffs",
   "aliases": [],
   "nameJa": "黒割れの崖",
@@ -3743,7 +3715,7 @@
   "pairs": []
  },
  {
-  "index": 136,
+  "index": 135,
   "nameEn": "Copperline Gorge",
   "aliases": [],
   "nameJa": "銅線の地溝",
@@ -3766,7 +3738,7 @@
   "pairs": []
  },
  {
-  "index": 137,
+  "index": 136,
   "nameEn": "Razorverge Thicket",
   "aliases": [],
   "nameJa": "剃刀境の茂み",
@@ -3789,7 +3761,7 @@
   "pairs": []
  },
  {
-  "index": 138,
+  "index": 137,
   "nameEn": "Concealed Courtyard",
   "aliases": [],
   "nameJa": "秘密の中庭",
@@ -3812,7 +3784,7 @@
   "pairs": []
  },
  {
-  "index": 139,
+  "index": 138,
   "nameEn": "Spirebluff Canal",
   "aliases": [],
   "nameJa": "尖塔断の運河",
@@ -3835,7 +3807,7 @@
   "pairs": []
  },
  {
-  "index": 140,
+  "index": 139,
   "nameEn": "Blooming Marsh",
   "aliases": [],
   "nameJa": "花盛りの湿地",
@@ -3858,7 +3830,7 @@
   "pairs": []
  },
  {
-  "index": 141,
+  "index": 140,
   "nameEn": "Inspiring Vantage",
   "aliases": [],
   "nameJa": "感動的な眺望所",
@@ -3881,7 +3853,7 @@
   "pairs": []
  },
  {
-  "index": 142,
+  "index": 141,
   "nameEn": "Botanical Sanctum",
   "aliases": [],
   "nameJa": "植物の聖域",
@@ -3904,7 +3876,7 @@
   "pairs": []
  },
  {
-  "index": 143,
+  "index": 142,
   "nameEn": "Flooded Strand",
   "aliases": [],
   "nameJa": "溢れかえる岸辺",
@@ -3927,7 +3899,7 @@
   "pairs": []
  },
  {
-  "index": 144,
+  "index": 143,
   "nameEn": "Polluted Delta",
   "aliases": [],
   "nameJa": "汚染された三角州",
@@ -3950,7 +3922,7 @@
   "pairs": []
  },
  {
-  "index": 145,
+  "index": 144,
   "nameEn": "Bloodstained Mire",
   "aliases": [],
   "nameJa": "血染めのぬかるみ",
@@ -3973,7 +3945,7 @@
   "pairs": []
  },
  {
-  "index": 146,
+  "index": 145,
   "nameEn": "Wooded Foothills",
   "aliases": [],
   "nameJa": "樹木茂る山麓",
@@ -3996,7 +3968,7 @@
   "pairs": []
  },
  {
-  "index": 147,
+  "index": 146,
   "nameEn": "Windswept Heath",
   "aliases": [],
   "nameJa": "吹きさらしの荒野",
@@ -4019,7 +3991,7 @@
   "pairs": []
  },
  {
-  "index": 148,
+  "index": 147,
   "nameEn": "Marsh Flats",
   "aliases": [],
   "nameJa": "湿地の干潟",
@@ -4042,7 +4014,7 @@
   "pairs": []
  },
  {
-  "index": 149,
+  "index": 148,
   "nameEn": "Scalding Tarn",
   "aliases": [],
   "nameJa": "沸騰する小湖",
@@ -4065,7 +4037,7 @@
   "pairs": []
  },
  {
-  "index": 150,
+  "index": 149,
   "nameEn": "Verdant Catacombs",
   "aliases": [],
   "nameJa": "新緑の地下墓地",
@@ -4088,7 +4060,7 @@
   "pairs": []
  },
  {
-  "index": 151,
+  "index": 150,
   "nameEn": "Arid Mesa",
   "aliases": [],
   "nameJa": "乾燥台地",
@@ -4111,7 +4083,7 @@
   "pairs": []
  },
  {
-  "index": 152,
+  "index": 151,
   "nameEn": "Misty Rainforest",
   "aliases": [],
   "nameJa": "霧深い雨林",
@@ -4134,7 +4106,7 @@
   "pairs": []
  },
  {
-  "index": 153,
+  "index": 152,
   "nameEn": "Deathrite Shaman",
   "aliases": [],
   "nameJa": "死儀礼のシャーマン",
@@ -4161,7 +4133,7 @@
   ]
  },
  {
-  "index": 154,
+  "index": 153,
   "nameEn": "Assassin's Trophy",
   "aliases": [],
   "nameJa": "暗殺者の戦利品",
@@ -4189,7 +4161,7 @@
   ]
  },
  {
-  "index": 155,
+  "index": 154,
   "nameEn": "Fractured Identity",
   "aliases": [],
   "nameJa": "自我破摧",
@@ -4218,7 +4190,7 @@
   ]
  },
  {
-  "index": 156,
+  "index": 155,
   "nameEn": "Expressive Iteration",
   "aliases": [],
   "nameJa": "表現の反復",
@@ -4246,7 +4218,7 @@
   ]
  },
  {
-  "index": 157,
+  "index": 156,
   "nameEn": "Wrenn and Six",
   "aliases": [],
   "nameJa": "レンと六番",
@@ -4274,7 +4246,7 @@
   ]
  },
  {
-  "index": 158,
+  "index": 157,
   "nameEn": "Nadu, Winged Wisdom",
   "aliases": [],
   "nameJa": "有翼の叡智、ナドゥ",
@@ -4303,7 +4275,7 @@
   ]
  },
  {
-  "index": 159,
+  "index": 158,
   "nameEn": "Skullclamp",
   "aliases": [],
   "nameJa": "頭蓋骨絞め",
@@ -4330,7 +4302,7 @@
   ]
  },
  {
-  "index": 160,
+  "index": 159,
   "nameEn": "Horned Loch-Whale",
   "aliases": [],
   "nameJa": "有角の湖鯨",
@@ -4360,7 +4332,7 @@
   "pairs": []
  },
  {
-  "index": 161,
+  "index": 160,
   "nameEn": "Sphinx of False Conclusions",
   "aliases": [],
   "nameJa": "誤謬結論のスフィンクス",
@@ -4389,7 +4361,7 @@
   ]
  },
  {
-  "index": 162,
+  "index": 161,
   "nameEn": "Occult Epiphany",
   "aliases": [],
   "nameJa": "密教の天啓",
@@ -4415,7 +4387,7 @@
   "pairs": []
  },
  {
-  "index": 163,
+  "index": 162,
   "nameEn": "Stock Up",
   "aliases": [],
   "nameJa": "食糧補充",
@@ -4441,7 +4413,7 @@
   "pairs": []
  },
  {
-  "index": 164,
+  "index": 163,
   "nameEn": "Stern Scolding",
   "aliases": [],
   "nameJa": "厳しい説教",
@@ -4466,7 +4438,7 @@
   "pairs": []
  },
  {
-  "index": 165,
+  "index": 164,
   "nameEn": "Pyrogoyf",
   "aliases": [],
   "nameJa": "パイロゴイフ",
@@ -4492,7 +4464,7 @@
   "pairs": []
  },
  {
-  "index": 166,
+  "index": 165,
   "nameEn": "Seasoned Pyromancer",
   "aliases": [],
   "nameJa": "歴戦の紅蓮術士",
@@ -4522,7 +4494,7 @@
   ]
  },
  {
-  "index": 167,
+  "index": 166,
   "nameEn": "Laelia, the Blade Reforged",
   "aliases": [],
   "nameJa": "再鍛の刃、ラエリア",
@@ -4548,7 +4520,7 @@
   "pairs": []
  },
  {
-  "index": 168,
+  "index": 167,
   "nameEn": "Fear of Missing Out",
   "aliases": [],
   "nameJa": "逸失への恐怖",
@@ -4576,7 +4548,7 @@
   ]
  },
  {
-  "index": 169,
+  "index": 168,
   "nameEn": "Stingcaster Mage",
   "aliases": [],
   "nameJa": "棘唱の魔道士",
@@ -4602,7 +4574,7 @@
   "pairs": []
  },
  {
-  "index": 170,
+  "index": 169,
   "nameEn": "Deep-Cavern Bat",
   "aliases": [],
   "nameJa": "大洞窟のコウモリ",
@@ -4631,7 +4603,7 @@
   ]
  },
  {
-  "index": 171,
+  "index": 170,
   "nameEn": "Cut Down",
   "aliases": [],
   "nameJa": "切り崩し",
@@ -4656,7 +4628,7 @@
   "pairs": []
  },
  {
-  "index": 172,
+  "index": 171,
   "nameEn": "Fanatic of Rhonas",
   "aliases": [],
   "nameJa": "ロナスの狂信者",
@@ -4682,7 +4654,7 @@
   "pairs": []
  },
  {
-  "index": 173,
+  "index": 172,
   "nameEn": "Leonard McCoy, Country Doctor",
   "aliases": [
    "Bristly Bill, Spine Sower"
@@ -4714,7 +4686,7 @@
   ]
  },
  {
-  "index": 174,
+  "index": 173,
   "nameEn": "Springheart Nantuko",
   "aliases": [],
   "nameJa": "春心のナントゥーコ",
@@ -4743,7 +4715,7 @@
   ]
  },
  {
-  "index": 175,
+  "index": 174,
   "nameEn": "Bristlebane Battler",
   "aliases": [],
   "nameJa": "鋸折りの戦闘員",
@@ -4771,7 +4743,7 @@
   ]
  },
  {
-  "index": 176,
+  "index": 175,
   "nameEn": "Six",
   "aliases": [],
   "nameJa": "六番",
@@ -4797,7 +4769,7 @@
   "pairs": []
  },
  {
-  "index": 177,
+  "index": 176,
   "nameEn": "Surrak, Elusive Hunter",
   "aliases": [],
   "nameJa": "神出鬼没の狩人、スーラク",
@@ -4825,7 +4797,7 @@
   ]
  },
  {
-  "index": 178,
+  "index": 177,
   "nameEn": "Strip Mine",
   "aliases": [],
   "nameJa": "露天鉱床",
@@ -4848,7 +4820,7 @@
   "pairs": []
  },
  {
-  "index": 179,
+  "index": 178,
   "nameEn": "Prismatic Vista",
   "aliases": [],
   "nameJa": "虹色の眺望",
@@ -4869,5 +4841,32 @@
   ],
   "smallEn": "https://cards.scryfall.io/small/front/9/9/991a1790-a3a2-4def-8848-cc698915a242.jpg?1787739636",
   "pairs": []
+ },
+ {
+  "index": 179,
+  "nameEn": "Figure of Fable",
+  "aliases": [],
+  "nameJa": "寓話の大立者",
+  "colorGroup": "Multicolored",
+  "mv": 1,
+  "manaCost": [
+   "GW"
+  ],
+  "type": "Creature",
+  "typeEn": "Creature — Kithkin",
+  "typeJa": null,
+  "textEn": "{G/W}: This creature becomes a Kithkin Scout with base power and toughness 2/3.\n{1}{G/W}{G/W}: If this creature is a Scout, it becomes a Kithkin Soldier with base power and toughness 4/5.\n{3}{G/W}{G/W}{G/W}: If this creature is a Soldier, it becomes a Kithkin Avatar with base power and toughness 7/8 and protection from each of your opponents.",
+  "textJa": "{G/W}：このクリーチャーは基本のパワーとタフネスが２/３のキスキン・スカウトになる。\n{1}{G/W}{G/W}：このクリーチャーがスカウトであるなら、これは基本のパワーとタフネスが４/５のキスキン・兵士になる。\n{3}{G/W}{G/W}{G/W}：このクリーチャーが兵士であるなら、これはプロテクション（各対戦相手）を持ち基本のパワーとタフネスが７/８のキスキン・アバターになる。",
+  "imagesJa": [
+   "https://cards.scryfall.io/normal/front/1/4/14892800-7953-43bf-85ad-e7900d8e5a06.jpg?1791677625"
+  ],
+  "smallJa": "https://cards.scryfall.io/small/front/1/4/14892800-7953-43bf-85ad-e7900d8e5a06.jpg?1791677625",
+  "imagesEn": [
+   "https://cards.scryfall.io/normal/front/e/b/eb1dc48d-81c4-4ecb-b5b3-d75b198f61db.jpg?1783904357"
+  ],
+  "smallEn": "https://cards.scryfall.io/small/front/e/b/eb1dc48d-81c4-4ecb-b5b3-d75b198f61db.jpg?1783904357",
+  "pairs": [
+   "GW"
+  ]
  }
 ]

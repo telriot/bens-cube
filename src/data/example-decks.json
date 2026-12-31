@@ -157,7 +157,7 @@
     "lands": ["Razorverge Thicket", "Temple Garden", "Windswept Heath", "Prismatic Vista"],
     "basics": { "Forest": 4, "Plains": 8 },
     "spells": {
-      "creature": ["Guide of Souls", "Mother of Runes", "Ajani, Nacatl Pariah", "Leonard McCoy, Country Doctor", "Lion Sash", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Scavenging Ooze", "Sentinel of the Nameless City", "Skyclave Apparition", "Okoye, Mighty and Adored", "Palace Jailer", "Questing Beast", "Solitude", "Steel Seraph"],
+      "creature": ["Figure of Fable", "Guide of Souls", "Mother of Runes", "Ajani, Nacatl Pariah", "Leonard McCoy, Country Doctor", "Lion Sash", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Sentinel of the Nameless City", "Skyclave Apparition", "Okoye, Mighty and Adored", "Palace Jailer", "Questing Beast", "Solitude", "Steel Seraph"],
       "removal": ["Erode", "Path to Exile", "Swords to Plowshares", "Sheltered by Ghosts", "The Wandering Emperor"],
       "draw": ["Reprieve"],
       "other": ["Ephemerate", "Court of Garenbrig", "Lingering Souls"]
@@ -182,7 +182,7 @@
       "other": ["Ephemerate", "Court of Garenbrig"]
     },
     "backups": {
-      "creature": ["Fanatic of Rhonas", "Luminarch Aspirant", "Ajani, Nacatl Pariah", "Six"],
+      "creature": ["Fanatic of Rhonas", "Luminarch Aspirant", "Ajani, Nacatl Pariah", "Figure of Fable"],
       "removal": ["The Wandering Emperor", "Erode", "Sheltered by Ghosts", "Primal Might"],
       "draw": ["Skullclamp", "Smuggler's Copter", "Reprieve"],
       "other": ["Nissa, Ascended Animist"]
@@ -309,16 +309,15 @@
     "lands": ["Inspiring Vantage", "Sacred Foundry", "Arid Mesa", "Prismatic Vista"],
     "basics": { "Mountain": 6, "Plains": 6 },
     "spells": {
-      "creature": ["Figure of Destiny", "Mother of Runes", "Zidane Tribal", "Adanto Vanguard", "Ajani, Nacatl Pariah", "Kari Zev, Skyship Raider", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Bonecrusher Giant", "Laelia, the Blade Reforged", "Phlage, Titan of Fire's Fury", "Seasoned Pyromancer", "Skyclave Apparition", "Pyrogoyf", "Fury", "Solitude"],
+      "creature": ["Mother of Runes", "Zidane Tribal", "Adanto Vanguard", "Ajani, Nacatl Pariah", "Kari Zev, Skyship Raider", "Luminarch Aspirant", "Phelia, Exuberant Shepherd", "Bonecrusher Giant", "Laelia, the Blade Reforged", "Phlage, Titan of Fire's Fury", "Seasoned Pyromancer", "Skyclave Apparition", "Pyrogoyf", "Fury", "Solitude"],
       "removal": ["Burst Lightning", "Chain Lightning", "Lightning Bolt", "Path to Exile", "Swords to Plowshares", "The Wandering Emperor"],
       "draw": ["Reprieve"],
-      "other": ["Forth Eorlingas!"]
+      "other": ["Forth Eorlingas!", "Monstrous Rage"]
     },
     "backups": {
       "creature": ["Guide of Souls", "Inti, Seneschal of the Sun", "Palace Jailer", "Headliner Scarlett"],
       "removal": ["Balance", "Flame Slash", "Erode"],
-      "draw": ["Fable of the Mirror-Breaker", "Smuggler's Copter", "Skullclamp"],
-      "other": ["Monstrous Rage"]
+      "draw": ["Fable of the Mirror-Breaker", "Smuggler's Copter", "Skullclamp"]
     }
   },
   {

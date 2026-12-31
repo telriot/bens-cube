@@ -35,9 +35,9 @@
 
 ### {G}{W} 緑白
 
-*多色カード：[[Okoye, Mighty and Adored]]*
+*多色カード：[[Figure of Fable]]、[[Okoye, Mighty and Adored]]*
 
-- **+1/+1カウンター**：[[Luminarch Aspirant]]、[[Scavenging Ooze]]、[[Okoye, Mighty and Adored]]、[[Leonard McCoy, Country Doctor]]、[[Court of Garenbrig]]、[[Guide of Souls]]、[[Lion Sash]]。
+- **+1/+1カウンター**：[[Luminarch Aspirant]]、[[Figure of Fable]]、[[Okoye, Mighty and Adored]]、[[Leonard McCoy, Country Doctor]]、[[Court of Garenbrig]]、[[Guide of Souls]]、[[Lion Sash]]。
 - **[[Rhys, the Evermore]]のカウンター除去**：[[Rhys, the Evermore]]が[[Baloth Prime]]の麻痺カウンター6個と[[Bristlebane Battler]]の-1/-1カウンター5個を取り除く。
 - **土地の生け贄**：[[Sylvan Safekeeper]]とフェッチランドで[[Baloth Prime]]と[[Titania, Protector of Argoth]]を動かす。[[Springheart Nantuko]]は上陸でコピー。
 - **統治者ビートダウン**：[[Okoye, Mighty and Adored]]と[[Palace Jailer]]で統治者になり、[[Mother of Runes]]、[[Phelia, Exuberant Shepherd]]、[[Steel Seraph]]で守る。
@@ -67,9 +67,9 @@
 
 ### {R}{W} 赤白
 
-*多色カード：[[Figure of Destiny]]、[[Forth Eorlingas!]]、[[Phlage, Titan of Fire's Fury]]、[[Ajani, Nacatl Pariah]]*
+*多色カード：[[Forth Eorlingas!]]、[[Phlage, Titan of Fire's Fury]]、[[Ajani, Nacatl Pariah]]*
 
-- **火力アグロ**：[[Figure of Destiny]]、[[Ajani, Nacatl Pariah]]、[[Kari Zev, Skyship Raider]]、[[Zidane Tribal]]、[[Adanto Vanguard]]、[[Forth Eorlingas!]]、[[Lightning Bolt]]、[[Chain Lightning]]、[[Burst Lightning]]。
+- **火力アグロ**：[[Ajani, Nacatl Pariah]]、[[Kari Zev, Skyship Raider]]、[[Zidane Tribal]]、[[Adanto Vanguard]]、[[Forth Eorlingas!]]、[[Lightning Bolt]]、[[Chain Lightning]]、[[Burst Lightning]]。
 - **ミッドレンジ・バリュー**：[[Phlage, Titan of Fire's Fury]]、[[Fable of the Mirror-Breaker]]、[[Bonecrusher Giant]]、[[Seasoned Pyromancer]]、[[The Wandering Emperor]]。
 
 ### {G}{U} 緑青
